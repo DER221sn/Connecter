@@ -1,0 +1,3725 @@
+%PDF-1.3
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [102.05 767.10 265.37 755.10] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [99.21 767.10 262.53 755.10] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [42.52 21.01 174.68 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 4 0 R>>
+endobj
+4 0 obj
+<</Length 1120>>
+stream
+2 J
+0.57 w
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+q 56.69 0 0 56.69 36.85 745.51 cm /I1 Do Q
+BT /F2 12.00 Tf ET
+q 0.000 g BT 99.21 780.18 Td (Extrait du Technicien reseau - e-cv) Tj ET Q
+q 0.000 0.000 1.000 rg BT 99.21 757.50 Td (http://tec-rt.net/spip.php?article27) Tj ET 99.21 756.30 163.32 -0.60 re f Q
+BT /F3 14.00 Tf ET
+q 0.000 g BT 297.64 568.40 Td () Tj ET Q
+BT /F1 32.00 Tf ET
+q 0.000 g BT 153.61 520.48 Td (Commandes Cisco) Tj ET Q
+BT /F4 8.00 Tf ET
+q 0.000 g BT 247.82 486.58 Td (- Articles -  Guides -  Réseaux - ) Tj ET Q
+q 80.00 0 0 42.00 141.73 318.00 cm /I2 Do Q
+BT /F2 10.00 Tf ET
+q 0.000 g BT 311.81 308.81 Td (Date de mise en ligne : jeudi 26 février 2009) Tj ET Q
+BT /F5 10.00 Tf ET
+127.56 133.23 m 467.72 133.23 l S 127.56 110.55 m 467.72 110.55 l S q 0.000 g BT 246.40 118.89 Td (Technicien reseau - e-cv) Tj ET Q
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 42.52 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 1/13) Tj ET Q
+
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 7180>>
+stream
+2 J
+0.57 w
+BT /F5 10.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F5 10.00 Tf ET
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 42.52 768.02 Td ( Voici un petit aide mémoire des commandes Cisco) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 732.59 Td (Générale) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+85.82 728.50 169.21 -24.38 re B 
+q 0.000 g BT 88.65 718.51 Td ( Commandes) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+255.03 728.50 254.44 -24.38 re B 
+q 0.000 g BT 257.86 718.51 Td ( Détails) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+85.82 704.13 169.21 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 694.13 Td ( enable) Tj ET Q
+BT /F4 9.70 Tf ET
+q 0.000 g BT 122.09 694.13 Td ( ou) Tj ET Q
+BT /F1 9.70 Tf ET
+q 0.000 g BT 135.58 694.13 Td ( en) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 704.13 254.44 -24.38 re B 
+q 0.000 g BT 257.86 694.13 Td ( Passer en mode administrateur sur l'équipement réseau) Tj ET Q
+85.82 679.75 169.21 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 669.75 Td ( ?) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 679.75 254.44 -24.38 re S 
+q 0.000 g BT 257.86 669.75 Td ( Obtenir de l'aide sur une commande, exemple sh ?) Tj ET Q
+0.902 0.902 0.902 rg
+85.82 655.37 169.21 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 645.37 Td ( configure terminal) Tj ET Q
+BT /F4 9.70 Tf ET
+q 0.000 g BT 176.01 645.37 Td ( ou) Tj ET Q
+BT /F1 9.70 Tf ET
+q 0.000 g BT 189.50 645.37 Td ( conf t) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 655.37 254.44 -24.38 re B 
+q 0.000 g BT 257.86 645.37 Td ( Entrez dans le mode confirmation) Tj ET Q
+85.82 630.99 169.21 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 620.99 Td ( CTRL-Z) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 630.99 254.44 -24.38 re S 
+q 0.000 g BT 257.86 620.99 Td ( Reviens à la racine du terminal) Tj ET Q
+0.902 0.902 0.902 rg
+85.82 606.61 169.21 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 596.62 Td ( exit) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 606.61 254.44 -24.38 re B 
+q 0.000 g BT 257.86 596.62 Td ( Remonte d'un niveau au niveau du terminal) Tj ET Q
+85.82 582.24 169.21 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 572.24 Td ( hostname) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 137.18 572.24 Td ( nom) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 582.24 254.44 -24.38 re S 
+q 0.000 g BT 257.86 572.24 Td ( Changer le nom de l'équipement) Tj ET Q
+0.902 0.902 0.902 rg
+85.82 557.86 169.21 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 547.86 Td ( ip subnet-zero) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 557.86 254.44 -24.38 re B 
+q 0.000 g BT 257.86 547.86 Td ( Permet d'utiliser le .0 en tant qu'adresse ip de noeud) Tj ET Q
+85.82 533.48 169.21 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 523.48 Td ( no ip http server) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 533.48 254.44 -24.38 re S 
+q 0.000 g BT 257.86 523.48 Td ( Permet de désactiver l'interface web) Tj ET Q
+0.902 0.902 0.902 rg
+85.82 509.10 169.21 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 499.10 Td ( no ip domain-lookup) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 509.10 254.44 -24.38 re B 
+q 0.000 g BT 257.86 499.10 Td ( Pas de recherche dns) Tj ET Q
+85.82 484.72 169.21 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 474.73 Td ( erase startup-config) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 184.64 474.73 Td ( reload) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 484.72 254.44 -24.38 re S 
+q 0.000 g BT 257.86 474.73 Td ( Effacement du fichier de configuration initiale) Tj ET Q
+0.902 0.902 0.902 rg
+85.82 460.35 169.21 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 88.65 450.35 Td ( copy run start) Tj ET Q
+BT /F4 9.70 Tf ET
+255.03 460.35 254.44 -24.38 re B 
+q 0.000 g BT 257.86 450.35 Td ( Sauvegarde de la configuration active) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 390.45 Td (Définition des mots de passe) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+124.16 386.36 180.57 -24.38 re B 
+q 0.000 g BT 127.00 376.36 Td ( Commandes) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+304.73 386.36 166.38 -24.38 re B 
+q 0.000 g BT 307.57 376.36 Td ( Détails) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+124.16 361.98 180.57 -38.55 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 351.99 Td ( service password-encryption) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 337.81 Td ( enable secret) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 191.72 337.81 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+304.73 361.98 166.38 -38.55 re B 
+q 0.000 g BT 307.57 351.99 Td ( Définition du mot de passe "enable") Tj ET Q
+124.16 323.43 180.57 -66.90 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 313.44 Td ( line con 0) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 299.26 Td ( logging synchronous) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 285.09 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 174.99 285.09 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 270.92 Td ( login) Tj ET Q
+BT /F4 9.70 Tf ET
+304.73 323.43 166.38 -66.90 re S 
+q 0.000 g BT 307.57 313.44 Td ( Mot de passe port Console) Tj ET Q
+0.902 0.902 0.902 rg
+124.16 256.54 180.57 -66.90 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 246.54 Td ( line vty 0 4) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 232.36 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 174.99 232.36 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 218.19 Td ( login) Tj ET Q
+BT /F4 9.70 Tf ET
+304.73 256.54 166.38 -66.90 re B 
+q 0.000 g BT 307.57 246.54 Td ( Mot de passe Telnet) Tj ET Q
+124.16 189.64 180.57 -38.55 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 179.64 Td ( line aux 0) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 173.93 179.64 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 221.92 179.64 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 127.00 165.47 Td ( login) Tj ET Q
+BT /F4 9.70 Tf ET
+304.73 189.64 166.38 -38.55 re S 
+q 0.000 g BT 307.57 179.64 Td ( Mot de passe port auxiliaire) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 105.57 Td (Configuration des interfaces) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+49.06 101.48 237.25 -24.38 re B 
+q 0.000 g BT 51.90 91.48 Td ( Commandes) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+286.31 101.48 259.91 -24.38 re B 
+q 0.000 g BT 289.15 91.48 Td ( Détails) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+49.06 77.10 237.25 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 67.10 Td ( sh ip int brief) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 77.10 259.91 -24.38 re B 
+q 0.000 g BT 289.15 67.10 Td ( Afficher les interfaces) Tj ET Q
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 2/13) Tj ET Q
+
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 8 0 R>>
+endobj
+8 0 obj
+<</Length 8530>>
+stream
+2 J
+0.57 w
+BT /F4 9.70 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 9.70 Tf ET
+49.06 799.37 237.25 -24.38 re S 
+BT /F6 9.70 Tf ET
+q 0.000 g BT 51.90 789.37 Td ( Interface Ethernet) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 799.37 259.91 -24.38 re S 
+0.902 0.902 0.902 rg
+49.06 774.99 237.25 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 764.99 Td ( interface) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 95.04 764.99 Td ( interface) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 134.95 764.99 Td ( numéro) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 774.99 259.91 -24.38 re B 
+q 0.000 g BT 289.15 764.99 Td ( Entre dans le mode de configuration de l'interface choisie) Tj ET Q
+49.06 750.61 237.25 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 740.62 Td ( ip address) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 103.14 740.62 Td ( adress) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 134.95 740.62 Td ( mask) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 750.61 259.91 -24.38 re S 
+q 0.000 g BT 289.15 740.62 Td ( Configurer l'adresse Ip et le masque de l'interface) Tj ET Q
+0.902 0.902 0.902 rg
+49.06 726.24 237.25 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 716.24 Td ( no shutdown) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 726.24 259.91 -24.38 re B 
+q 0.000 g BT 289.15 716.24 Td ( Activer l'interface) Tj ET Q
+49.06 701.86 237.25 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 691.86 Td ( speed) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 82.64 691.86 Td ( auto - 10 - 100 - 1000) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 701.86 259.91 -24.38 re S 
+q 0.000 g BT 289.15 691.86 Td ( Définir la vitesse du port) Tj ET Q
+0.902 0.902 0.902 rg
+49.06 677.48 237.25 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 667.48 Td ( duplex) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 85.87 667.48 Td ( half - full) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 677.48 259.91 -24.38 re B 
+q 0.000 g BT 289.15 667.48 Td ( Définir le mode duplex) Tj ET Q
+49.06 653.10 237.25 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 643.10 Td ( description) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 106.90 643.10 Td ( description) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 653.10 259.91 -24.38 re S 
+q 0.000 g BT 289.15 643.10 Td ( Description de l'interface) Tj ET Q
+0.902 0.902 0.902 rg
+49.06 628.72 237.25 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 618.73 Td ( storm-control broadcast level) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 191.02 618.73 Td ( valeur) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 628.72 259.91 -24.38 re B 
+q 0.000 g BT 289.15 618.73 Td ( Protéger le réseaux contre les broadcasts) Tj ET Q
+49.06 604.35 237.25 -24.38 re S 
+BT /F6 9.70 Tf ET
+q 0.000 g BT 51.90 594.35 Td ( Interface Série) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 604.35 259.91 -24.38 re S 
+0.902 0.902 0.902 rg
+49.06 579.97 237.25 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 569.97 Td ( interface) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 95.04 569.97 Td ( interface) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 134.95 569.97 Td ( numéro) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 579.97 259.91 -24.38 re B 
+q 0.000 g BT 289.15 569.97 Td ( Entre dans le mode de configuration de l'interface choisie) Tj ET Q
+49.06 555.59 237.25 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 545.59 Td ( ip address) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 103.14 545.59 Td ( adress) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 134.95 545.59 Td ( mask) Tj ET Q
+BT /F4 9.70 Tf ET
+286.31 555.59 259.91 -24.38 re S 
+q 0.000 g BT 289.15 545.59 Td ( Configurer l'adresse Ip et le masque de l'interface) Tj ET Q
+0.902 0.902 0.902 rg
+49.06 531.21 237.25 -38.55 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 51.90 521.22 Td ( clock rate) Tj ET Q
+BT /F7 9.70 Tf ET
+q 0.000 g BT 99.90 521.22 Td ( vitesse-en-bits-par-secondes) Tj ET Q
+BT /F4 10.00 Tf ET
+286.31 531.21 259.91 -38.55 re B 
+q 0.000 g BT 289.15 521.13 Td ( Configurer la vitesse du port coté DCE) Tj ET Q
+49.06 492.66 237.25 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 51.90 482.58 Td ( no shutdown) Tj ET Q
+BT /F4 10.00 Tf ET
+286.31 492.66 259.91 -24.38 re S 
+q 0.000 g BT 289.15 482.58 Td ( Activer l'interface) Tj ET Q
+0.902 0.902 0.902 rg
+49.06 468.28 237.25 -38.55 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 51.90 458.20 Td ( bandwidth) Tj ET Q
+BT /F7 10.00 Tf ET
+q 0.000 g BT 104.68 458.20 Td ( valeur) Tj ET Q
+BT /F4 10.00 Tf ET
+286.31 468.28 259.91 -38.55 re B 
+q 0.000 g BT 289.15 458.20 Td ( Définir une bande passante) Tj ET Q
+49.06 429.73 237.25 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 51.90 419.65 Td ( description) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 108.58 419.65 Td ( description) Tj ET Q
+BT /F4 10.00 Tf ET
+286.31 429.73 259.91 -24.38 re S 
+q 0.000 g BT 289.15 419.65 Td ( Description de l'interface) Tj ET Q
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 359.83 Td (Routage généralités) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 8.73 Tf ET
+BT /F1 8.73 Tf ET
+1.000 1.000 0.000 rg
+36.18 355.75 251.62 -24.38 re B 
+q 0.000 g BT 39.01 346.04 Td ( Commandes) Tj ET Q
+BT /F4 8.73 Tf ET
+1.000 g
+BT /F1 8.73 Tf ET
+1.000 1.000 0.000 rg
+287.80 355.75 271.30 -24.38 re B 
+q 0.000 g BT 290.64 346.04 Td ( Détails) Tj ET Q
+BT /F4 8.73 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+36.18 331.37 251.62 -24.38 re B 
+BT /F1 8.73 Tf ET
+q 0.000 g BT 39.01 321.67 Td ( ip route) Tj ET Q
+BT /F4 8.73 Tf ET
+BT /F6 8.73 Tf ET
+q 0.000 g BT 73.43 321.67 Td ( @ IP réseau) Tj ET Q
+BT /F4 8.73 Tf ET
+BT /F6 8.73 Tf ET
+q 0.000 g BT 124.49 321.67 Td ( masque) Tj ET Q
+BT /F4 8.73 Tf ET
+BT /F6 8.73 Tf ET
+q 0.000 g BT 157.95 321.67 Td ( @ IP interface) Tj ET Q
+BT /F4 8.73 Tf ET
+287.80 331.37 271.30 -24.38 re B 
+q 0.000 g BT 290.64 321.67 Td ( Définir une route statique) Tj ET Q
+36.18 306.99 251.62 -24.38 re S 
+BT /F1 8.73 Tf ET
+q 0.000 g BT 39.01 297.29 Td ( sh ip route) Tj ET Q
+BT /F4 8.73 Tf ET
+287.80 306.99 271.30 -24.38 re S 
+q 0.000 g BT 290.64 297.29 Td ( Afficher la table de routage) Tj ET Q
+0.902 0.902 0.902 rg
+36.18 282.61 251.62 -24.38 re B 
+BT /F1 8.73 Tf ET
+q 0.000 g BT 39.01 272.91 Td ( show ip protocols) Tj ET Q
+BT /F4 8.73 Tf ET
+287.80 282.61 271.30 -24.38 re B 
+q 0.000 g BT 290.64 272.91 Td ( Visualisation des paramètres et de l'état des protocoles de routage) Tj ET Q
+36.18 258.24 251.62 -24.38 re S 
+BT /F1 8.73 Tf ET
+q 0.000 g BT 39.01 248.53 Td ( clear ip route *) Tj ET Q
+BT /F4 8.73 Tf ET
+287.80 258.24 271.30 -24.38 re S 
+q 0.000 g BT 290.64 248.53 Td ( RAZ de la table de routage) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 188.34 Td (Routage RIP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+50.30 184.25 219.22 -24.38 re B 
+q 0.000 g BT 53.13 174.25 Td ( Commandes) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+269.52 184.25 275.46 -24.38 re B 
+q 0.000 g BT 272.36 174.25 Td ( Détails) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+50.30 159.87 219.22 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 149.88 Td ( router rip) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 159.87 275.46 -24.38 re B 
+q 0.000 g BT 272.36 149.88 Td ( Entre dans le mode de configuration de configuration du RIP) Tj ET Q
+50.30 135.50 219.22 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 125.50 Td ( network) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 93.04 125.50 Td ( @ IP du réseau) Tj ET Q
+BT /F4 9.70 Tf ET
+q 0.000 g BT 163.30 125.50 Td ( ...) Tj ET Q
+269.52 135.50 275.46 -24.38 re S 
+q 0.000 g BT 272.36 125.50 Td ( Déclaration des réseaux connectés aux interfaces du routeur) Tj ET Q
+0.902 0.902 0.902 rg
+50.30 111.12 219.22 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 101.12 Td ( version) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 90.35 101.12 Td ( 1 ou 2) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 111.12 275.46 -24.38 re B 
+q 0.000 g BT 272.36 101.12 Td ( Choisir la version) Tj ET Q
+50.30 86.74 219.22 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 76.74 Td ( default-metric) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 119.99 76.74 Td ( nombre) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 86.74 275.46 -24.38 re S 
+q 0.000 g BT 272.36 76.74 Td ( Nombre de sauts RIP maximum) Tj ET Q
+0.902 0.902 0.902 rg
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 3/13) Tj ET Q
+
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 10 0 R>>
+endobj
+10 0 obj
+<</Length 8877>>
+stream
+2 J
+0.57 w
+BT /F4 9.70 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 9.70 Tf ET
+50.30 799.37 219.22 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 789.37 Td ( ip rip receive version 1) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 799.37 275.46 -24.38 re B 
+q 0.000 g BT 272.36 789.37 Td ( Configure le Rip2 a recevoir les updates du RIPV1) Tj ET Q
+50.30 774.99 219.22 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 764.99 Td ( ip rip send version 1) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 774.99 275.46 -24.38 re S 
+q 0.000 g BT 272.36 764.99 Td ( Configure le Rip2 a envoyer les updates au RIPV1) Tj ET Q
+0.902 0.902 0.902 rg
+50.30 750.61 219.22 -24.38 re B 
+BT /F6 9.70 Tf ET
+q 0.000 g BT 53.13 740.62 Td ( Diagnostic) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 750.61 275.46 -24.38 re B 
+50.30 726.24 219.22 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 716.24 Td ( debug ip rip) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 726.24 275.46 -24.38 re S 
+q 0.000 g BT 272.36 716.24 Td ( Visualisation des transactions RIP \(mises à jour\)) Tj ET Q
+0.902 0.902 0.902 rg
+50.30 701.86 219.22 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 691.86 Td ( show ip route rip) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 701.86 275.46 -24.38 re B 
+q 0.000 g BT 272.36 691.86 Td ( Visualisation des routes apprises par RIP) Tj ET Q
+50.30 677.48 219.22 -24.38 re S 
+BT /F6 9.70 Tf ET
+q 0.000 g BT 53.13 667.48 Td ( Authentification RIP) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 677.48 275.46 -24.38 re S 
+0.902 0.902 0.902 rg
+50.30 653.10 219.22 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 643.10 Td ( key chain) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 100.06 643.10 Td ( nom) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 653.10 275.46 -24.38 re B 
+q 0.000 g BT 272.36 643.10 Td ( Donner un nom à la clé) Tj ET Q
+50.30 628.72 219.22 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 618.73 Td ( key 1) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 80.11 618.73 Td ( key-string) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 129.18 618.73 Td ( password) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 628.72 275.46 -24.38 re S 
+q 0.000 g BT 272.36 618.73 Td ( Définir la clé) Tj ET Q
+0.902 0.902 0.902 rg
+50.30 604.35 219.22 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 594.35 Td ( interface) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 96.28 594.35 Td ( interface) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 136.19 594.35 Td ( numéro) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 604.35 275.46 -24.38 re B 
+q 0.000 g BT 272.36 594.35 Td ( Choisir l'interface de dialogue rip) Tj ET Q
+50.30 579.97 219.22 -38.55 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 569.97 Td ( ip rip authentification key-chain) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F6 9.70 Tf ET
+q 0.000 g BT 201.96 569.97 Td ( nom) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+q 0.000 g BT 53.13 555.80 Td ( ip rip authentification mode md5) Tj ET Q
+BT /F4 9.70 Tf ET
+269.52 579.97 275.46 -38.55 re S 
+q 0.000 g BT 272.36 569.97 Td ( Déclarer l'utilisation de la clé sur l'interface) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 495.90 Td (Routage EIGRP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 491.81 342.57 -24.38 re B 
+q 0.000 g BT 38.27 482.92 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+378.00 491.81 181.85 -24.38 re B 
+q 0.000 g BT 380.83 482.92 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 467.43 342.57 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 458.55 Td ( router eigrp) Tj ET Q
+BT /F7 6.00 Tf ET
+q 0.000 g BT 73.61 458.55 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 467.43 181.85 -38.55 re B 
+q 0.000 g BT 380.83 457.35 Td ( Entre dans le mode de configuration) Tj ET Q
+q 0.000 g BT 380.83 443.17 Td (de configuration EIGRP) Tj ET Q
+35.43 428.88 342.57 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 418.80 Td ( network) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 79.39 418.80 Td ( @ IP du réseau) Tj ET Q
+BT /F4 10.00 Tf ET
+q 0.000 g BT 151.80 418.80 Td ( ...) Tj ET Q
+378.00 428.88 181.85 -24.38 re S 
+q 0.000 g BT 380.83 418.80 Td ( Déclaration des réseaux connectés) Tj ET Q
+q 0.000 g BT 380.83 404.62 Td (aux interfaces du routeur) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 404.50 342.57 -38.55 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 394.42 Td ( bandwidth) Tj ET Q
+BT /F7 10.00 Tf ET
+q 0.000 g BT 91.05 394.42 Td ( valeur) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 404.50 181.85 -38.55 re B 
+q 0.000 g BT 380.83 394.42 Td ( Définir une bande passante) Tj ET Q
+35.43 365.95 342.57 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 355.87 Td ( ip bandwidth-percent eigrp) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 169.40 355.87 Td ( Numéro AS) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 223.86 355.87 Td ( pourcentage) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 365.95 181.85 -24.38 re S 
+q 0.000 g BT 380.83 355.87 Td ( Définir un pourcentage d'utilisation) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 341.58 342.57 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 331.49 Td ( variance) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 81.63 331.49 Td ( valeur) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 341.58 181.85 -24.38 re B 
+q 0.000 g BT 380.83 331.49 Td ( Configurer le load balancing , la valeur) Tj ET Q
+q 0.000 g BT 380.83 317.32 Td (est un rapport) Tj ET Q
+35.43 317.20 342.57 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 307.11 Td ( timers basic) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 99.41 307.11 Td ( update) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 132.77 307.11 Td ( route expiration) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 204.47 307.11 Td ( holddown) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 250.05 307.11 Td ( flush des routes) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 317.20 181.85 -24.38 re S 
+q 0.000 g BT 380.83 307.11 Td ( Changer les valeurs de convergence,) Tj ET Q
+q 0.000 g BT 380.83 292.94 Td (en secondes) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 292.82 342.57 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 282.73 Td ( metric maximum-hops) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 147.74 282.73 Td ( valeur) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 292.82 181.85 -24.38 re B 
+q 0.000 g BT 380.83 282.73 Td ( Définir le nom de sauts maximum) Tj ET Q
+35.43 268.44 342.57 -24.38 re S 
+BT /F6 10.00 Tf ET
+q 0.000 g BT 38.27 258.35 Td ( Informations EIGRP) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 268.44 181.85 -24.38 re S 
+0.902 0.902 0.902 rg
+35.43 244.06 342.57 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 233.98 Td ( sh ip eigrp neighbors) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 244.06 181.85 -24.38 re B 
+q 0.000 g BT 380.83 233.98 Td ( Affiche la liste des les dialogues) Tj ET Q
+q 0.000 g BT 380.83 219.80 Td (EIGRP et leurs informations) Tj ET Q
+35.43 219.69 342.57 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 209.60 Td ( sh ip eigrp topology) Tj ET Q
+BT /F4 10.00 Tf ET
+378.00 219.69 181.85 -24.38 re S 
+q 0.000 g BT 380.83 209.60 Td ( Liste les informations nécessaires au) Tj ET Q
+q 0.000 g BT 380.83 195.43 Td (calcul de la meilleure route) Tj ET Q
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 149.79 Td (Routage OSPF) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 145.70 311.45 -24.38 re B 
+q 0.000 g BT 38.27 136.81 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+346.88 145.70 212.96 -24.38 re B 
+q 0.000 g BT 349.72 136.81 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 121.32 311.45 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 112.44 Td ( router ospf) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 71.60 112.44 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+346.88 121.32 212.96 -24.38 re B 
+q 0.000 g BT 349.72 112.44 Td ( Entre dans le mode de configuration de configuration OSPF) Tj ET Q
+35.43 96.95 311.45 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 88.06 Td ( network) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 62.94 88.06 Td ( @ IP du réseau) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 106.39 88.06 Td ( reverse mask) Tj ET Q
+BT /F4 6.00 Tf ET
+q 0.000 g BT 144.06 88.06 Td ( area) Tj ET Q
+BT /F6 6.00 Tf ET
+q 0.000 g BT 157.73 88.06 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+q 0.000 g BT 179.74 88.06 Td ( ...) Tj ET Q
+346.88 96.95 212.96 -24.38 re S 
+q 0.000 g BT 349.72 88.06 Td ( Déclaration des réseaux connectés aux interfaces du routeur) Tj ET Q
+0.902 0.902 0.902 rg
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 4/13) Tj ET Q
+
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 12 0 R>>
+endobj
+12 0 obj
+<</Length 12585>>
+stream
+2 J
+0.57 w
+BT /F4 6.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 6.00 Tf ET
+35.43 799.37 311.45 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 790.48 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 790.48 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 790.48 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 790.48 Td ( ip ospf hello-interval) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 171.98 790.48 Td ( valeur en sec.) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 211.00 790.48 Td ( ip ospf daed-interval) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 271.34 790.48 Td ( valeur en sec.) Tj ET Q
+BT /F4 6.00 Tf ET
+346.88 799.37 212.96 -38.55 re B 
+q 0.000 g BT 349.72 790.48 Td ( Définir les intervalles de mise à jour) Tj ET Q
+35.43 760.82 311.45 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 751.93 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 751.93 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 751.93 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 751.93 Td ( ip ospf cost) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 146.97 751.93 Td ( valeur) Tj ET Q
+BT /F4 6.00 Tf ET
+346.88 760.82 212.96 -24.38 re S 
+q 0.000 g BT 349.72 751.93 Td ( Modifier le coût d'une laison) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 736.44 311.45 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 727.55 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 727.55 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 727.55 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 727.55 Td ( bandwidth) Tj ET Q
+BT /F7 6.00 Tf ET
+q 0.000 g BT 143.30 727.55 Td ( valeur) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 736.44 212.96 -38.55 re B 
+q 0.000 g BT 349.72 726.35 Td ( Définir une bande passante) Tj ET Q
+35.43 697.89 311.45 -52.72 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 687.80 Td ( interface) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 82.73 687.80 Td ( interface) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 123.86 687.80 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 160.54 687.80 Td ( ip ospf message-digest-key 1 md5 7) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 38.27 673.63 Td (password) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 81.06 673.63 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 136.62 673.63 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 173.30 673.63 Td ( area) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 196.65 673.63 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 233.33 673.63 Td ( authentication) Tj ET Q
+q 0.000 g BT 38.27 659.46 Td (message-digest) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 697.89 212.96 -52.72 re S 
+q 0.000 g BT 349.72 687.80 Td ( Définir le cryptage des communications) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 645.17 311.45 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 635.08 Td ( interface) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 82.73 635.08 Td ( interface) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 123.86 635.08 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 160.54 635.08 Td ( ip ospf priority) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 233.33 635.08 Td ( valeur) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 645.17 212.96 -24.38 re B 
+q 0.000 g BT 349.72 635.08 Td ( Changer la priorité OSPF d'une interface) Tj ET Q
+35.43 620.79 311.45 -38.55 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 610.70 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 93.83 610.70 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 130.51 610.70 Td ( area) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 153.86 610.70 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 190.54 610.70 Td ( range) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 220.55 610.70 Td ( @ IP réseau) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 279.06 610.70 Td ( masque) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 620.79 212.96 -38.55 re S 
+q 0.000 g BT 349.72 610.70 Td ( Configurer la summarization de route) Tj ET Q
+q 0.000 g BT 349.72 596.53 Td (interarea) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 582.24 311.45 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 572.15 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 93.83 572.15 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 130.51 572.15 Td ( redistribute static) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 582.24 212.96 -24.38 re B 
+q 0.000 g BT 349.72 572.15 Td ( Redistribuer une route statique aux autres) Tj ET Q
+q 0.000 g BT 349.72 557.98 Td (routeurs) Tj ET Q
+35.43 557.86 311.45 -38.55 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 547.77 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 93.83 547.77 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 130.51 547.77 Td ( default-information originate always) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 557.86 212.96 -38.55 re S 
+q 0.000 g BT 349.72 547.77 Td ( Créer et avertir d'une route par défaut) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 519.31 311.45 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 509.22 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 93.83 509.22 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 130.51 509.22 Td ( area) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 153.86 509.22 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 190.54 509.22 Td ( stub) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 519.31 212.96 -24.38 re B 
+q 0.000 g BT 349.72 509.22 Td ( Définir une zone en stub) Tj ET Q
+35.43 494.93 311.45 -37.70 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 484.84 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 93.83 484.84 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 130.51 484.84 Td ( redistribute connected subnets) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 494.93 212.96 -37.70 re S 
+q 0.000 g BT 349.72 484.84 Td ( Redistribuer les routes connues dans une aire) Tj ET Q
+q 0.000 g BT 349.72 470.67 Td (qui ne sont pas configurée dans ospf) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 457.23 311.45 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 447.14 Td ( router ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 93.83 447.14 Td ( numéro) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 130.51 447.14 Td ( area 51 virtual-link) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 221.11 447.14 Td ( @ IP interface) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 457.23 212.96 -24.38 re B 
+q 0.000 g BT 349.72 447.14 Td ( Définir les "virtuals links") Tj ET Q
+35.43 432.85 311.45 -24.38 re S 
+BT /F6 10.00 Tf ET
+q 0.000 g BT 38.27 422.76 Td ( Informations OSPF) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 432.85 212.96 -24.38 re S 
+0.902 0.902 0.902 rg
+35.43 408.47 311.45 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 398.39 Td ( sh ip ospf interface) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 408.47 212.96 -24.38 re B 
+q 0.000 g BT 349.72 398.39 Td ( Vérifier les interfaces conigurées) Tj ET Q
+35.43 384.09 311.45 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 374.01 Td ( sh ip ospf) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 384.09 212.96 -24.38 re S 
+q 0.000 g BT 349.72 374.01 Td ( Information globale sur OSPF) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 359.72 311.45 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 349.63 Td ( sh ip ospf neighbor) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 359.72 212.96 -24.38 re B 
+q 0.000 g BT 349.72 349.63 Td ( Détails sur les routeurs voisins) Tj ET Q
+35.43 335.34 311.45 -24.38 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 325.25 Td ( sh ip ospf database) Tj ET Q
+BT /F4 10.00 Tf ET
+346.88 335.34 212.96 -24.38 re S 
+q 0.000 g BT 349.72 325.25 Td ( Affiche la base de donnée topologique) Tj ET Q
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 265.44 Td (Routage IS-IS) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 261.35 357.41 -24.38 re B 
+q 0.000 g BT 38.27 252.47 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+392.84 261.35 167.00 -24.38 re B 
+q 0.000 g BT 395.68 252.47 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 236.98 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 228.09 Td ( router isis) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 236.98 167.00 -24.38 re B 
+q 0.000 g BT 395.68 228.09 Td ( Entre dans le mode de configuration de configuration OSPF) Tj ET Q
+35.43 212.60 357.41 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 203.71 Td ( net 49.0001.2222.2222.2222.00) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 212.60 167.00 -24.38 re S 
+q 0.000 g BT 395.68 203.71 Td ( Déclaration des réseaux connectés aux interfaces du) Tj ET Q
+q 0.000 g BT 395.68 189.54 Td (routeur) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 188.22 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 179.33 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 179.33 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 179.33 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 179.33 Td ( ip address) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 143.31 179.33 Td ( adress) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 162.98 179.33 Td ( mask) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 178.99 179.33 Td ( ip router isis) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 188.22 167.00 -24.38 re B 
+q 0.000 g BT 395.68 179.33 Td ( Configuration de l'interface) Tj ET Q
+35.43 163.84 357.41 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 154.96 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 154.96 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 154.96 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 154.96 Td ( isis hello-interval) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 162.32 154.96 Td ( valeur en sec.) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 163.84 167.00 -24.38 re S 
+q 0.000 g BT 395.68 154.96 Td ( Changer l'intervalle des mises à jour "Hello") Tj ET Q
+0.902 0.902 0.902 rg
+35.43 139.46 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 130.58 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 130.58 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 130.58 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 130.58 Td ( isis password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 152.98 130.58 Td ( password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 180.32 130.58 Td ( level-2) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 139.46 167.00 -24.38 re B 
+q 0.000 g BT 395.68 130.58 Td ( Configurer l'authentification is-is de l'interface) Tj ET Q
+35.43 115.09 357.41 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 106.20 Td ( router isis) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 68.95 106.20 Td ( area-password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 112.96 106.20 Td ( password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 140.30 106.20 Td ( domain-password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 193.31 106.20 Td ( password) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 115.09 167.00 -38.55 re S 
+q 0.000 g BT 395.68 106.20 Td ( Définir le mot de passe du domaine et/ou de l'aire) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 76.54 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 67.65 Td ( ip host) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 59.60 67.65 Td ( hostname) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 87.62 67.65 Td ( @ IP interface) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 76.54 167.00 -24.38 re B 
+q 0.000 g BT 395.68 67.65 Td ( Définir des raccourcis telnet) Tj ET Q
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 5/13) Tj ET Q
+
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [42.52 21.01 174.68 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [42.52 21.01 174.68 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 14 0 R>>
+endobj
+14 0 obj
+<</Length 9883>>
+stream
+2 J
+0.57 w
+BT /F4 6.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 6.00 Tf ET
+35.43 799.37 357.41 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 790.48 Td ( router isis) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 68.95 790.48 Td ( is-type level-) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 106.96 790.48 Td (1-2 - 1 - 2) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 132.97 790.48 Td ( ou) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 141.31 790.48 Td ( isis circuit-type level-2-only) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 799.37 167.00 -38.55 re S 
+q 0.000 g BT 395.68 790.48 Td ( Définir le type du routeur IS-IS) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 760.82 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 751.93 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 751.93 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 751.93 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 751.93 Td ( isis password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 152.98 751.93 Td ( password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 180.32 751.93 Td ( level-1) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 760.82 167.00 -24.38 re B 
+q 0.000 g BT 395.68 751.93 Td ( Définir un mot de passe pour l'authentification de level) Tj ET Q
+35.43 736.44 357.41 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 727.55 Td ( router isis) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 68.95 727.55 Td ( summury-address) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 122.63 727.55 Td ( @ IP) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 137.72 727.55 Td ( masque) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 160.73 727.55 Td ( level-1 - level-2 - level-1-2) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 736.44 167.00 -38.55 re S 
+q 0.000 g BT 395.68 727.55 Td ( Summury Adress) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 697.89 357.41 -24.38 re B 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 689.00 Td ( Diagnostics) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 697.89 167.00 -24.38 re B 
+35.43 673.51 357.41 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 664.63 Td ( sh clns neighbors) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 673.51 167.00 -24.38 re S 
+q 0.000 g BT 395.68 664.63 Td ( Voir les routeurs voisins) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 649.13 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 640.25 Td ( sh isis database) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 649.13 167.00 -24.38 re B 
+q 0.000 g BT 395.68 640.25 Td ( Afficher la base de donnée IS-IS) Tj ET Q
+35.43 624.76 357.41 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 615.87 Td ( sh clns route) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 624.76 167.00 -24.38 re S 
+q 0.000 g BT 395.68 615.87 Td ( Afficher la table de routage IS-IS) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 600.38 357.41 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 591.49 Td ( sh isis spf-log) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 600.38 167.00 -24.38 re B 
+q 0.000 g BT 395.68 591.49 Td ( Afficher les logs des opérations SPF) Tj ET Q
+35.43 576.00 357.41 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 567.11 Td ( sh isis topology) Tj ET Q
+BT /F4 6.00 Tf ET
+392.84 576.00 167.00 -24.38 re S 
+q 0.000 g BT 395.68 567.11 Td ( Affiche la topologie IS-IS) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 506.10 Td (Routage BGP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 7.23 Tf ET
+BT /F1 7.23 Tf ET
+1.000 1.000 0.000 rg
+36.30 502.02 323.48 -24.38 re B 
+q 0.000 g BT 39.14 492.76 Td ( Commandes) Tj ET Q
+BT /F4 7.23 Tf ET
+1.000 g
+BT /F1 7.23 Tf ET
+1.000 1.000 0.000 rg
+359.78 502.02 199.20 -24.38 re B 
+q 0.000 g BT 362.62 492.76 Td ( Détails) Tj ET Q
+BT /F4 7.23 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+36.30 477.64 323.48 -24.38 re B 
+BT /F1 7.23 Tf ET
+q 0.000 g BT 39.14 468.38 Td ( router bgp) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F6 7.23 Tf ET
+q 0.000 g BT 77.28 468.38 Td ( zone) Tj ET Q
+BT /F4 7.23 Tf ET
+359.78 477.64 199.20 -24.38 re B 
+q 0.000 g BT 362.62 468.38 Td ( Entre dans le mode de configuration de configuration BGP) Tj ET Q
+36.30 453.26 323.48 -24.38 re S 
+BT /F1 7.23 Tf ET
+q 0.000 g BT 39.14 444.01 Td ( neighbor) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F6 7.23 Tf ET
+q 0.000 g BT 72.06 444.01 Td ( @ IP interface distante) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F1 7.23 Tf ET
+q 0.000 g BT 147.28 444.01 Td ( remote-as) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F6 7.23 Tf ET
+q 0.000 g BT 183.82 444.01 Td ( zone distante) Tj ET Q
+BT /F4 7.23 Tf ET
+359.78 453.26 199.20 -24.38 re S 
+q 0.000 g BT 362.62 444.01 Td ( Configuration de l'équipement directement connecté) Tj ET Q
+0.902 0.902 0.902 rg
+36.30 428.88 323.48 -24.38 re B 
+BT /F1 7.23 Tf ET
+q 0.000 g BT 39.14 419.63 Td ( network) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F6 7.23 Tf ET
+q 0.000 g BT 68.85 419.63 Td ( @ IP réseau) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F1 7.23 Tf ET
+q 0.000 g BT 111.13 419.63 Td ( mask) Tj ET Q
+BT /F4 7.23 Tf ET
+BT /F6 7.23 Tf ET
+q 0.000 g BT 131.62 419.63 Td ( masque) Tj ET Q
+BT /F4 7.23 Tf ET
+359.78 428.88 199.20 -24.38 re B 
+q 0.000 g BT 362.62 419.63 Td ( Configuration de l'interface) Tj ET Q
+36.30 404.50 323.48 -24.38 re S 
+BT /F1 7.23 Tf ET
+q 0.000 g BT 39.14 395.25 Td ( synchronization) Tj ET Q
+BT /F4 7.23 Tf ET
+359.78 404.50 199.20 -24.38 re S 
+q 0.000 g BT 362.62 395.25 Td ( Active la synchronisatio entre les équipements BGP) Tj ET Q
+0.902 0.902 0.902 rg
+36.30 380.13 323.48 -24.38 re B 
+BT /F1 7.23 Tf ET
+q 0.000 g BT 39.14 370.87 Td ( sh ip bgp) Tj ET Q
+BT /F4 7.23 Tf ET
+359.78 380.13 199.20 -24.38 re B 
+q 0.000 g BT 362.62 370.87 Td ( Informations globale sur BGP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 310.23 Td (DHCP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 306.14 390.63 -24.38 re B 
+q 0.000 g BT 38.27 297.26 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+426.06 306.14 133.78 -24.38 re B 
+q 0.000 g BT 428.90 297.26 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 281.76 390.63 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 272.88 Td ( service dhcp) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 281.76 133.78 -24.38 re B 
+q 0.000 g BT 428.90 272.88 Td ( Activation du service DHCP) Tj ET Q
+35.43 257.39 390.63 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 248.50 Td ( ip dhcp pool) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 75.61 248.50 Td ( nom) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 88.94 248.50 Td ( network) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 113.62 248.50 Td ( @ Ip du réseau) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 156.40 248.50 Td ( masque) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 257.39 133.78 -24.38 re S 
+q 0.000 g BT 428.90 248.50 Td ( Configuration du pool DHCP) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 233.01 390.63 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 224.12 Td ( ip dhcp excluded-address) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 113.96 224.12 Td ( @ IP exclue) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 148.06 224.12 Td ( @ IP exclue) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 233.01 133.78 -24.38 re B 
+q 0.000 g BT 428.90 224.12 Td ( Configuration des exclusions) Tj ET Q
+35.43 208.63 390.63 -52.72 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 199.74 Td ( ip dhcp pool) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 75.61 199.74 Td ( nom) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 88.94 199.74 Td ( default-router) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 129.61 199.74 Td ( @ IP interface du routeur) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 198.40 199.74 Td ( dns-server) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 230.75 199.74 Td ( adresse IP du serveur DNS) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 305.44 199.74 Td ( netbios-name-server) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 366.13 199.74 Td ( @ IP du serveur) Tj ET Q
+q 0.000 g BT 38.27 185.57 Td (WINS) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 53.93 185.57 Td ( domain-name) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 94.61 185.57 Td ( xyz.net) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 208.63 133.78 -52.72 re S 
+q 0.000 g BT 428.90 199.74 Td ( Configuration des options DHCP) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 155.91 390.63 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 147.02 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 147.02 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 147.02 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 147.02 Td ( ip helper-address) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 163.31 147.02 Td ( @ IP du serveur DHCP) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 155.91 133.78 -24.38 re B 
+q 0.000 g BT 428.90 147.02 Td ( Configuration de l'agent relais) Tj ET Q
+35.43 131.53 390.63 -37.70 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 122.64 Td ( sh ip dhcp binding) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 131.53 133.78 -37.70 re S 
+q 0.000 g BT 428.90 122.64 Td ( Affiche la liste des clients DHCP actuellement) Tj ET Q
+q 0.000 g BT 428.90 108.47 Td (ayant obtenu un bail) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 93.83 390.63 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 84.94 Td ( sh ip dhcp conflict) Tj ET Q
+BT /F4 6.00 Tf ET
+426.06 93.83 133.78 -24.38 re B 
+q 0.000 g BT 428.90 84.94 Td ( Affiche les conflits d'adresses) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 42.52 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 6/13) Tj ET Q
+
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 16 0 R>>
+endobj
+16 0 obj
+<</Length 9863>>
+stream
+2 J
+0.57 w
+BT /F1 10.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 789.28 Td (NAT) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 785.20 289.09 -24.38 re B 
+q 0.000 g BT 38.27 776.31 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+324.53 785.20 235.32 -24.38 re B 
+q 0.000 g BT 327.36 776.31 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 760.82 289.09 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 751.93 Td ( ip route 0.0.0.0 0.0.0.0) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 101.97 751.93 Td ( interface coté Web) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 760.82 235.32 -24.38 re B 
+q 0.000 g BT 327.36 751.93 Td ( Création d'une route par défaut) Tj ET Q
+35.43 736.44 289.09 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 727.55 Td ( access-list 1 permit) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 95.63 727.55 Td ( réseau interne à autoriser) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 165.66 727.55 Td ( reverse mask) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 736.44 235.32 -38.55 re S 
+q 0.000 g BT 327.36 727.55 Td ( ACL qui défini les utilisateurs interne) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 697.89 289.09 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 689.00 Td ( ip nat inside source static) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 113.63 689.00 Td ( @ IP d'un hôte du LAN) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 176.57 689.00 Td ( @ IP publique) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 697.89 235.32 -38.55 re B 
+q 0.000 g BT 327.36 689.00 Td ( Dans ce cas on attribue une adresse Publique à un poste choisi du LAN) Tj ET Q
+35.43 659.34 289.09 -52.72 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 650.45 Td ( ip nat pool public) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.61 650.45 Td ( @ IP publique début) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 145.73 650.45 Td ( @ IP publique fin) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 193.18 650.45 Td ( netmask) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 219.19 650.45 Td ( masque) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 242.20 650.45 Td ( ip nat source list 1 pool) Tj ET Q
+q 0.000 g BT 38.27 636.28 Td (public) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 659.34 235.32 -52.72 re S 
+q 0.000 g BT 327.36 650.45 Td ( Attribution dynamique d'adresse publique via un pool d'adresse) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 606.61 289.09 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 597.73 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 597.73 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 597.73 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 597.73 Td ( ip nat inside) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 606.61 235.32 -24.38 re B 
+q 0.000 g BT 327.36 597.73 Td ( Définition de l'interface située coté INSIDE) Tj ET Q
+35.43 582.24 289.09 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 573.35 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 573.35 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 573.35 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 573.35 Td ( ip nat outside) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 582.24 235.32 -24.38 re S 
+q 0.000 g BT 327.36 573.35 Td ( Définition de l'interface située coté OUTSIDE) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 557.86 289.09 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 548.97 Td ( ip nat inside source static tcp) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 124.30 548.97 Td ( @ IP hôte LAN) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 166.07 548.97 Td ( 80) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 174.41 548.97 Td ( @ IP publique) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 213.86 548.97 Td ( 80 extendable) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 557.86 235.32 -38.55 re B 
+q 0.000 g BT 327.36 548.97 Td ( Rediriger le port 80 d'un serveur web interne avec l'adresse IP publique par le NAT) Tj ET Q
+q 0.000 g BT 327.36 534.80 Td (\(PREROUTING\)) Tj ET Q
+35.43 519.31 289.09 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 510.42 Td ( default-information originate) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 519.31 235.32 -24.38 re S 
+q 0.000 g BT 327.36 510.42 Td ( Envoi la route par défaut aux autres routeurs du réseau) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 494.93 289.09 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 486.04 Td ( sh ip nat translations) Tj ET Q
+BT /F4 6.00 Tf ET
+324.53 494.93 235.32 -24.38 re B 
+q 0.000 g BT 327.36 486.04 Td ( Afficher les translations d'adresses) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 425.03 Td (PAT) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 420.95 398.71 -24.38 re B 
+q 0.000 g BT 38.27 412.06 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+434.15 420.95 125.70 -24.38 re B 
+q 0.000 g BT 436.98 412.06 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 396.57 398.71 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 387.68 Td ( ip route 0.0.0.0 0.0.0.0) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 101.97 387.68 Td ( interface coté Web) Tj ET Q
+BT /F4 6.00 Tf ET
+434.15 396.57 125.70 -24.38 re B 
+q 0.000 g BT 436.98 387.68 Td ( Création d'une route par défaut) Tj ET Q
+35.43 372.19 398.71 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 363.30 Td ( access-list 1 permit) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 95.63 363.30 Td ( réseau interne à autoriser) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 165.66 363.30 Td ( reverse mask) Tj ET Q
+BT /F4 6.00 Tf ET
+434.15 372.19 125.70 -24.38 re S 
+q 0.000 g BT 436.98 363.30 Td ( ACL qui défini les utilisateurs interne) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 347.81 398.71 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 338.92 Td ( ip nat inside source list 1) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 111.63 338.92 Td ( interface coté Web \(adresse Ip publique\)) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 221.35 338.92 Td ( overload) Tj ET Q
+BT /F4 6.00 Tf ET
+434.15 347.81 125.70 -38.55 re B 
+q 0.000 g BT 436.98 338.92 Td ( Définition du PAT sur l'adresse publique) Tj ET Q
+35.43 309.26 398.71 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 300.37 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 300.37 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 300.37 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 300.37 Td ( ip nat inside) Tj ET Q
+BT /F4 6.00 Tf ET
+434.15 309.26 125.70 -24.38 re S 
+q 0.000 g BT 436.98 300.37 Td ( Définition de l'interface située coté INSIDE) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 284.88 398.71 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 276.00 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 276.00 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 276.00 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 276.00 Td ( ip nat outside) Tj ET Q
+BT /F4 6.00 Tf ET
+434.15 284.88 125.70 -24.38 re B 
+q 0.000 g BT 436.98 276.00 Td ( Définition de l'interface située coté) Tj ET Q
+q 0.000 g BT 436.98 261.82 Td (OUTSIDE) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 214.98 Td (VLAN - VTP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 210.90 299.25 -24.38 re B 
+q 0.000 g BT 38.27 202.01 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+334.68 210.90 225.17 -24.38 re B 
+q 0.000 g BT 337.52 202.01 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 186.52 299.25 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 177.63 Td ( vlan database) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 186.52 225.17 -24.38 re B 
+q 0.000 g BT 337.52 177.63 Td ( Entre dans le mode de configuration des VLANs) Tj ET Q
+35.43 162.14 299.25 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 153.26 Td ( vlan) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 51.94 153.26 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 73.95 153.26 Td ( name) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 91.29 153.26 Td ( nom) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 162.14 225.17 -24.38 re S 
+q 0.000 g BT 337.52 153.26 Td ( Création ou entre dans la configuration du vlan choisi) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 137.76 299.25 -24.38 re B 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 128.88 Td ( VTP) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 137.76 225.17 -24.38 re B 
+35.43 113.39 299.25 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 104.50 Td ( vtp domain) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 71.94 104.50 Td ( nom domaine VTP) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 113.39 225.17 -24.38 re S 
+q 0.000 g BT 337.52 104.50 Td ( Définir le nom du domaine VTP) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 89.01 299.25 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 80.12 Td ( vtp mode) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 66.61 80.12 Td ( client - server - transparent) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 89.01 225.17 -24.38 re B 
+q 0.000 g BT 337.52 80.12 Td ( Choisir le mode de fonctionnement de VTP) Tj ET Q
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 7/13) Tj ET Q
+
+endstream
+endobj
+17 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 18 0 R>>
+endobj
+18 0 obj
+<</Length 10174>>
+stream
+2 J
+0.57 w
+BT /F4 6.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 6.00 Tf ET
+35.43 799.37 299.25 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 790.48 Td ( vtp password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 78.61 790.48 Td ( mot de passe) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 799.37 225.17 -24.38 re S 
+q 0.000 g BT 337.52 790.48 Td ( Définir un mot de passe VTP) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 774.99 299.25 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 766.11 Td ( vtp version) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 71.95 766.11 Td ( 1 - 2) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 774.99 225.17 -24.38 re B 
+q 0.000 g BT 337.52 766.11 Td ( Choisir la version de VTP) Tj ET Q
+35.43 750.61 299.25 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 741.73 Td ( vtp pruning) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 750.61 225.17 -24.38 re S 
+q 0.000 g BT 337.52 741.73 Td ( Active le mode pruning) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 726.24 299.25 -24.38 re B 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 717.35 Td ( Affecter les VLANS aux ports) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 726.24 225.17 -24.38 re B 
+35.43 701.86 299.25 -52.72 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 692.97 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 692.97 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 692.97 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 111.63 692.97 Td ( ou) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 119.97 692.97 Td ( interface range) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 164.65 692.97 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 189.33 692.97 Td ( 0 - N) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 204.00 692.97 Td ( switchport mode access) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 275.36 692.97 Td ( switchport access) Tj ET Q
+q 0.000 g BT 38.27 678.80 Td (vlan) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 50.27 678.80 Td ( name) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 701.86 225.17 -52.72 re S 
+q 0.000 g BT 337.52 692.97 Td ( Activer le VLAN sur le ou les interfaces) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 649.13 299.25 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 640.25 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 640.25 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 640.25 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 640.25 Td ( switchport trunk encapsulation dot1q) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 220.31 640.25 Td ( switchport mode trunk) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 649.13 225.17 -38.55 re B 
+q 0.000 g BT 337.52 640.25 Td ( Activer le mode trunk sur le port) Tj ET Q
+35.43 610.58 299.25 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 601.70 Td ( switchport trunk pruning vlan) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 124.61 601.70 Td ( name) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 610.58 225.17 -24.38 re S 
+q 0.000 g BT 337.52 601.70 Td ( Active le pruning sur un port trunk) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 586.20 299.25 -37.70 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 577.32 Td ( ip default-gateway) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 92.28 577.32 Td ( @ IP passerelle par défaut) Tj ET Q
+BT /F4 6.00 Tf ET
+334.68 586.20 225.17 -37.70 re B 
+q 0.000 g BT 337.52 577.32 Td ( Indique la passerelle par défaut lors de routage inter-vlans, à mettre en place sur) Tj ET Q
+q 0.000 g BT 337.52 563.15 Td (les switchs) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 502.98 Td (Configuration SNMP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 498.90 302.96 -24.38 re B 
+q 0.000 g BT 38.27 490.01 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+338.40 498.90 221.45 -24.38 re B 
+q 0.000 g BT 341.23 490.01 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 474.52 302.96 -52.72 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 465.63 Td ( snmp-server location) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 100.62 465.63 Td ( zone géographique de l'équipement) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 451.46 Td ( snmp-server contact) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 98.95 451.46 Td ( e-mail ou nom du contact) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 474.52 221.45 -52.72 re B 
+q 0.000 g BT 341.23 465.63 Td ( Informations sur l'équipement) Tj ET Q
+35.43 421.80 302.96 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 412.91 Td ( access-list 99 permit) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 98.96 412.91 Td ( @ IP hôte autorisé) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 421.80 221.45 -24.38 re S 
+q 0.000 g BT 341.23 412.91 Td ( Création d'une ACL qui autorise un hôte à effectuer du SNMP avec cet) Tj ET Q
+q 0.000 g BT 341.23 398.74 Td (équipement) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 397.42 302.96 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 388.53 Td ( snmp-server community) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 109.62 388.53 Td ( nom communauté privée) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 177.31 388.53 Td ( RW 99) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 397.42 221.45 -38.55 re B 
+q 0.000 g BT 341.23 388.53 Td ( Création de la communauté privée, RW signifie Lecture et écriture, elle est liée a) Tj ET Q
+q 0.000 g BT 341.23 374.36 Td (l'ACL 99) Tj ET Q
+35.43 358.87 302.96 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 349.98 Td ( snmp-server community) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 109.62 349.98 Td ( nom communauté publique) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 183.65 349.98 Td ( RO 99) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 358.87 221.45 -38.55 re S 
+q 0.000 g BT 341.23 349.98 Td ( Création de la communauté privée, RO signifie Lecture seule, elle est liée a) Tj ET Q
+q 0.000 g BT 341.23 335.81 Td (l'ACL 99) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 320.32 302.96 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 311.43 Td ( snmp-server trap-source) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 110.62 311.43 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 320.32 221.45 -24.38 re B 
+q 0.000 g BT 341.23 311.43 Td ( Interface source des traps) Tj ET Q
+35.43 295.94 302.96 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 287.05 Td ( snmp-server enable traps) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 295.94 221.45 -24.38 re S 
+q 0.000 g BT 341.23 287.05 Td ( Activation de toutes les traps qui vont être envoyée aux hôtes autorisé) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 271.56 302.96 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 262.67 Td ( snmp authentication linkdown linkup coldstart warmstart ...) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 271.56 221.45 -38.55 re B 
+q 0.000 g BT 341.23 262.67 Td ( Activation des traps sélectionner seulement) Tj ET Q
+35.43 233.01 302.96 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 224.12 Td ( snmp-server host) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 90.28 224.12 Td ( @ IP Hôte) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 119.72 224.12 Td ( traps) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 136.06 224.12 Td ( communauté) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 233.01 221.45 -24.38 re S 
+q 0.000 g BT 341.23 224.12 Td ( Activer l'accès SNMP à un hôte en version 1) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 208.63 302.96 -24.38 re B 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 199.74 Td ( Version 3 & Authentification) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 208.63 221.45 -24.38 re B 
+35.43 184.25 302.96 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 175.37 Td ( access-list 99 permit) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 98.96 175.37 Td ( @ IP hôte) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 161.19 Td ( access-list 99 deny any) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 184.25 221.45 -38.55 re S 
+q 0.000 g BT 341.23 175.37 Td ( Création d'une ACL qui autorise un hôte à effectuer du SNMP avec cet) Tj ET Q
+q 0.000 g BT 341.23 161.19 Td (équipement) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 145.70 302.96 -52.72 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 136.81 Td ( snmp-server group) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 94.61 136.81 Td ( Nom du groupe) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 137.63 136.81 Td ( v3 auth readview) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 187.66 136.81 Td ( nom groupe lecture) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 241.01 136.81 Td ( write) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 256.69 136.81 Td ( nom groupe écriture) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 312.04 136.81 Td ( notify) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 122.64 Td (nom du groupe) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 78.62 122.64 Td ( access 99) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 145.70 221.45 -52.72 re B 
+q 0.000 g BT 341.23 136.81 Td ( Création d'un groupe) Tj ET Q
+35.43 92.98 302.96 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 84.09 Td ( snmp-server user) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 90.29 84.09 Td ( nom d'utilisateur) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 135.45 84.09 Td ( nom du groupe) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 177.47 84.09 Td ( v3 auth md5) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 214.15 84.09 Td ( password) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 241.49 84.09 Td ( access 99) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 92.98 221.45 -38.55 re S 
+q 0.000 g BT 341.23 84.09 Td ( Création d'un utilisateur) Tj ET Q
+0.902 0.902 0.902 rg
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 8/13) Tj ET Q
+
+endstream
+endobj
+19 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 20 0 R>>
+endobj
+20 0 obj
+<</Length 7087>>
+stream
+2 J
+0.57 w
+BT /F4 6.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 6.00 Tf ET
+35.43 799.37 302.96 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 790.48 Td ( snmp-server enable traps) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 799.37 221.45 -24.38 re B 
+q 0.000 g BT 341.23 790.48 Td ( Activation des traps comme dans la version 1) Tj ET Q
+35.43 774.99 302.96 -38.55 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 766.11 Td ( snmp-server host) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 90.28 766.11 Td ( @ IP Hôte) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 119.72 766.11 Td ( traps version 3 auth) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 178.40 766.11 Td ( nom de l'utilisateur) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 774.99 221.45 -38.55 re S 
+q 0.000 g BT 341.23 766.11 Td ( Activer l'accès SNMP à un hôte en version 3 avec l'authentification) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 736.44 302.96 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 727.55 Td ( snmp-server trap-source) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 110.62 727.55 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 736.44 221.45 -24.38 re B 
+q 0.000 g BT 341.23 727.55 Td ( Interface source des traps) Tj ET Q
+35.43 712.06 302.96 -24.38 re S 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 703.18 Td ( Diagnostics) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 712.06 221.45 -24.38 re S 
+0.902 0.902 0.902 rg
+35.43 687.69 302.96 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 678.80 Td ( show snmp groups) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 687.69 221.45 -24.38 re B 
+q 0.000 g BT 341.23 678.80 Td ( Voir les groupes SNMP) Tj ET Q
+35.43 663.31 302.96 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 654.42 Td ( show snmp user) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 663.31 221.45 -24.38 re S 
+q 0.000 g BT 341.23 654.42 Td ( Voir les utilisateurs SNMP) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 638.93 302.96 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 630.04 Td ( debug snmp headers) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 638.93 221.45 -24.38 re B 
+q 0.000 g BT 341.23 630.04 Td ( Voir les entêtes des trames SNMP qui circulent) Tj ET Q
+35.43 614.55 302.96 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 605.66 Td ( debug snmp packets) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 614.55 221.45 -24.38 re S 
+q 0.000 g BT 341.23 605.66 Td ( Voir les trames SNMP qui circulent) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 590.17 302.96 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 581.29 Td ( debug snmp sessions) Tj ET Q
+BT /F4 6.00 Tf ET
+338.40 590.17 221.45 -24.38 re B 
+q 0.000 g BT 341.23 581.29 Td ( Voir les sessions SNMP ouvertes) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 520.28 Td (Wifi & Radius) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 516.19 315.40 -24.38 re B 
+q 0.000 g BT 38.27 507.30 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+350.83 516.19 209.02 -24.38 re B 
+q 0.000 g BT 353.66 507.30 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 491.81 315.40 -116.50 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 482.92 Td ( dot11 ssid) Tj ET Q
+BT /F7 6.00 Tf ET
+q 0.000 g BT 69.61 482.92 Td ( nom SSID) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 446.29 Td ( authentication open) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 432.12 Td ( max-association 10) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 417.95 Td ( infrastructure-ssid) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 403.77 Td ( guest-mode) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 491.81 209.02 -116.50 re B 
+q 0.000 g BT 353.66 481.72 Td ( Configuration du SSID et ses options) Tj ET Q
+35.43 375.31 315.40 -38.55 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 365.22 Td ( int dot11Radio 0) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 351.05 Td ( power local) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 96.07 351.05 Td ( 1 5 20 30 50) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 375.31 209.02 -38.55 re S 
+q 0.000 g BT 353.66 365.22 Td ( Puissance du signal) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 336.76 315.40 -81.07 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 326.67 Td ( int dot11radio 0) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 312.50 Td ( station-role repeater) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 298.32 Td ( dot11 extension aironet) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 153.30 298.32 Td ( parent 1) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 194.98 298.32 Td ( @ MAC de la borne principale) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 284.15 Td (ssid) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 58.28 284.15 Td ( SSID de la borne principale) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 182.78 284.15 Td ( infrastructure-ssid) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 336.76 209.02 -81.07 re B 
+q 0.000 g BT 353.66 326.67 Td ( Configurer un point d'accès en répéteur de) Tj ET Q
+q 0.000 g BT 353.66 312.50 Td (signal) Tj ET Q
+35.43 255.69 315.40 -95.24 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 245.60 Td ( username) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 88.29 245.60 Td ( Login) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 115.53 245.60 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 164.99 245.60 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 231.43 Td ( no username Cisco password Cisco) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 217.25 Td ( servie password-encryption) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 203.08 Td ( line con 0) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 188.91 Td ( login local) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 174.73 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 87.73 174.73 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 255.69 209.02 -95.24 re S 
+q 0.000 g BT 353.66 245.60 Td ( Ajouter une authentification pour l'accès par) Tj ET Q
+q 0.000 g BT 353.66 231.43 Td (terminal) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 160.44 315.40 -38.55 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 150.35 Td ( clock set) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 83.85 150.35 Td ( heure) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 112.20 150.35 Td ( date) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 136.18 Td ( clock timezone paris +1) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 160.44 209.02 -38.55 re B 
+q 0.000 g BT 353.66 150.35 Td ( Configurer le fuseau horaire et la date) Tj ET Q
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 524.77 14.61 Td (Page 9/13) Tj ET Q
+
+endstream
+endobj
+21 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [42.52 21.01 174.68 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [42.52 21.01 174.68 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 22 0 R>>
+endobj
+22 0 obj
+<</Length 5926>>
+stream
+2 J
+0.57 w
+BT /F4 10.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 10.00 Tf ET
+35.43 799.37 315.40 -109.42 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 789.28 Td ( crypto key generate rsa) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 775.11 Td ( ip ssh time-out 15) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 760.94 Td ( ip ssh authentication-retries 3) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 746.76 Td ( username) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 88.29 746.76 Td ( login) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 112.19 746.76 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 161.65 746.76 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 732.59 Td (line vty 0 4) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 718.42 Td ( transport input ssh) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 704.24 Td ( login local) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 799.37 209.02 -109.42 re S 
+q 0.000 g BT 353.66 789.28 Td ( Configurer SSH) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 689.95 315.40 -24.38 re B 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 679.87 Td ( username) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 88.29 679.87 Td ( login) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 112.19 679.87 Td ( privilege 15 password 0) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 227.80 679.87 Td ( password) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 689.95 209.02 -24.38 re B 
+q 0.000 g BT 353.66 679.87 Td ( Définir un mot de passe pour le compte) Tj ET Q
+q 0.000 g BT 353.66 665.69 Td (admin & SSH) Tj ET Q
+35.43 665.58 315.40 -52.72 re S 
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 655.49 Td ( access-list 101 deny icmp any any) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 641.32 Td ( interface dot11Radio 0) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 38.27 627.14 Td ( ip access-group 101 in) Tj ET Q
+BT /F4 10.00 Tf ET
+350.83 665.58 209.02 -52.72 re S 
+q 0.000 g BT 353.66 655.49 Td ( Exemple d'ACL bloquant les requêtes ICMP) Tj ET Q
+q 0.000 g BT 353.66 641.32 Td (entrante sur l'interface dot11Radio 0) Tj ET Q
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 567.33 Td (spanning-tree) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 42.52 531.90 Td ( Configuration par l'exemple, ici deux switchs et une boucle) Tj ET Q
+BT /F4 10.00 Tf ET
+q 128.58 0 0 104.77 240.44 401.78 cm /I3 Do Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 387.61 316.39 -24.38 re B 
+q 0.000 g BT 38.27 378.72 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+351.82 387.61 208.02 -24.38 re B 
+q 0.000 g BT 354.66 378.72 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 363.23 316.39 -24.38 re B 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 354.35 Td ( SW-1) Tj ET Q
+BT /F4 6.00 Tf ET
+351.82 363.23 208.02 -24.38 re B 
+35.43 338.85 316.39 -66.90 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 329.97 Td ( spanning-tree mode) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 97.28 329.97 Td ( rapid-pvst) Tj ET Q
+BT /F4 6.00 Tf ET
+q 0.000 g BT 127.95 329.97 Td ( ou) Tj ET Q
+BT /F1 6.00 Tf ET
+q 0.000 g BT 136.29 329.97 Td ( pvst) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 315.79 Td (interface FastEthernet0/1) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 301.62 Td (load-interval 30) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 287.45 Td (spanning-tree vlan 1 port-priority 200) Tj ET Q
+BT /F4 6.00 Tf ET
+351.82 338.85 208.02 -66.90 re S 
+q 0.000 g BT 354.66 329.97 Td ( Configuration de l'interface Ethernet, lien backup qui a la priorité la plus) Tj ET Q
+q 0.000 g BT 354.66 315.79 Td (faible) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 271.96 316.39 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 263.07 Td ( interface GigabitEthernet0/2) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 248.90 Td (spanning-tree vlan 1 port-priority 100) Tj ET Q
+BT /F4 6.00 Tf ET
+351.82 271.96 208.02 -38.55 re B 
+q 0.000 g BT 354.66 263.07 Td ( Configuration de l'interface fibre, lien principal qui a la priorité la plus) Tj ET Q
+q 0.000 g BT 354.66 248.90 Td (importante) Tj ET Q
+35.43 233.40 316.39 -24.38 re S 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 224.52 Td ( SW-2) Tj ET Q
+BT /F4 6.00 Tf ET
+351.82 233.40 208.02 -24.38 re S 
+0.902 0.902 0.902 rg
+35.43 209.03 316.39 -95.24 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 200.14 Td ( spanning-tree mode) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 97.28 200.14 Td ( rapid-pvst) Tj ET Q
+BT /F4 6.00 Tf ET
+q 0.000 g BT 127.95 200.14 Td ( ou) Tj ET Q
+BT /F1 6.00 Tf ET
+q 0.000 g BT 136.29 200.14 Td ( pvst) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 185.97 Td (interface FastEthernet0/1) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 171.79 Td (load-interval 30) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 157.62 Td (spanning-tree vlan 1 port-priority 200) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 144.29 157.62 Td ( interface GigabitEthernet0/2) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 143.45 Td (spanning-tree vlan 1 port-priority 100) Tj ET Q
+BT /F4 6.00 Tf ET
+351.82 209.03 208.02 -95.24 re B 
+q 0.000 g BT 354.66 200.14 Td ( La même chose sur le SW-2) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 10.00 Tf ET
+q 0.000 g BT 42.52 68.26 Td ( Deuxième cas, 3 switchs, dont un est le coeur de réseau) Tj ET Q
+BT /F4 10.00 Tf ET
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 42.52 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 522.54 14.61 Td (Page 10/13) Tj ET Q
+
+endstream
+endobj
+23 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 24 0 R>>
+endobj
+24 0 obj
+<</Length 7355>>
+stream
+2 J
+0.57 w
+BT /F4 10.00 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 10.00 Tf ET
+q 283.69 0 0 150.35 162.88 649.02 cm /I4 Do Q
+BT /F4 6.68 Tf ET
+BT /F1 6.68 Tf ET
+1.000 1.000 0.000 rg
+36.10 634.85 277.95 -24.38 re B 
+q 0.000 g BT 38.94 625.76 Td ( Commandes) Tj ET Q
+BT /F4 6.68 Tf ET
+1.000 g
+BT /F1 6.68 Tf ET
+1.000 1.000 0.000 rg
+314.05 634.85 245.13 -24.38 re B 
+q 0.000 g BT 316.89 625.76 Td ( Détails) Tj ET Q
+BT /F4 6.68 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+36.10 610.47 277.95 -24.38 re B 
+BT /F6 6.68 Tf ET
+q 0.000 g BT 38.94 601.38 Td ( SW-CORE) Tj ET Q
+BT /F4 6.68 Tf ET
+314.05 610.47 245.13 -24.38 re B 
+36.10 586.09 277.95 -38.55 re S 
+BT /F1 6.68 Tf ET
+q 0.000 g BT 38.94 577.00 Td ( spanning-tree mode) Tj ET Q
+BT /F4 6.68 Tf ET
+BT /F1 6.68 Tf ET
+q 0.000 g BT 104.63 577.00 Td ( rapid-pvst) Tj ET Q
+BT /F4 6.68 Tf ET
+q 0.000 g BT 138.77 577.00 Td ( ou) Tj ET Q
+BT /F1 6.68 Tf ET
+q 0.000 g BT 148.06 577.00 Td ( pvst) Tj ET Q
+BT /F4 6.68 Tf ET
+BT /F1 6.68 Tf ET
+q 0.000 g BT 38.94 562.83 Td ( spanning-tree vlan) Tj ET Q
+BT /F7 6.68 Tf ET
+q 0.000 g BT 100.18 562.83 Td ( 1,20,24-28,etc.) Tj ET Q
+BT /F4 6.68 Tf ET
+BT /F1 6.68 Tf ET
+q 0.000 g BT 147.34 562.83 Td ( priority 4096) Tj ET Q
+BT /F4 6.68 Tf ET
+314.05 586.09 245.13 -38.55 re S 
+q 0.000 g BT 316.89 577.00 Td ( Configuration globale sur les switch) Tj ET Q
+BT /F1 6.68 Tf ET
+q 0.000 g BT 423.80 577.00 Td ( Coeur de réseau) Tj ET Q
+BT /F4 6.68 Tf ET
+0.902 0.902 0.902 rg
+36.10 547.54 277.95 -24.38 re B 
+BT /F6 6.68 Tf ET
+q 0.000 g BT 38.94 538.45 Td ( SW-1) Tj ET Q
+BT /F4 6.68 Tf ET
+314.05 547.54 245.13 -24.38 re B 
+36.10 523.16 277.95 -24.38 re S 
+BT /F1 6.68 Tf ET
+q 0.000 g BT 38.94 514.07 Td ( spanning-tree mode) Tj ET Q
+BT /F4 6.68 Tf ET
+BT /F1 6.68 Tf ET
+q 0.000 g BT 104.63 514.07 Td ( rapid-pvst) Tj ET Q
+BT /F4 6.68 Tf ET
+q 0.000 g BT 138.77 514.07 Td ( ou) Tj ET Q
+BT /F1 6.68 Tf ET
+q 0.000 g BT 148.06 514.07 Td ( pvst) Tj ET Q
+BT /F4 6.68 Tf ET
+314.05 523.16 245.13 -24.38 re S 
+q 0.000 g BT 316.89 514.07 Td ( Le Switch mettra alors une prioritée par défaut plus élevée que le Switch Core.) Tj ET Q
+0.902 0.902 0.902 rg
+36.10 498.78 277.95 -24.38 re B 
+BT /F6 6.68 Tf ET
+q 0.000 g BT 38.94 489.69 Td ( SW-2) Tj ET Q
+BT /F4 6.68 Tf ET
+314.05 498.78 245.13 -24.38 re B 
+36.10 474.41 277.95 -24.38 re S 
+BT /F1 6.68 Tf ET
+q 0.000 g BT 38.94 465.32 Td ( spanning-tree mode) Tj ET Q
+BT /F4 6.68 Tf ET
+BT /F1 6.68 Tf ET
+q 0.000 g BT 104.63 465.32 Td ( rapid-pvst) Tj ET Q
+BT /F4 6.68 Tf ET
+q 0.000 g BT 138.77 465.32 Td ( ou) Tj ET Q
+BT /F1 6.68 Tf ET
+q 0.000 g BT 148.06 465.32 Td ( pvst) Tj ET Q
+BT /F4 6.68 Tf ET
+314.05 474.41 245.13 -24.38 re S 
+q 0.000 g BT 316.89 465.32 Td ( Idem) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 404.51 Td (HSRP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 400.42 287.16 -24.38 re B 
+q 0.000 g BT 38.27 391.54 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+322.59 400.42 237.25 -24.38 re B 
+q 0.000 g BT 325.43 391.54 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 376.04 287.16 -24.38 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 367.16 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 367.16 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 367.16 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+322.59 376.04 237.25 -24.38 re B 
+q 0.000 g BT 325.43 367.16 Td ( Entre dans le mode de configuration de l'interface choisie) Tj ET Q
+35.43 351.67 287.16 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 342.78 Td ( ip address) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 69.95 342.78 Td ( @ IP) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 85.04 342.78 Td ( masque) Tj ET Q
+BT /F4 6.00 Tf ET
+322.59 351.67 237.25 -24.38 re S 
+q 0.000 g BT 325.43 342.78 Td ( Configurer l'adresse Ip et le masque de l'interface) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 327.29 287.16 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 318.40 Td ( standby) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 62.94 318.40 Td ( numéro d'HSRP) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 107.77 318.40 Td ( priority) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 130.10 318.40 Td ( valeur de la priorité) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 182.79 318.40 Td ( preempt) Tj ET Q
+BT /F4 6.00 Tf ET
+322.59 327.29 237.25 -38.55 re B 
+q 0.000 g BT 325.43 318.40 Td ( Définition de la priorité de l'équipement, plus la valeur est élevé plus l'équipement est) Tj ET Q
+q 0.000 g BT 325.43 304.23 Td (prioritaire) Tj ET Q
+35.43 288.74 287.16 -24.38 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 279.85 Td ( standby) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 62.94 279.85 Td ( numéro d'HSRP) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 107.77 279.85 Td ( ip) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 114.77 279.85 Td ( @ IP) Tj ET Q
+BT /F4 6.00 Tf ET
+322.59 288.74 237.25 -24.38 re S 
+q 0.000 g BT 325.43 279.85 Td ( Adresse IP virtuelle) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 218.84 Td (Route-map) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 8.82 Tf ET
+BT /F1 8.82 Tf ET
+1.000 1.000 0.000 rg
+36.28 214.75 327.94 -24.38 re B 
+q 0.000 g BT 39.12 205.02 Td ( Commandes) Tj ET Q
+BT /F4 8.82 Tf ET
+1.000 g
+BT /F1 8.82 Tf ET
+1.000 1.000 0.000 rg
+364.22 214.75 194.77 -24.38 re B 
+q 0.000 g BT 367.06 205.02 Td ( Détails) Tj ET Q
+BT /F4 8.82 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+36.28 190.38 327.94 -24.38 re B 
+BT /F1 8.82 Tf ET
+q 0.000 g BT 39.12 180.64 Td ( route map) Tj ET Q
+BT /F4 8.82 Tf ET
+BT /F6 8.82 Tf ET
+q 0.000 g BT 84.22 180.64 Td ( nom ou ID) Tj ET Q
+BT /F4 8.82 Tf ET
+q 0.000 g BT 127.38 180.64 Td ( [permit - deny]) Tj ET Q
+BT /F6 8.82 Tf ET
+q 0.000 g BT 186.23 180.64 Td ( numéro de séquence) Tj ET Q
+BT /F4 8.82 Tf ET
+364.22 190.38 194.77 -24.38 re B 
+q 0.000 g BT 367.06 180.64 Td ( Configurer une règle de route avec Route map) Tj ET Q
+36.28 166.00 327.94 -24.38 re S 
+BT /F1 8.82 Tf ET
+q 0.000 g BT 39.12 156.26 Td ( interface) Tj ET Q
+BT /F4 8.82 Tf ET
+BT /F6 8.82 Tf ET
+q 0.000 g BT 78.35 156.26 Td ( interface) Tj ET Q
+BT /F4 8.82 Tf ET
+BT /F6 8.82 Tf ET
+q 0.000 g BT 114.64 156.26 Td ( numéro) Tj ET Q
+BT /F4 8.82 Tf ET
+BT /F1 8.82 Tf ET
+q 0.000 g BT 147.00 156.26 Td ( ip policy route-map) Tj ET Q
+BT /F4 8.82 Tf ET
+BT /F6 8.82 Tf ET
+q 0.000 g BT 230.85 156.26 Td ( nom ou ID) Tj ET Q
+BT /F4 8.82 Tf ET
+364.22 166.00 194.77 -24.38 re S 
+q 0.000 g BT 367.06 156.26 Td ( L'appliquer sur une interface) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 96.10 Td (ACL Standard) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 7.95 Tf ET
+BT /F1 7.95 Tf ET
+1.000 1.000 0.000 rg
+35.76 92.01 372.00 -24.38 re B 
+q 0.000 g BT 38.59 82.54 Td ( Commandes) Tj ET Q
+BT /F4 7.95 Tf ET
+1.000 g
+BT /F1 7.95 Tf ET
+1.000 1.000 0.000 rg
+407.75 92.01 151.77 -24.38 re B 
+q 0.000 g BT 410.59 82.54 Td ( Détails) Tj ET Q
+BT /F4 7.95 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 522.54 14.61 Td (Page 11/13) Tj ET Q
+
+endstream
+endobj
+25 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>><</Type /Annot /Subtype /Link /Rect [45.35 21.01 177.51 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 26 0 R>>
+endobj
+26 0 obj
+<</Length 9119>>
+stream
+2 J
+0.57 w
+BT /F4 7.95 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 7.95 Tf ET
+35.76 799.37 372.00 -24.38 re B 
+BT /F1 7.95 Tf ET
+q 0.000 g BT 38.59 789.90 Td ( access-list) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 81.45 789.90 Td ( numéro) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 110.61 789.90 Td ( permit - deny) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 159.21 789.90 Td ( @ IP source) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 205.28 789.90 Td ( reverse mask) Tj ET Q
+BT /F4 7.95 Tf ET
+407.75 799.37 151.77 -24.38 re B 
+q 0.000 g BT 410.59 789.90 Td ( Règle ACL standard) Tj ET Q
+35.76 774.99 372.00 -24.38 re S 
+BT /F1 7.95 Tf ET
+q 0.000 g BT 38.59 765.52 Td ( interface) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 73.93 765.52 Td ( interface) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 106.63 765.52 Td ( numéro) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F1 7.95 Tf ET
+q 0.000 g BT 135.79 765.52 Td ( access-group) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 189.69 765.52 Td ( numéro) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F6 7.95 Tf ET
+q 0.000 g BT 218.85 765.52 Td ( IN - OUT) Tj ET Q
+BT /F4 7.95 Tf ET
+407.75 774.99 151.77 -24.38 re S 
+q 0.000 g BT 410.59 765.52 Td ( Application de la règle sur une interface) Tj ET Q
+0.902 0.902 0.902 rg
+35.76 750.61 372.00 -24.38 re B 
+BT /F6 7.95 Tf ET
+q 0.000 g BT 38.59 741.14 Td ( Attention, toute règle se termine implicitement par un) Tj ET Q
+BT /F4 7.95 Tf ET
+BT /F1 7.95 Tf ET
+q 0.000 g BT 226.81 741.14 Td ( deny any any) Tj ET Q
+BT /F4 7.95 Tf ET
+407.75 750.61 151.77 -24.38 re B 
+BT /F4 10.00 Tf ET
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+42.81 712.06 63.85 -25.23 re B 
+q 0.000 g BT 45.64 702.07 Td ( ACL) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+106.66 712.06 115.21 -25.23 re B 
+q 0.000 g BT 109.49 702.07 Td ( Plage de numéros) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+221.86 712.06 330.61 -25.23 re B 
+q 0.000 g BT 224.70 702.07 Td ( Choix sur l'emplacement de la règle) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+42.81 686.83 63.85 -25.23 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 45.64 676.84 Td ( Standard) Tj ET Q
+BT /F4 9.70 Tf ET
+106.66 686.83 115.21 -25.23 re B 
+q 0.000 g BT 109.49 676.84 Td ( 1-99, 1300-1999) Tj ET Q
+221.86 686.83 330.61 -25.23 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 224.70 676.84 Td ( Règle à placer au plus proche de la destination du trafic) Tj ET Q
+BT /F4 9.70 Tf ET
+42.81 661.61 63.85 -25.23 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 45.64 651.61 Td ( Etendu) Tj ET Q
+BT /F4 9.70 Tf ET
+106.66 661.61 115.21 -25.23 re S 
+q 0.000 g BT 109.49 651.61 Td ( 100-199, 2000-2699) Tj ET Q
+221.86 661.61 330.61 -25.23 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 224.70 651.61 Td ( Règle à placer au plus proche de la source du trafic) Tj ET Q
+BT /F4 9.70 Tf ET
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 590.86 Td (ACL Etendue) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+35.43 586.77 421.98 -24.38 re B 
+q 0.000 g BT 38.27 577.89 Td ( Commandes) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+BT /F1 6.00 Tf ET
+1.000 1.000 0.000 rg
+457.41 586.77 102.43 -24.38 re B 
+q 0.000 g BT 460.25 577.89 Td ( Détails) Tj ET Q
+BT /F4 6.00 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+35.43 562.39 421.98 -38.55 re B 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 553.51 Td ( access-list) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 70.62 553.51 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 92.63 553.51 Td ( permit - deny) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 129.31 553.51 Td ( protocole) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 155.65 553.51 Td ( @ IP source & son reverse mask) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 245.11 553.51 Td ( @ IP destination & son reverse mask) Tj ET Q
+BT /F4 6.00 Tf ET
+457.41 562.39 102.43 -38.55 re B 
+q 0.000 g BT 460.25 553.51 Td ( Règle ACL standard) Tj ET Q
+35.43 523.84 421.98 -37.70 re S 
+BT /F1 6.00 Tf ET
+q 0.000 g BT 38.27 514.96 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 64.94 514.96 Td ( interface) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 89.62 514.96 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 111.63 514.96 Td ( access-group) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 152.31 514.96 Td ( numéro) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 174.32 514.96 Td ( IN - OUT) Tj ET Q
+BT /F4 6.00 Tf ET
+457.41 523.84 102.43 -37.70 re S 
+q 0.000 g BT 460.25 514.96 Td ( Application de la règle sur une) Tj ET Q
+q 0.000 g BT 460.25 500.78 Td (interface) Tj ET Q
+0.902 0.902 0.902 rg
+35.43 486.14 421.98 -24.38 re B 
+BT /F6 6.00 Tf ET
+q 0.000 g BT 38.27 477.26 Td ( Attention, toute règle se termine implicitement par un) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 180.33 477.26 Td ( deny) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F6 6.00 Tf ET
+q 0.000 g BT 196.00 477.26 Td ( protocole) Tj ET Q
+BT /F4 6.00 Tf ET
+BT /F1 6.00 Tf ET
+q 0.000 g BT 222.35 477.26 Td ( any any) Tj ET Q
+BT /F4 6.00 Tf ET
+457.41 486.14 102.43 -24.38 re B 
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 416.24 Td (CDP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 8.81 Tf ET
+BT /F1 8.81 Tf ET
+1.000 1.000 0.000 rg
+36.51 412.16 141.21 -24.38 re B 
+q 0.000 g BT 39.34 402.43 Td ( Commandes) Tj ET Q
+BT /F4 8.81 Tf ET
+1.000 g
+BT /F1 8.81 Tf ET
+1.000 1.000 0.000 rg
+177.72 412.16 381.05 -24.38 re B 
+q 0.000 g BT 180.55 402.43 Td ( Détails) Tj ET Q
+BT /F4 8.81 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+36.51 387.78 141.21 -24.38 re B 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 378.05 Td ( cdp run) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 387.78 381.05 -24.38 re B 
+q 0.000 g BT 180.55 378.05 Td ( Activer CDP sur l'équipement) Tj ET Q
+36.51 363.40 141.21 -24.38 re S 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 353.67 Td ( cdp enable) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 363.40 381.05 -24.38 re S 
+q 0.000 g BT 180.55 353.67 Td ( CDP est activé par défaut sur toutes les interfaces, on peut choisir de l'activer ou le désactiver) Tj ET Q
+0.902 0.902 0.902 rg
+36.51 339.02 141.21 -24.38 re B 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 329.29 Td ( cdp timer) Tj ET Q
+BT /F4 8.81 Tf ET
+BT /F6 8.81 Tf ET
+q 0.000 g BT 81.43 329.29 Td ( secondes) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 339.02 381.05 -24.38 re B 
+q 0.000 g BT 180.55 329.29 Td ( Définir la fréquence des transmissions des mises à jour cdp) Tj ET Q
+36.51 314.65 141.21 -24.38 re S 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 304.92 Td ( cdp holdtime) Tj ET Q
+BT /F4 8.81 Tf ET
+BT /F6 8.81 Tf ET
+q 0.000 g BT 96.60 304.92 Td ( secondes) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 314.65 381.05 -24.38 re S 
+q 0.000 g BT 180.55 304.92 Td ( Définir le temps de validité de l'information) Tj ET Q
+0.902 0.902 0.902 rg
+36.51 290.27 141.21 -24.38 re B 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 280.54 Td ( clear cdp counters) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 290.27 381.05 -24.38 re B 
+q 0.000 g BT 180.55 280.54 Td ( Remise à zéro du trafic CDP) Tj ET Q
+36.51 265.89 141.21 -24.38 re S 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 256.16 Td ( clear cdp table) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 265.89 381.05 -24.38 re S 
+q 0.000 g BT 180.55 256.16 Td ( Effacer les informations sur le voisinage) Tj ET Q
+0.902 0.902 0.902 rg
+36.51 241.51 141.21 -24.38 re B 
+BT /F1 8.81 Tf ET
+q 0.000 g BT 39.34 231.78 Td ( show cdp) Tj ET Q
+BT /F4 8.81 Tf ET
+177.72 241.51 381.05 -24.38 re B 
+q 0.000 g BT 180.55 231.78 Td ( Affiche les informations CDP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F1 10.00 Tf ET
+q 0.000 g BT 42.52 171.61 Td (TFTP) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F4 9.70 Tf ET
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+63.75 167.53 91.84 -24.38 re B 
+q 0.000 g BT 66.58 157.53 Td ( Commandes) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+BT /F1 9.70 Tf ET
+1.000 1.000 0.000 rg
+155.59 167.53 375.94 -24.38 re B 
+q 0.000 g BT 158.43 157.53 Td ( Détails) Tj ET Q
+BT /F4 9.70 Tf ET
+1.000 g
+0.902 0.902 0.902 rg
+63.75 143.15 91.84 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 66.58 133.15 Td ( copy run tftp) Tj ET Q
+BT /F4 9.70 Tf ET
+155.59 143.15 375.94 -24.38 re B 
+q 0.000 g BT 158.43 133.15 Td ( Sauvegarde la configuration courante vers un serveur tftp) Tj ET Q
+63.75 118.77 91.84 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 66.58 108.77 Td ( copy start tftp) Tj ET Q
+BT /F4 9.70 Tf ET
+155.59 118.77 375.94 -24.38 re S 
+q 0.000 g BT 158.43 108.77 Td ( Sauvegarde la configuration situé en NVRAM vers un serveur TFTP) Tj ET Q
+0.902 0.902 0.902 rg
+63.75 94.39 91.84 -24.38 re B 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 66.58 84.40 Td ( copy tftp start) Tj ET Q
+BT /F4 9.70 Tf ET
+155.59 94.39 375.94 -24.38 re B 
+q 0.000 g BT 158.43 84.40 Td ( Charge un fichier de configuration d'un serveur TFTP en NVRAM) Tj ET Q
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+BT /F6 8.00 Tf ET
+q 0.000 g BT 45.35 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 522.54 14.61 Td (Page 12/13) Tj ET Q
+
+endstream
+endobj
+27 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots [<</Type /Annot /Subtype /Link /Rect [42.52 21.01 174.68 13.01] /Border [0 0 0] /A <</S /URI /URI (http://tec-rt.net/spip.php?article27)>>>>]
+/Contents 28 0 R>>
+endobj
+28 0 obj
+<</Length 671>>
+stream
+2 J
+0.57 w
+BT /F4 9.70 Tf ET
+0.902 0.902 0.902 rg
+0.85 w
+34.02 807.87 m 575.44 807.87 l S
+BT /F1 12.00 Tf ET
+q 0.000 g BT 250.71 812.78 Td (Commandes Cisco) Tj ET Q
+0.57 w
+BT /F4 9.70 Tf ET
+63.75 799.37 91.84 -24.38 re S 
+BT /F1 9.70 Tf ET
+q 0.000 g BT 66.58 789.37 Td ( copy tftp run) Tj ET Q
+BT /F4 9.70 Tf ET
+155.59 799.37 375.94 -24.38 re S 
+q 0.000 g BT 158.43 789.37 Td ( Charge un fichier de configuration d'un serveur TFTP dans la configuration courante) Tj ET Q
+BT /F4 10.00 Tf ET
+BT /F6 8.00 Tf ET
+0.85 w
+34.02 25.51 m 575.44 25.51 l S
+q 0.000 g BT 42.52 14.61 Td (Copyright © Technicien reseau - e-cv) Tj ET Q
+q 0.000 g BT 522.54 14.61 Td (Page 13/13) Tj ET Q
+
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R ]
+/Count 13
+/MediaBox [0 0 595.28 841.89]
+>>
+endobj
+29 0 obj
+<</Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+30 0 obj
+<</Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+31 0 obj
+<</Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+32 0 obj
+<</Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+33 0 obj
+<</Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+34 0 obj
+<</Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+35 0 obj
+<</Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+36 0 obj
+<</Type /XObject
+/Subtype /Image
+/Width 135
+/Height 135
+/ColorSpace /DeviceRGB
+/BitsPerComponent 8
+/Filter /FlateDecode
+/DecodeParms <</Predictor 15 /Colors 3 /BitsPerComponent 8 /Columns 135>>
+/Length 25892>>
+stream
+xœì½w˜]Wy/¼Úîûô23gúh4ê½XÅr·1¶±±)	¦0-nB.÷ËÈMÂMøÀà	!b:7¹È–%K¶ÚŒ4ÒhzÑÔsæôºÛ*ßÛV¸¹	’e0÷Éûèsfæœ½öûÛoı½k	
+!ÀÊkLĞ¯{ÿ)ÿü'*¯EùOT^‹òŸ¨¼…üº.ì¸t¹lçªí2Çc  Œ "¡X@m
+«¦&ÿºöZ_5*ŒóšEõù|ãB¶)Z5‡ºBŒt'‚J{Ühê©˜¨²„Å+|-ü•eÆÕ†;¶X95•O×2%Ûe‚`H0†!„! ã‚1Î(j¤=ª®omìŠ¶DuM‘~5ë|-È¯•\ÅîŸÌ??²<¶T“dL0Æa„#‚B !  øËa\PÆ=Y®§"ØÓvõÅ7¯ˆ…MõÕ^íkA^]Tª÷èèòsCËò‘‰„!FH"HS$MÁªL$‚FB!Æ   àLxœ;.s)£L8kØ´a¹© Şİ¾fS{ĞP^½5¿äUDåülñ‡/Î,ÖdŒÁª„ºbêÂvi±b—kå½l)‚ˆ©$£º©É†*q!l‡Z.s)³]V³iÕòZqóúä¾Í¯Ò²_òª Âääüc6ƒ„`‚¡ªà ¡uÉr¼ùåZ¹j!š¢zg\7dÂw^¢âŠéL¥îPSWšcf*nH»³=æx¬á°JÃ­×İu	õ-{Ú›âÁ+¾ø×‚\yTJ5ç;‡¦M0Á„`EBA]šŠå²‰Ù‚`te*°½7¾6
+è$ Ë
+ñ³, 6\Z­;¥º;8[œL×2e71Zâ†ªÆ¸í²†Ck6ÍU\…:oÚß½©ûÊ®ÿµ W•ù\ıÏLŒ¥ë’Œ%‚LM	`.SulgïšäÍ›RíQ]&B 8§Œ1Î9ç  ß…!1‚BaÃe‹¹ÆÉ©ât®eÒ5Aå¶Ë-—k^¾Ô¸®S½çºUù¿*¾’¨ŒÌ—şñÙ‰¥²‡	R$6• ¡”ªöB¶ºµ+rÏ®ö®„!p. œsÎœq. ‚s! €/ec@ %ŒF™²sb"?²\×u5lª ‡rÛå¥š;Ÿ­¯Ëïº¡;`êWêF~írÅP™/ıíc£U—‚U…ÄBº,¡©ù¢Nà[öt]»6	áÅk	Áç  áÿÄÇÄÿ¥‚s€àB0.£AM‘$‚§ÒµSÓ¥Å*‡TI"”
+‡òšåÍ,7zñŞ›{ãŠÜË¯]®*‹…úçÎÕ<"aE"É°<3‘ÙÚş­İ-QÉãÜvÓ0BµZmzz:•jƒÎDµZU5U’Ç¶)õYæ@ç¾å@ °`L€'Îå‡—êá	¨LŠ†KÇj«Mö®›zu]Ãø7Ş›]îd¡jı©‰\‚U™$ÃFàütö¦õÍp×ºöˆ<1³à¸.¥ÔµíF£ÁÃ„X–å8o-ˆ LüÒ!BŒsJ Cˆ ÆA-—B nÚÜÖœœ/L,–„ A¦JV¦Ì¡2yäÈ$çœ1öÊoê×+¯Ç£ß{~f"S')2UŒá™±åëÖ5İc¯&ãt®ìQ
+ ¨V«µz½T*qÎÁ‘pD¦NdB ÉDQU„€œÎ„àœ1Æ„Ûe†7oj¾}KËÔBéü…‚Ç8F0¨“•íæs³üÄ™ÿ€y¥¨8“>2–“d"6UM%ÃSùMmæ7˜2âãØ¶¥ª* ÀO´dYF;¶c˜¦¢*²,	 & Æ„0Æ3F=êºë12äœ6tãÆÔ;®í™ËTÇÊ.å€˜A:ÚBÓ™¼­ß\yE¨Œ-–:1/É!0l*AC)lh¼e«é4êL@ÏóTU•$	B‹Åâñx  ”Ê²,Ë2¥”¿/ùRŞD ! F!?ìQJ=ê¹ë:çÂóÜ†eÁoŞĞòökzf3ÕÙåšÇ  %"»Føá.Ø¶íyŞ•ÑĞ¯C.—²¹àp14U9l*“óå•1õ»c¥B`cìº.„Ğu]Ë²\×-‹ÅbÑu]Œ±eYåryiq±V«•Ëål6K)­T*”R.HÂD–eEREU$‰`„RUÓ"IB@ Àm››ïÜšš^,/m—r	£•­úÙ¢|úüÎùo.0—Ï¯Ê-TUURe«³Ùj@†ïŞ×lW
+”	UU„Œ1Y–=Ïãœ#„dY øV!ô<!$IRµZ 0ÆªÕªaA!„@„Kœs!„€@¼”	 €_öá;ZG+“é²®bŒaX—šRá§ÏÍ÷u•ƒÁ€$ıFöÿ/33.×İOıp0W§ŠLaa8·Tı›º6¤ät¶T¯×:::@½^¯×ë’$ƒABşõ	ğ<O’$ßwı‚«Á!D/¿ üû?›¯ÿåÏ‡‚jgÒê²ÃÄ±¡ü]+¼«·­TUUQ~óÌøOÿôO/ãcÏ]::–—ebêR$ \XªîìP×„êK™œ¬ªÕJ¥Z­"„2™Œ¢(Ùl¶V«•J¥b±X­V†$IétBH)Íçó’$Bjµ¥T’$Î¹mÛBBcŒ1fY–,KBÆBÿÖë†t"üâhÖĞ… S•\/Ì–Ö´(Š"BşÏ¼ÆårPiØŞwÌT]®È$TKu'¨ªëÍì©cG°¤H„äóù£GÆb1×uOŸ>íû«ÙÙÙÓ§OûùØ©S§0Æãd³Ùç{nİºuƒƒƒ•Jeii	 àyŞÉ“'§§§Ã¬TÊGõÓl6ÛßßŸN§1Æ’$;vLUÕååå¥¥Å¸&f
+<_÷š,KX—ÑXÚkQì¶–¨Åß,¹œ¸r~¾´Tr$‚5…‚+µú¶'íñSË¹ÂºF0¬V«ápx||¼££#›ÍîŞ½;‹™¦yêÔ©®®®ÁÁA„Ğúõëcû÷ïïêêJ§ÓçÎ»óÎ;ûûû«Õjkkk:–$Éqì‘‘‘L&³fÍšH$ròäÉX,¦(ÊÓO?½oß¾‰‰‰­[·=z4‹nÙ¸şÎíá¯<=^l¨ŠŒšê‡ÏÍ„5úÂ/ŒN&›ò…\İ²  ë®[·îş÷Şß°áp8
+]qµ¾B¹Tú§
+6†×m/¨ÊíjãÅl~Û¡ÅÅEUU7mÚ499é{………@ °¸¸ØÜÜœJ¥?!L§ÓŠ¢är¹M›6ÍÍÍÅb1Ïó–––víÚuîÜ¹x<~õÕW ¦¦¦¶mÛ†1Îf³‹‹‹ëÖ­nooïííM§Óõz½££ƒ
+Å¥Î„‘É7‚šd¨R*aüğñ¡oòóÜ-3ˆ   õ¼‡ûÛÏ¾P®ÜvÇí7nl¸îõ×]¿cÛVEÕ8õ‚Á_3msÉÑ¾Pµ?ûĞP¦F†œë™B½/®Ş»3<5=+ ô</G"EQlÛóóóº®777ûhµ¶¶V«Õ¹¹¹D"!Ìår¦iúY™ëºÁ`PQ”±±±îîîp8œÏçÇÇÇ“É¤¦içÍÎÎúßœJ¥Îœ9³jÕª\.—N§ãñx2™œNÅ×O¥’í1Èòs‡‡´g¿™Ë†fH	!€²LŠùâøÂlN†Û›ZZ¶ \Ô]·¥½m9Ş¾mûßøFÎùÖ­[»ºº(¥ÉdòWlO—ŒÊĞlño˜M%T'fóïÜÛvı¦öjµZ*•(¥MMM~9‚‚J’¤ªªŸÿGßé'cœó‹åä%	¥ÔOğêç¯~r:Kå©`"¬?Ÿáüó¦üqSÕuIÂ/a"K–ŒmJó•:EÈæ`túB¡^Ç˜œ/³¶¥©ªQ¼¹¹V«íÙµëºë®s9½ë®» D"ÍMÍ—ºÈK’Kö`é¢UwX0 ©2¶]ª"¸¦#*_\\t'•J ülJ×u„çyB¿‹1F1Æ|Õû°¹®;==
+…r¹\kkk$¹ä{x9çÖTyKwâGË5<Å¢æ”™ô€6â€à—ñ”YIA ¡fY‚¶¯Z1a‚yµLÃìåBèm­/>úèÑ‡‘CÆ·¾ûB¡dj[Önèëë…B7ß|³iš”Ò@ p©ËşEwt©X*6 ‚!EÆ¥ªİQ“a½V­RJı¢¤V«ùTŠ,ËşŸ2Áû¦àÛcÌ:Âp8¬ë:çü—É—|ãşwM
+!Ø5]¨ÛãÒ€.5"©2	) ¤   ø´§E˜A)B@¿<e¢G}f˜A°jí:!)PÓ¶ãáHTO=ªGb®ÿñO¾±¸€d¥oı:UUB·Şzk0ìééyİë^w©*ı?åÒP¡”å«!˜`Db”·$B€P04Ãu]Ã00Æ„!„eY„z½nBÈ7 „ÆX!IRSS à—|Üş#'„€€w%”®ˆš¯¸M!M&#E9.‚D D €B@ 8„Ô €yXqÊ<”Yg°æ"‰H rBj­[Ó…çâœı¶¾U²p	~]o#‘pSjxfúÌùó Š¯ıÅ_.8v$íééáœG£Ñûßû^Æ¹¬È×ì»æRÀ¥¡â1Ñp !ˆ‚©ÀG’–ÍfF±X¬Õj¾ettt „ªÕªçy‘Hdaa¡³³B8>>ŞÚÚšH$æççÃáp6›Õ41¦iZ£ÑH¥Rš¦åóù\.×ÑÑ!„¨×ëš¦•ËeMÓ|óò<O–åJ¥bš¦ï5M XõŠ,H–­²c;, KŠ©5 ,<—±„!@À¡@ B$
+
+ÇyB0 <Iár$8 2s«Bp& Ç¤a× 
+!Jµ¼Ç0®Ú°¦µ§k|çV[“q,ö³CG‡&&«®ıGÿøâò²¢È«W¯VTµoeßÇşàŠ…B êêê’$é°s—†
+ãœ	!@ ! ˆÖ§§Ó²¨V+µZÍ¶íÆX­VSUujjªX,öôôd³YUUGGG×¯_ŸÏç}ÍoØ°¡T*e2™r¹œL&F[[  P(G£Ñ|>?<<¼mÛ¶|>oF­V ƒAÆX©T*
+;wîœšš
+ƒÁ`p9½Ø½r!˜1àP„@Q	Ó©¨DÈØ Dö0(()c%†$†	G „A  %»bˆC( @ qÙË‰¥T PÈÊ…’ â|~) ¨=j4’f”Ú¹úµ¨9íTFf§ÃÀÈèØ¡#/LNÏ½é¡ŸNäsf °uçÎşŞïİúú×_T  ‚!^‚D&(•ˆ6ë†b#VX×õjµUUõQ	@@Ó´ÖÖVÿÑàœïÚµËqMÓ¶lÙ‚joow'™L"„B¡¥TQ”`0¸jÕ*Bˆ®ë+V¬B´´´¨ªJ^ßï-,,x×ÓÓS«Õ0&¡PAaÊsîR.¸ Dj¨‘F= ªDsO ! Ü… cA€€J"± ÀÃŒA D„@!@@¼LS _úD €8‡Ğf™b:ër šâ˜tuuï2‰BĞ»÷şÎÎ}’ÈxÎóçÏ=38ğıû?ò‘ü%_*!‚DşP$ÔŞÚÜÛô{*~èfŒaŒMÓ¬V«İİİŠ¢hšöóÁÀû‹{SS“l‚Á`GÇ¿I†ÃáŸÿ³p8ìy!$‹	`2î8.ÁBpÁøK®êt¾ìZ4VuCuse †ìpÎ¦ˆ0<Lñ<AUFu& àD`  ‚CÀ @ŞÃGE  È© Ûä& ÊŒa»qaú|Õ®»˜Xoké·´µ®YûŞ·¿cÓ¾]ı3ó…/ìÜ¹3‘H\T L x)	‚ŠŒ  BçÜ§4
+…ÂÜÜc¬µµUQ­V[ZZ8ç…B¡§§G–e?3K&“~ÍÏkjjÊf³¡P¨P((Š¢ªªïÓÒétwww>Ÿ÷³OÏó0Æªª6UU}JÍ|ÚL@" /ÍÊ !ÄhföÔøQ€h¼;nÅ{›;±ç¶tC7\Ê9e9’°ˆÓP¡§0Uâ² Èğ$H¡ğ@ Jú!˜ CÁŒ!b”„#[…ÙJ-´Åãm-íÉ¦VÅŒÌTJ?ûÊ—æ„õj­V«]Td	u™óšŸ bŒ(çB°b±¬iš?¼’Ëå"‘ˆß Îår©TªÑhÆb1’$ŒŒ8cÆğğğÕW_-IÒèèhooïàà`WWW___[[›bnnnûöíŒ±ÖÖÖ®®®³gÏöôô´¶¶úÈER€rn¹”	!¤ŒS*Ö®Y-7Ûé\vüÂÌĞT€‰ˆ6Š!éMjÉP #šì&5FSŠÀ:V•K6V £.8  ! "€…ß¶P@à!Á…à $=Â`¦¾Lk%ÏÎd²ëúVnîèk]Ùìn­V¬Ãcı‡<slxdãÖ-øÇŸ¼ş†ëŞ¼"T  M!•3! àBh
+i¸Á…ğ<Ïo¿û`UUeYæœëºnÛ¶iš±X,›Í&	?!nooŸŸŸ_½z5Æ8ŸÏË²,„¸È1Æ6nÜxäÈ‘|>ŸL&Çñ{Ì”R?>ÅãñÉÉIŸ>1Mób‡‚1a{ !ğ(³V[<˜jÛ(i†nèù|njj2›ËöŸ8±< º4UTâÍ­qŒV§Rr,D`Û¶Ä(	!sò— €#0²©+)2–¤bIÔÖt~¡½Í[¶\÷º;šÂ1 “&¾{à[£ãós¥j­oõêÏ}õ«oºçX<ş‹•|É—“ãÙ/=1‰˜MÍÔÈ†óšÕ	çe‘$©^¯
+…h4‰Düñ¢@  (ŠÏácŒ}æ—5~ø±,+×j5Y–…Æ8úàÕëõD"Q(c@ V«!„LÓ´m›Rjš¦ßÕ¿¸¼L±ş¹‡Ï/VYOsPS¥ãı“©ò@“é2	‘! ¢F£aÛÆè™ÁÓõZõüĞP½Z @MEÓ1H¨Ê–¾Bkb± BHxˆ#%€ ÃˆèF˜[È5je2;7o~ß¾¶Åº—ëÂşîé#_{ò‘år¥T®ABúVõ½÷½ï}÷}ïÅb¿Œ’/ÙVZ"Z@Å”sq!€Í„G©ã8–eùMFÓ4Ãá°ßQÅu]"Â'Œ}Ú
+!¤iÆ˜Rªªªß£õ‡.ÀÏ7ÄLÓäœÇãqÿéÑ4ÍŸ_¹˜,\|ª|'¶T´J®®*#ÊAni±2qJİĞ©¨Îy8*W«ª¬`„ Ä÷ÜıVÆÜgyêñÇw@^vê¶3yf #hÎÖ›ÖGÌ­‰XÄrĞj Êœ’ğfòÅ¡ù¹|½L&7oİş½-;[šš2åòƒ#g8zd`|ôB± œµµµ}ìc{ûÛßş…+ƒJ"¤5ÕùšG© eòå³çÒš„²ùB*•íéééíí-•JíííÇïéé	ƒSSS«W¯››[³fM 8uêÔªU«|šróæÍœó±±1UU5M+‹ÍÍÍ¥R©µµUQ”ééi¿Óh4šššJ¥’?"ãc
+…*•ŠaÙl6dê¥:¥”I’eœ«xÓÃÔ?×4]‘äİ»v…#QEQººzªÕê¡CÏœŸ ‚7kF"êmK¥sE Ò¬èP*XAsÇìê¹ÌÄÙñ)fYMÉ¦ö¦Ô‡î½õÆW]˜™\šùÂ÷¾wdğÌT­F&’Œ	µu´}îs¼ùÍo¾T%_2*²„×´'Ï,SÎç‚ùªİü"ƒRº°°à— •J…s‡ı¡–@  ë:x98SJ ²,ûmÏó*•ŠmÛœóR©F…B<÷r¹LÉårÑh €ª×ëã¸®«ªj¥R Øz­Z=7"ªŒ%Œóù|7-G"‡²¥¹Ù% f¦&  áxK_ßÊb!;>2 € $4}u"¹ÃL®‰&Ì#ŞXtì’{Ö*ŒqûØâìÙåYàÎõÛî^¿õ·÷İPµ33ãöÍoüô©'Î”ó €+»ß¹ù–«v\•+ÿê[óêmW]uÕ¥j\Ş4ÅtºòÀOÏë!½)¬‡tiK«¾µ3l;®ªª¶mût–a~ñçü*ŠÂ9÷›c®ëúõx¹éëGEQÇñ3I’B”RÒó<EQ.¶89ç~šçû.áìRáoŸ(s©3Puåø‘3©g¾Ù"jŠ®İZY°Só³§1¿\®q°:™ÜoêV•”®u&¢ş^â°‚ãœ¯—O,d.ä*ç
+é k;{Şwãm»W®íên9=3qìüè¡c/.s†ê¶Mn¸fÏ»÷´ÇS-ÉÔ¾òÕ¿øÂ_SÆvïŞıãıÈ/¼.I.‡‹ìH˜q}¾Ê9ŒälÀ‘]­VC¡P2™¬T*~˜ñÇ‹t]gŒùqÅ%~eãw[B>l¦i „º®û£ş[¿éƒúÒ?çãÖÏ/l4ç.Û""šŠ3G™‰Ô–Ì ÅŞÊDÈhW«Ñî\6[³\S
+öÅb-Ä—1®–¨74—Èdgj•ªMJî½ã¶»wìŞÕ¾R£àÄÈÈï~ûkæ&ŠÕPĞêk?¼ï†k6ÆV6…Í€d¯áÖ–ËGŞó<HÈÎ«®ºH.ŒÑ®•ños<…1‘©zc‹ERY]¸p!“É¬[·®T*-,,@ÆæÍ›çççıGŞOŸ|µB}/“É8³jÕª|>±;`Û¶_èT*UUãñ¸ëº®ëJ’dÛ6!Äó<J©ß—LÄãU›8›–eÔ$,É‹3SÕÅ³RKh2;R”›(·FÚaD¨¨XâlÔ¶F—F–
+SÅzÖ²k´®Ô-­+ßuİ-[zV47E}ê›_986²P(BûRŸxç7lhëí¡
+ákuK¶Í<#»7ßrË¡S‚ YºÌq»ËüØ¶•ñ§Ï¦ë¬áĞÉ\ãšî‚D&›“e9Ê²ì“’şød"‘PÅOÀ|ÆE’$_Åœs’Ï0ßSù&¥Ô0!„_À«ªê÷•eYVUÕw}~ÄB`Œd–Ên8 …Lµb‰¡#‡.¼ğÓ3Xtµ5‡Iye<ÕiŠ ‘TB©Cé9«6°43çy§–* %µ5üĞú›Ş}Ï›õ˜yäÄ‰ï<ıø/š±ë“MVßv÷m7]wcw¬9DTæq[p—zu˜E1€Œ ¨H‰Öæ;ë-|åK…b]:¯úŠP15ùÚ5‰/†²*álf´2©s,Ëö™Ÿy$„Ø¶íºn$!„ø)²¯zÿ1÷hş×ş›ôQñó	¾?zùïÊr±ñôP^–¥ )ËŠzrptîä£.md¾t!hãàÄlˆîX¨¯5½úL&=X²ò/¼v¥R+’±·İzÍÎuë+SÕ£Ç^ø—#œ’e©½½ıÆŞ¾k®Ú{ûŞ=­‘àr)oA¶ÈkBD¹Da 4µP@‡‰˜ªjI ßùÎw~şóŸ?Ó?ğàƒöõõõõõ]Yyù»Š,ÇûÂ#ãYÛkK˜šJâ¦²J¯ë˜j†Y.WB¡Ÿ&É²Œ²,KQ”x<¾´´t‘-–eYQ?üø¥ûÅÓã¨ªê8ÎÅiXßD|ÊÙïèªÌ ş‡§§Lâa-•05ø/_ù›ùgşÎ_'‚ AÈ¹øßÆô1 „ù†Í»ÖwtïÚ¼Öñ*3ËÓxöéÑ%€aGsËÎÍ›vlİzÕöm©vLÔr>ƒ¨Å ğ `BÃŒGâF ˆ›cŠª <8ç*@ãã»w\U«—ƒAS1ƒ{öìyÇ;Ş±}û––_ŠğE{½Î/~ùP¦9®%ÃÆXv
+Û’ĞĞÔb¹âW”‘HÄó<ÏóLÓ´,KUUÀÕï¾£#„T«U?z{ç#$I’ßv ø=I’üö°ëºœsÃ08çŒz!Cyò|ñÁ—Mj‰PVFÏÏ–~ËY:?91•.lÎ^†‡`Bœ1ÁÛ·n}Ã-·ôu¯872öÓƒO÷/Õ«íM-WmÛòºë¯]¿vmW{»mÙŒ2»Ñ`®+v€ b‰˜ÁP &`  à   P„€sŠøë/~öüñŸè³Ùü<W­n¹êª={ö\sİu{vï˜æ«…
+ à÷äxgBê²$ËITmWêºnTkuÎyww·çy®ëÚ¶íÛÏ ø#~xğÓ0¿ôS5I’dYö“Ó4}"¼œzù¹€$Iã„tùÔté/R€š"j0 LäàøñÚB[KµœŒS{ñìàùsç‡ÆÆıË˜xŒª½ë–ÛÔHxÿ±££“S €ë÷í»çÛ¶oŞÔÓÑY­T¼øb8\±¢Çu=Î™àË’
+¡P(Se™& @pñÒ   €ãQ„"K5Ëú½·¿ı·×oºæê½ƒCƒC“‡FÎÊ¹ô÷İ÷GÿxKKË«…J¶XÿÜ#ãH“R1Ã‰ÇhUSr]pà¸^"÷MÁ×~ Èçó+J¿dŒéºîvßÑY–e À¯i|ç}¶ €âœ
+™Ê9_~z&×p[¢F2¢Ï¦ëË§Ö±á¦¤nÄc­­‘H0QÈ†FÆ{aèÜĞÄô‡2  @Q•µİwÜpãM[ÖnßâÒÑşÇŸx¦+mØ¼iÇš®„$YjN¥"ñ˜¤aHˆ T@B G>1F`‚Á0§„(3£c?ùéúD¬IWàDÎËöOßªTß¿¿£½ı?Òê+=‰*1îŞı—şrYõdŒdIÊ8jµ±±YI¥šm‡Ê²+~ğk@Ë²lÛöİ ÀO|Ø|Çå¿…ú…‹ŸŒùß üÖ çš„NÏ<¾œoĞdH‹ÕB.ŒO®“’ºFBÑ'×¶t,7Åc‰«÷Üñú[>÷…/OL¯èlD#;÷î¾v÷Şõí]Q=Ëd¿şõ¯ÿ‰GtÓ¼ußuo¹óîP$‚dÉ˜±DÂŒ„dU…  9çs|î@À D
+  @ $rÊ¬3rfyÕª¸\°ó™Rzi~¹`E“µÙ…‘ôÂ©“'_ET  Wmè˜ËœµUE	TRƒ-wG#m*˜ € ~÷³¬_<´÷oG_ş·#ÎOäşéHºì°xHMDô†<ñÜä¿BÙµ]}¯ß½¯+ÙÀÁHpî¸®nš3SÓ=}P’¤>óém7KUw.ŸyöÔ‰‡xtôütè{îºçî›o3Ú›IH…#z0 k  Ä8%! BœÎÄˆ2Š ¤Ì€`B8Ì¶ŠËi³Úø$Ÿ[R9F”•—Ç'ÇŠ•R†{ÇÏÌ,tõt¯Y³æ¨ôÊœÚö†½İËå¡‘¬#Ôˆ&£É‚WÌîîv' C¿D§”Ú¶í÷H.Òøşœ˜ßƒ‘eù¢Mø»‰.şöeHx¥î^zğDÚ0Ö’İ¥ ÿàñ|­”î/0>yágÚ³es 9vİ–­×îØe„ƒ’$ÿğÇÍÌÎ¾ı­o‰Äb>ùä‹Ï=üüáél¦§9õ¶;î¼çî»ÛÛ;"‡ÛšT] Ÿhæ€1W’ˆërÏóÊ¥r<GÎ ™HŒs§^+./÷÷çÎoëèŠ¯:»˜™šÏÔá¯V:W'şäŸû/÷ĞPµWE–î»yÕßï›LÃ•-ZP#A,×½ÇÎ—6UØš”hşaËÙ,!Dpî+>ï+„ğ[ñxÜ·
+Éçft]‰gôè™Ñ…ıC…¡tCÕ¤æ i‹™õ\ãÌ¼À¦MÛnÜ½¯Z-•i}q)»¸”ÙÙÕ51=óìÇ  •Jå}ø/“ÓÓ €+z>qïıí7Ü³zã&09p€¸‚CÁ! Iö|ld´TªÆâÑ¦¦$# ¤óéù³ƒS§N7#èªUkír)³0—Ÿ/ÊeŠF+Å§F‡sAãcŸyàúk®YÕ×÷ÿ«Ï+ybH½Şøç§'ÎU¤)5a*\ˆ²åÕ,/¢‘uÍFW'’ë8µ†]³,I’u]o4„ _ùûé™¢(c€$]U\».ÉÆâríĞpöàT¹AAØTâa5P³ÅÆ™ñe§á5]8ú½O-pÛÿú³ıÖk_'j5R‹Ú•zEÓõt!÷Á?øØùÑQ©+Wô¾ë·ë®·¾eıÆM  f2á`€0T  Š…­Vªáp ´fí¿z“/>=`j²™Í™ØÔ»Vêóc“‹Kó…Z¹êÚgrË‡—–+ğ¿ı·;o»­»«ë—Ôä•<wÒ0ôwÜÔ»ÿèÈó³N½)ØS#†¤J¸TwŒæ5HÛ‚¸·ÉlK†*ëº¦ª*¼Ş°]×T•RZ£T×5EQõB¦ )ÖÜgNNejÊxº‘u…¢*Í!)b(¦.]X(Lçåáˆ©´Ş /‹ç¾õºm;wo\;¿8dCJ…, ò<}şüüâ" `İºu÷ßÿ­·¼nÍºµş²€Á –ˆ† `öÂ…ã/ÛÿØã«V¯¾æºëÖoXg¼\aÔ­úşù;K#£ÍBtemWw¼³;W/:zØËæ`Å²>Ë¸0Y’¥{ßı7¾ñ[¶l¹$M¾*çƒœøÁ‰\Êk»ã!ƒpÆ.«4¼ºå1Æ"*lÊmaµ9jv&tM&â¥u÷_A˜ÎUÎÍV2¹jÿ\i¹î2(cŒL„49h(T€ÉùÒÜBA0•hØho	Ïzêï¿ü[Ûz®»y´*@Vdb*’Â$¤ƒñ×ŸÿÒÿú*„ğÀ×_½¿NÎ© B €!B y.{ğßÛÿäãa=ğ¦;îJ¶µtvvÃ!ÿì¯^øgıøÁ[õÖõë7utDM³V«œœŸ£*ñ€XZ.›Dà“|úö[^ßt)äE¹b¨øƒ§OŸ>wîÜ·¾õ…¥ª¥¶¬½é­Û÷îìHš†8—VnÕ¦uËc”!L	Ê²D $ˆ.<.p]j{n¡!‚HÂ2AŠ„uU
+²¢H™|c~l¶¶œÍ­ÍÉ*£XHkK˜-QÓ®Õ*c£q\èšŠ¬?q~:{¡h0ßÿì3O<óÌ}÷İ÷õ¯]’$êQ„Â €sá8öÄÄäÏşô§?­W«øñ?¼á†ëÃ±0 Ğ°¬™S_ıÊßfïèY³AOtv¶ÎUrãSSª‡¹j3‡Îå	¹÷ïøÀ‡>”jm½ìı˜¯ÈƒÕëuF©eÕGÇ&¾ıÏNŒOª®İfè·´¨[VbìılqdñÌìºH[O*h²¡HQÖ¯fÑ†C-—•ëçqq.€?Dˆ„HÂX‘±ª]•$EÎUì±ñ²8Õkª^q®°-±nßŠT 06ä€±´vM-ŸB“•Z8}âÜé£3K‹•z  : €QJ$  ·°´tğĞs_øâ)ã;wìüôŸYÙÕ‹Ç  €¥Lú±'~ô[*ÕÆ­ë6Şñ†{LYq(<saêÂâ\>‘/©©cÄ=:væ‘3g“ím±H¨X©%’ÉW²Eö2m…1vüØ±o~õ«õréø³Uµ4¥¶¬jWXe]gd]»ÙÑ ±ë•¹«ÅœÕÚ:½¹7G²L äŒRn{Ôv™ãPqÆxy2‘`DÂcB˜€¹’57½„‡ÎvGûº°F<˜+XKõìu÷ny×İ1E”ªv¹îM-×‚ºLQ$¬Ê(`jI•Ü‹~ïïşîó³óÏ?¤­­m9³|¦àg>òÜ¡çjõúÍ·¾îw?ü‘õk_Š4@ˆê¡‡ÎŞyÕ®ß¾ñ–x4ÚÈ,<|f°1“ÙhÄÛ[Vú‰¹©¹©yEW• y~1[±,BÈC=tûí·ÿªQ9qìØ'şûªviSWSsôÄtÍñ0ôâq#$º‰ÍÄ!ó8«ÛĞmX–åM”ŒsnÏ,Yé„º´H“2Bi
+!ˆsÎ_3ĞãÀv¸ëÑJİK/-ÏLNÌVGO¼ŸÕ®m5ÈŞ¤TŒM‡y%J•Şñ»ÛŞzÓ\ºòèñÙrİël2#U&P%X‘°*cEU’ºôà—>ó™ÿ÷SG?üá_sÍ5|æ³'ûOİtãÍ×ßxıİ÷Ü½fÕjÿ¾ŠéÌÓÇŸúÀSç}roªçÎ]û®Ş´Ä•BæĞèğ“ÏÉÎ,ìêZ»6Ş\­–>óìü8m¾µ§e×š.4üñ©Ñ©låî7¿éßı>Æ—i.—‰Ê'şø=ı8v}-‘õİMí&oCuÛjÈ*¤œ5<W‡ŒH,
+éXhªìÙ5H•Z-Ó§­è,kÎÁ¦"ŒS5*›ˆe0 Á©ã9U«²Â2´2é¥ñ©“Ëé1 À½Éæ÷®]£­ê‹Å›Œ'ÃØóÜêˆŞéŞÿÑ|Oßá³ÔcŠŒS1#dÈ2†ªŒU	«Ìââ…?úûÎœz €1¾åæ›ßwÿûo»ãõêËÕÜÉc/œ<ÙÿßøF:3½{óÆ÷ì¾ùu«7¤‚rù¹¡“ô™XJw…š¯në­ÛöOÇ†fÇ¥„úöTû½-m¬É†€šXæš<µO|çù²0F‡‡åË=ãÒâÊÅNÉR:}øø ÄógDÜ4ºšCA“lYµ2©á66È^®Ğtº†–	Ì‹˜š&ÇbÑ`Ànµ³e']o†£æ¤TSKÂ°FaÛ²æÒ¢œª¹M¶]‹Êfí‰óÑ³³…ijI)VšzzQgBŸ7H`MæÂÄÃ?œ|ËûBqÇeéBƒ`U	zş\ÀFëŠ¾{îÿÈĞÙÁTSì³õÀ¯¿İ¼”é8}êsŸÿÜÉ\ìÜ¸å7¼ùêÕ½(ZšÿÑãOŒ`ÏíÒBoß°³Êè‡N0ÃÆ½Û·nî‹5k^xh…ÑĞRX×¶ò‘ƒ£Ç*ä²!¹dT|H&''gfæR­m™Lš3o¹VOOÔ ‡Çr
+B]qsmsh[ogÜPÂ
+‘]«<_Ïf
+š†LS’± ‰›ˆ6hµVsÄ²#€+Cr :¸¸
+™º‰ÕîXD¤f—Ÿé/U†
+¥÷Ä1.Tí]×6~ôı %”€Ùƒ'ËU* Œ íĞL¡ã& #ˆ!°­”k7Şv×ÄÈÈÏ¾õµÖ#`ëõï÷»O>üğÀÉ+ıÏïzËöuë’á`BR2µÒ×¿óĞÃ‡ku°§£oU_kY?êœS4ùîk×ï]‘J[—ëFGXnbÉ\¶«KU€²Óé‹û¥OòõBŞŠÇBï|×;ƒÁX(Äø—RøeÍ¸ttüøÇ?p]÷'?ùI.—{è¡‡†††lÇv·¬Æézãì…ôãS&ÂWwmi‰®ênCÌrTÈ•%àhé†¦#@ECQ(Ôb®Ge,ŒEÆÀô$uh‡ Gk[¢×oè{èÄÙóå"	›Ä…¢­×jO¹çg™®¨a¿´«Ät`µá-mqÃŸm‚Õ,;h¨÷}ğwëÕúï}ä£wŞsûşÇ:=¸¾¥å¯Şqß«Ö…TEHb¡œıŸ§}û¡Çzêø·ú6¯ÙÒ3o—Ÿ<÷ÌÂ¤¡ğÛ¯^³sm·)j©ÒÚl´¤’XâÛ•Šú³g‡Öv†×µb³·­JyôL$oo9ùÖ·~ïÂ…åÁTê?ì¿RT$IògS>ğ  ~ÿ÷¿¿¿ÿ‘G}æ™ƒõzuîÂ¬k7Î\Ç{v`äÈ2ô¨!o[×»2k†,æê­ºåtºš•˜†Ue¢"!„à(êQyxhÒ«txªµoSûáñƒ³™dG+Ãàhój{!K3ÆgBí Uğrˆ„VêNCäq„@Í²MCÿàıØW?õ‰/ö­_ûÀ‡î¸jo ¡r£|pjäÀéşgO˜^*\ßµòm{vÎLŸùçÑSª.ß»uõÕI9ì("ßÕiM‚
+ôhr.)$Ÿñ:6Ù°Z#zbewKº¢J{wïˆ´V®êıÈG>päğÀïì“÷Ëğw:.š¦íİ»wïŞ½™LFğÄûÿ××¿~òÄ	D¼ÁQ©î\¨ZéIİŒ+Ros´«½-$-‰ –ª–‹¦"tIÄÂf4T‚˜C·#<~n²VÏCËZìZßúì‹“gn+B0–j¥İİbrZ.VºJK/Æ£”Cäo®  X¨ØFÍQ	€ @ 6,7ÿÎ'ÿü=7İ´ÒP,áÔ*OŒûÈ3?ë?%yâ–ÎÎ?¿î%ú§å¡‡§Ï*¥7ï]}çÚÎ.O ¥.'@wªE!ñ¥.‘±Ã 9`ß?8±je³¹ç2D¼X]¦JŞÌ°¶Õû÷Ø»ûº¶¶_ÊP®*ÅŸH»ï¾ûš[Zî|ã=KŒ:€# 0@#±lÕ–à|±†'Ã2Y‘jZİo‹º’ÑFQ"*ËÖ|¾LHM×äX,–ˆÅ×¬\9::Qµ&·¬î<xfñáÅ¥ÍV.TLKñˆŞ±º~a¡j—zË}És0€/íz@€lÙ"6…uH9‚CØ°l3O\w[şØ‘#ÇÿãÀ?<|¸É#oX±úM¢Š~jtîñãÏ×2}í‰ÛoÜquÒPqƒwRmmÍˆrê	F¡ aÏÅX2K¥z&S$›Î.€sO9?»uk›iâh4²kçMO=¹ÿoşö«Ï>sø—?<öUù_qöìŞ}ÍŞİáB ş®0 A ! xÉ£§fÎÌ,( ´6ÅÛ¢Á-=-A+Ú›ƒ1)Ïåä²¬*XB»BtW,¹§¯ëÉ±Ù»®öÖa/AÌf‘ˆ—³E9=~ıÊÇçÃ=ë¸kûË€rÒ…Á8R]Êb«aá qº·çS_şôì±î_µıuÉ`à™ùÑÿ9uv²¾¼£;õÿôîÙ0ÂhÖƒÍš¤I„9Â¦ eÊ’¢E
+•Æ¹siË5mˆœ?zl"·˜ç€½á½f@Z¿~;A‘oüÃ÷?ôÁïØ±ı—Wà•G…sşüÏşôøëoÛ²uû»ßxfl©˜üé§F#ÙLîâÕ) ±Ln2“;1>C îˆ…Wu$W·E“
+ik‰2Ç5ä5¼6ºCò‹V]4ŠpËöÎË¥’ÌæzjÅ•Â©a¯kıvjU}7† `L,æj£hPA”û“s¤a'Ú:?ğ{Ÿ =Şézıù¹OŸ}b<Ÿ]½2õ±;ö¬I½šÑlÈ‘&SBÄRs ‚ 	0’4´ùL}zf©V#@–ÎŸ èc·ygoooS[{gGëêø\½Î?úÑ^ÒáqW!D½Z&‚FCÁæpà†=;6¥·ŞpƒÀh|r:—+8yêdÿ)ÉÌÂlµ^C3Æª”cÀÏ¦³g³õjSÕ¦HÀŒ¶nén6ÔpLze&‹Âj…¶€‘|6‚^¾Jò5l-¿øè÷ÚÚ?OÌu-=A×ãóÙª„!6$BAÃõ„öŞtË1¾ô—?25Ğµ:ùÑ›¯Ù«(FØ‹¶á€.1•;Â¦Ã†Ê‡”€ñÄÔìÜ\Şs‰¦˜’¢åª €Òå®«755%·nÛ1tnüÏşäËßüö·z{{/I‡WÆX.—vãg?úÛ(=şÄÓ³‹û¶ofÌ£.ó\*#‚ÚÜ³
+õ’ë·îf;Ğ9~z S*>ıÌ³ÓÓ3Àt: ôj8lÌ©N—«t<uf¢+îFïhäö–Öî9ÈG'ìû¤ÕÍdBGÕ†"`c!İp­…‘cO}õ]¿[Æ*b/íÀÚ›ËÖ@¶ã`›7¿÷{Ú«2–âf<¡ª*äĞñ u…¹BP$A \!°ŒÄc“f³ Õ@°V>½ìzİmQf;-+Û×®îZ¹z}­ÿûıëoºù;î¼Te¾RTêõúüü|¥\=snxôàÏ¶‡Y»‚&,õØÙQÎyÁ©MÏÌ··tÈŠ,I¸áØ­{€ALƒ*‡7ìÜƒ	~Óu7SJÆş'÷c,š8{¶V«æ
+E ¥lb1?±˜?v^+rëşu›õ`‚[šf*I®(I.*²R¹|ŸÄ§‡Ÿ»éªMNüZI˜Ó‹ÀÔ,w>[ël
+ (9@ X¶£)ò÷¼e¶90öÂ67Yí½	J©< €ˆB@8Ôáp"œšÈÍg³Kf ØP‚ô­ıçsé÷½÷Ö›oØ‚e·n[+zV¥Rk¿ò•ïœœÿ—?{‡ù]&*µz­T.=÷Ü¡gxbf°?¥’í)ôÖ;E&_<¾/W  î?øÄ“‡oºùæ5}+¯ß³§5k‹Ç½ºå–jTÂuÄëõ:  BH	ï{Ïû ‚EÛªÕcãc/;†%©ğÌr6›YÎ­º„@«`È³ğtÉxè”¼¡£’€h¹&Q¦Å¢×ìØ“xèŸ\ÇéH¿ \8’ºC‚ÄKÀ ˆŠ5ázWSÀ71r]•øÖÕb<< E ıù g)Ï¢¥Liq¡TªSî*|h`éÛÎÔ°ø÷Üvı¾T8 €P$ºfí–S'¾øÅo¼ÿıï»zïÕ—¡ŞKFåüùó#ããìtlğ´TËmh	¼ÿÚ•m†BjóÜª!38VbŒ ¢ñf#¹G}öÀ³_ûûØĞ·êş»ß¼yÍÚÖXku,×q|òÑŸËæ²!"“°®íİ¾íÚ=»0!ssóµZuzfæ³ßüÇÖsh[E4Bg†¼0'Íš:e		‹HEBº¢ÖmKp¾béP™˜Í»GPø»±0_¶†]É ‚!„®«jzç¾7Ö¦kµÌ1EH à¬(†ãğÙù¥ÜbÁ.RW
+Ã`ëp¡ñİC§Œ_X³¾íÍoÜ»yıZ—9²Äk5{ûökuöÉ?ùôâb~Ç—É%£2<<ü¶·½­41vã¦ïhK¬né’`ğ\9‡]½•~jdá±³cZ{ÏÛîzë¾;BĞ–+«zz9óä¡g)ÿÃï7õk®İ›Š'®Ûµ/‹1Æüùn  „A <‡ºGØ‚2–šÉDwªå'?r¯ÚŞë8™;{,?¿¥µ³gf†‡AÀ”=@M"˜«’4µ0ÿÜÙ™[Ö´üí}w|\W™öûsn™>ê½XVµ-YkŠ)$1¤±JØe—ßØ……eYÚî—PHH%’8Nqâ;¶å"[]–Õeõ¦İ¹åœóıqe“àMqøöÛïÒHsgî™óÌioyê©í&Óg²›)ÈÓ‡d*j(„Täl"¥fF÷‡R7¤eYú°J	È@£‘ÄÈèìôÌœmQ¿?/|êà±±¹ùåM‹¾øùW…&¦ÓŒ°”aÔÕ-+Ì_ü­ùŞ+/*/«¼øâKş¨Äb±Ñ¡Áókkª³Bõ…ù^™”EóŒ%á©m[†ÆâR\~õÕùÙY5%y‹³š 	Ã¬^T¾rõJ‡ÁĞÉ±É©qBåİ{ó::WW[¶]^Væf‚R
+@IP8 X©•rïıWÙÙÁhyáá¹¡ÙDæ=Qû±ÕÓè,ÚR†²ÔEÅ]C½ÓÓÓ†é<¸¿®ª¸„ÏÖE_qtOÌß€Ü:Å©(ñd$¥(´$Û‹(	B2i5X0YyU¦m¦§T‘¹ù±ñÉÙh&ã¨Àrh(Ğ“æ[w´¾p¨ÛpìÕ+jn¿íšüâĞœPTš±ÌP8§¢bñ»zğ©åÍÍ3Ós>øàG>ò7ÇêÌ‰‰o°·ÀœkšæOî½wïŞ=ƒ3‘}#C/ôoŸ›‹¡:gk…Ao¶˜,Îaç7W•ççöônİ¾uÓo~ÓİÖ>šœVsUĞ)QT$×¨-(ª	ç¬^¶<¿´	%×­‡n)¸¬6€ˆ¢(±Øüã¿}úPWÛıƒÇ6ÍNÄlÇáè$Ó—úKKÃYs˜DXknÜÜÑöÛíÛ(àtÚ(ÊË^V9Rã<Pf9§D’†­)ÔëŠƒ"‰¹Ê“ìÄè‰Ù¡##sIËDŸ£çp%·u"ş“—ííĞ}ÚG?tåµW_Èò¥„á	\0¦.oZ37güğG?™œÌüòıê¡‡7=·iË–—±®®ö-WŞ*›6mêéë3¤qì¸´#ó¯u·?Ù50‰HıYá²â¢%%ùÔ—4—dUìêîİúÚ-/ï>r¸)"Q²|AEHbÙ
+S-D•)^ÇMÅ_¨M”PF) ®îWN ´ä¼•ï¿ôª«®üÈ•××66=÷êîˆ4¯..$m³ Çª*şò½?ˆ¥
+‹Ëãñ9Ç1/^RÚÖ5 £©@$}åQîe¸PÄB¹IÃöèTW‚Ë…'¯lÖÒ§;ÉLJª>®esOş–ƒ½?Û´{6a¬;·şî»¯?gu­¢£ÍmJPÊ¯ª¬	gå?ù›ßıç<ıw_úò?xÓñã}†5wß}ßîÙµûåšê†îîÁÁ!¯×ëÖRŸT(¥eee—^ziiaqUQã`$LÛ¦i‡¤åŞşä®ñŞÑiËpÂ(«òôÚª‚õë›Ï¯«È¥ÊÈÀĞï¶lİ¶cGÇñŞ˜•!Ù-àú‚T¡‚éj¸J^œ‚Db9iÙ^Ÿ_QTİã-+/¯+,)+È«Î-ªÎ+¯nZ12>ºåèşµáj…èË›Nµ|àWç®]ÿoı°wèDdvt}U^8XÔÚ6tÉ"YÊŒÒ¤ô18]Î‚¶ÃSÇïQ5…œ¦{§ üEU¶4Nö+*‹‰‡?ğÌ¡NOĞÿ¡›/¾ñ–‹KHH)ÔâÒ°‚9Y‹«k÷¾ºï'÷=QVVñµ¯S÷x¾õ­ïLœì»ñ¦Ë¯»î®_™2"Ç¾vÏ=_¡D_»nİYC…RTTTWWwùå—_ÿ_tq}mªkT¥‘h„;Ü”|,;<xòµ®áÓ±£#3ÑŒZ.È†š¢K‹¯X–ã³OÆ##/íØûÊÃ‡Ú;RfÜf^~vÀï÷ªª´æ Â¥¤BõkÇúz:‡bfª·¿ß1Í°ÇŸ…*zµŒ®%‡šüÜšÚg[÷NO\Y¶L]¿î=ŞÒÓÿÅê†kŞ·æyæ…UÅùºGÿñ–ƒ,œµ±‘†É|¯°@£pjÄ4mn˜<èUF İ#)J_iu=Ï½¼ë‘—öŸ©nlú«¼÷½W6!s„p  B.  yåŠ“ãÑïfçÎŞ‡~ùÈŠçüâÁûşÓŸåæoÙò|Umvõâ‚€/kz:úãÿÒë	]sí5¯WøC{û§ÈÚ†úÚ†úŞñ±Á½{ö>x¸``ßş×b‰ä¤”“}Ó àkŸÙöVæêÍ5…%[.Y/€Ì¦Ä‘¡£C=O>Ğ
+Ê*-[ÒØ°diMÃREÕ3K‰Î«–fU4d—÷ô÷œØİ/„(÷Ï_×ÔõKViAÒVT×O¾¸GÍ­ìJdÙ¾óœ¥ï»pCbj\fLPèT<ST¢pçÑ£ï_w^uë<ñmÙÀNFI<e˜ˆ×—†½€@ ,°=:-X}eb{«ÙÙ÷‰[7œ{ÁŠü\*—(§€(¥¹Y3Ó3ƒ'NôÎ¼òJË§>ù‰õë×™Ô¿ÿÃ.£„íoÙğäğfÌ¹oûûé4w©ÎÜ·oS½à´Br²sš››7\¸á¦›ozïûŞWWSŸŸ·,Ë¶m 8‘HôEû†çZâ‰D½ŠgqaàŠ5…•‹ÂÁäìtggûîı_m984;ÁB¼‚*¯
+3_>úç”¬j\^TQêxXd.òÒ³›Ÿ}zÓ¡={Ü7‡V÷Ñ£|şs×¯»ûÑ‡ßóå/V—WpBœèÙ½{71+V6MÎÆûÆ§Î­Ìn,	–²XF*Ã²ÀeÁs?¦MÇæ"ìsi\”Rz5uéòæÆe%VËK¥ã˜™´&¤„€”@(ÌDó	BÕG{1•Rî¿ÿş¬ì¬şğûû^ÛÿÁozìÑ_İùÉŸøÄ‡å–WvıàçdÜÿÏÎPåµğ]y'¼Ş\ƒU+W®Z¹òÎOŞ9::ÚÑÙÑİİ»gß¾m¯nwÒÖĞtdh:²ûÄ¨®+y¹¦üğ{ê•”†êj—F¢ñX2ÙwbØÙÓ¿}ç‹Oä×7®lZ³|IiaLZ|iEesYÅäºb×mìë>ÑÖÑ¶åå—xmG(m}æ=×şv ÷¹Ö–æÕçÔ568ÂÌöçSÂqÆ@p¸Wã1#“ÁErOØ~±
+À¥–Z f:f(ŒT]ò7 ‘13yÙáàù{>w¢·	8"åók/B¢×ãŸŠùıáö‘Ã;ïùÊwÊÊËûÔ3ßÿşî»÷§á,íŸ¼°xæ'÷ş:•´îüäÍg®\qí•×›»•J$±¹¹ùø|(,/-µ¸Ñrè5\ˆ¨B¦¬ÔL,Õ;ié:x|x.>çUYe^¸©4¯©0XT‚Äì;¶ÿà¡]]Ãƒİ'Õ0UĞPfTæ÷çÖ–V¬Z½öÒ«®Z´~en4N‰_t¶ÍE"ñØKÏo™eŠ:•NîÙ»7H¬È#z °³k¸Hå—­¯ŒxD¤TFHşºåàÒã&Ò"Éò)ˆ¸p°Üëõexø_<÷ĞŒŸìoXR
+8wtİÛÕqÜ2E8\ğoß¿vÍEßû÷QJôƒÁúúúoıË7oÿèµ·İv+ ûíS›~üãGssóöÓŸıÑš©7ØÙ+–eÅãñ¡ÁÁ´aØ¶ÍG÷è¦ií=pà×Oş\„E"ÁáL¥Š Àg8Ÿ˜HvLöåyGJÃ•5EÕåÅ9yË<óëJ«æ‰rbzv mğ©;ƒK5¯(ö{	Æ|aÿ†Êµ7‡o¾ÿ¡lÍ¹ºvÉ¾ƒ{f"ÑŸ?½é©-[¿×6Œ¥ùEµù
+W¨Ôln	i
+IaùZòBgçŒ¡Ìhõ(2®àAF§“º‚e¹~%á’ €´Qµ¨âÃŸú›ÉéÁ†%z~^®ã8ŒĞTÒ	†Š½š÷W>Åhà[ÿò]EQÚÛ:Ñ¾öµ¯ßqÇíùyYwÜq &Ó±z:™ÌÜ~ûÆŠÊŠÿVè, âpg&î˜ŸŸ_à\!ÄçóE¢Ñ—·oü‘‡“ÉyÇfBp· š)TS‰P¸ãHÅ’K8™ÊœLeœœQşpÀ·&›¬©È©Î+n®—:;ÆÆ'ÜİvØçË©+«)ª_ŒùYYVH¥pÓçïzAÈH9‡Úû÷ì{q[ÿØxßø8 \¹¢ÆïUÇ¢’:ÅÙ>&¤ªêcY`l"ÙúğtÉÍEµË¤íVf!È…81`”–äxl ˆ€é´qÎÊÆ¯ÿë$§$SCYÙ¾T2Õr µ¶vEïÀè=}÷ÜóOM¶mi=xıÆ«m{iËËŸ¾ëƒMË— ¨›Ÿİñêîc¹¹¹wİuüi–ì³‰J<h;zŒÛ¶¢ªÈ¥”ikÛ½{÷­ÛÑy[
+ hhªÊÊ˜™Ô@÷°•¶<FÀ¨Nz¨¬`@·y2æÈ­tr:‘Ü<Î6wÌTÍ,-ÈYZÓP®,Ï9ÇCcVzb.5Şºm°ow:;÷Úºs'C¹vuQh<ğf­X²dEÓ’[®¼®¯g`G{Ë‰ö½«Ë<èØ­í][º¸\átn2‰dRé¾yÏ¶gZ&Â#WİıÍP^™mZ.0” ÃyßxLU° ä±!MÇK–¬ò°ÈˆaÚ‘}Ù9¹yy…÷şçS—]vÙÿöomGÚvæÂ/,,(úÌ§?«©ô;nPâ‰éG{6™Lÿõİ_x3+ÊÙAÅÌÜq\6"B¶w<ôĞC‡¶4HY­®YÕpÍÆË
+¿º÷pOûHÊ€ªÊ]ñ±€GW¤t’©ÙxbÜ¶½İíÑèxjnTp<11ubbêY€ÊâœÊ\osY¸Ô£Ö—®^W±ÒãñÄØ±qÊ’İşr’.©ñ×–B O`¨iÅªe«jïóÈ¶½ƒsê±‘XU~H~¼£6ÎMI¨?Ğr<Ò6óò‘LÿT0TNa€’1yÏh\!,'¨˜G ˆ@L£°¸‰Ó¹ïW}}Ã×¿ÿæç6íêìºï¾GT–-¼^OeeÕc>¾÷µ½w||cÓò ç¹Mû·o?P\\|ÛGo{ó½úNQquáËá£ÇyøÑÖ#…šÂxï¼óê\(vyø—Ï¦æM ëØ´õÛPaMu“G+ğiš7Ä‚,oUs&•òD$:Úw¢obâ¤|h<24ÙÓ9VXeîHí¢üÆE9U¹~_1	Û–K§û‡§Û‚%JNM¸¨ÎTµù“ÇÓ#]y:96Å§ÒÆeù9aßDdªá8øÎ¿Ø=l,j¸Ì+=4QĞ&ô÷£$eX=cs‹²CÅâ‰´@h*æ4\°b•·»{øéß½ü7_üÛõ/,ÁĞPçãó÷ÿò¦’»¿p;€53üéÏL§Ï}îsUUU>T]¢‰¶®®GŸx¢õÈ!‚€„—”dßxóÕçW'¸“ˆ'CYÊÍ7]Š¨Y–-¥4-9Ÿ•F²BAÇîí9Ä¹£ëªª©‰d,™Â&§óÚ.g¹›í>yù«ÍÉª)Éo®)*Î*èÌÊTÒ™?:Dm.MOâáÃ:!9Y¹Â“÷°#]“/··vGc¦ä‹›Î]Zÿ,o~n^8àcS"nZ6œÚ+3JbI³w4¶´"Ë¯3ÛØRU”•ëŞ;6ÿÍ¿ûlnnáç?ÿ9ÁA"—pë¶»wîüÌİ^Ú°@ìØy`ï=W^yå¾ğÅ·¤Yı6Q1Ms~~>>?‹Å¥Hˆòx__Gë¦#¸şÂ¦oºV÷±”™bÖ--««+!„" @…£ÂMl,Sœ{ÁrÇ1½^ˆÇZgÇOúg#³'ú,Ë¶\FĞ4sbÒHÖìØÔ‘±©çwW”dü‹J—*u#(–eêüƒãÖ/ˆÅ‹‹ê—-{ñÈÈË¯¶öGãiÎ³üÙ×]qCQíyO‰F!Lë+%tJ©<uğ¦”LÇ2ŒÎ/­ÈB• H:ßëä,^~ÁÕ·^uyiY¹mJ%š‘r~ğÑP˜}úÓìxÜxäá'UUùò—¿üV¹ÛŞr¥ç<cƒƒƒ®ç€Rêñx&¦¦ïûùÏwíz¾î¼úOÜy‹ÇGmÇf#€ 5Ea(…°¥ãp!%!Ü¶%]–mGAt ¤åèˆŠe™¶eI$‚KDŠ†Î£}£ãÓÃc³=cñDÒqÆE–­±µuM•y•ey-=ã›öwN'<ºnE}ßÄDÏà¨Ç«x m2†zÜp£¶Åçç#\ÚÁ‚âU×|jÙ…×”ò!«ZYè¯+i”*5…hŒ”)Ã,yŠCI‡¢çğÁãï¹òÒ[>´ößÿ
+cÚóÏï¹æš;7nüÀ<ğV…ÂŞÂXqKâ±ØğÈˆiYŠª&!	¶m¡àùù¾Ë/??~åeèØ”sA«ªJJ‹ó7u•fe……äL% lJ)¡H¡0‘0ÎlİK‡q!A€@:ªX»¡ş|¥)•ÊDæR]]'ººû‡Fffg#©”3“q6ë}¾ı¸_×i ©ªÍkók-”bSCÕ•—7/YVáŒ&¥mËì€D¢$“é®ÎNÃH‰İ!£2§^‚pı1Q€šJ¨”Ô	¢ã EPù½sGğTi¶® •Rşú×™éÛ?v3cË6îı?QÊ®»îº·¡İö¦PI&“óÑèÄôôÌô´Ã¹®iî¦Ëg.UwGgG4õyÈ­º¦¶®öşŸ?¸í•nU‡S‰Œ“ç‡–e|zıÒÚ¼lOsÓb¯Ï‚))CÂ$!RJ’Ú¶ãõú‚Á eL
+aY'h1Å!Dxr!«ÄÛ°bÍûŒÑH´õØÀkÎÔĞèÜøHb>H»™`’[O.«­\Û¼|UsC^±ª¤M¥$ TK	Ò·zÍÂ!VóÖt²”‡˜GaĞÍÄôÏk*]”ï³…dBr!(B6ŸNÙª¿½³ãş_Üû±}`yã2 eë¶í/½¸{ÃE^wİuo’ÿ•X,6~òd$IÅæAaLQTM“B¼~ŞCDª°h4‹Ä6\Ø´zÕª£GÛ;õ+*rN(#Bp)Dd&™I¹/éêš €‚ü`8â‚ @\p}P‚Bˆü¼puM%!P"ÊÒÒ’êÚbEs„4½^ÕğHDEW×Õf”-9ægcñH´·£76—4áBZ\\°®bMsoÆH§œL@P	R	$P*…3c[é8’ ”„Ó:?z<sNRfäî¶Œt„ìS))ÍõÙ\R"…•"Ó”˜áxUØ»oØ]Ÿ¹‘RÍH%¿÷İû™ª|êSŸrÉ›Î*©TjdddrbÂ4MD¤İÍ=½¦µ#„$’IÁ-ª’ÚÚÅRÊÇ‡¦g,D"p Äª5ëŠKJl..8FFNôµ·ûSè=>±w_·û˜ÈÊ!)9¼¬4gys=H§Å²úŠËW)<_MóÒUË+lN)J…Ø”›" MJb3I‡	¯J$‘LJŸä¦A¦LÑ$¢´-i[’)Ä”¾ TìºNXËá?½dM[vÆt•…uGHÕeÏ¤òh£³ñßlÚüá^±¤¾€¼ğÂ®×övÜró_mÜ¸ñm@r&T&'&zº{|>/eŒœàõ¸º$k##£¯îŞo¦3š	Š”@(°r
+
+?û÷¿fİº@ èp	B$a~nnphR
+ ugÇ¶m=İºîa\÷õôîVU˜™ÏLÇİ[Míß×ëjvK	¹Ù¡ÇrT$ÄrDiEyóŠF‰6‘VÀ§W×–K	ŠC=ªÊ80*©"uŠ»x j^”@:ŠFlí2ß(Ú—YÎÑr…¢aÚ#1–›ç×¸ 
+A/½âÚÎkö ĞT&öÓŸ=É…üÒß}éÌ¡­·ƒ
+BQ4êÎ¼Os…OÜ +£Œ'ÚÛÛsAù›¯ıã†Ë.sÇ²m\HaBHdg5çæ € BT×7B¤àº$cCÃ£c#BcljjêùÍÏ!¡h;DÊé©É‰‰	)¥;ãnOÍD§fÓu|rÛö¦!è÷ë¥E A8Ò®©YÔP_(¤>Ÿ^^Y|ê,™Â$pË¦œ#E“–£ÅŠoB4Øœâ‚¸2JcI«m0º¦6WUT›K!A2Jo¸á&!G ğÅwï;pè{ÿöı††º·É™P)**ŠÌÌÄæç]âá?	š¦UXXxŞùëú[d3‰R$k×mhj^a[–eš„.ÄëßÊ¥•„S“¡#%!¤´-;§0¿xQ…œ©0å½×\#¥¤U…?~¼÷x¯Ò£{FÇF·¿²Õ¶2
+¡H0I$Ü!–´´139púvGZOÜˆ
+kKjÁÏá¢¢²¤¦¶Ú²mÁÂ_~^#)™ïè9Vºê&ÂT)¨e)h2‰›AÍ°¸’tšæ›Ÿzè¡_YúĞ-ï„á âBÀò+úû‡GFØ)Á?úR
+¯Wóø|ªª:¶A€dL½ü²kr²rSVêÔ•Ü‰}ZPRJ)'”ZRZé4AäB e!"cÔ°¹°ìâÅÕÕM\F™íØ×ß|+ ÔP0ÊúNôj9¨¨Š¦ë'GGïk—ÆÆ'&¢3“§³³3æî™öÓØûZ—¦n“(,JŠBKj	csÑØèøÔu¥uá%—ÅççA: È”æøÊò|BJJ	‚D ÆÀ°€ƒoóó·o=ğÏßıyVNöÛ†ä£rd¯×»déRUSûû2¦©Ÿ"Dƒ	!%Kê³³s@0¿Ï¿xQéÔÌ cÄÈ˜n1àÂí#Û¢² ëI)¡TpIejG
+—ÁÎ–RP&¦mˆÎŸ¢ØG¦éR‚e
+Q»té9kÏB"TÊ˜¾u†)…ĞTõøñ®®v¦(„’Ù©©}»v«ŒJ	¦e÷Ÿ  ÓZ€ìäøüÉñƒîc…BïG¼ş¬´ZêõhR
+M!y>!e4iDJ EUÑ¢s‘ß<ù\~aíÍ7m¤ï` üqT^o„êêš`04ĞßÇU•	 „ ŒeçäøCÁÖ#kW6\õ¾“ÓÑ¡ùÇhõçåå„ÓB·h§p…” 	€€§‚®ÉÂhc„œ®v¸R
+ä(IÒÈÄÓ¦” …$È‚YÙŒpDV_°æÜ‹Îu•#ış›6ªÀ1•JµÜo¤’H‰ª²‘Áá×v½ff¬Db^!heÌ[vô8¹ñ‹?P³jT\÷(BÊ±Ù4A$	A€~¿Ö×?Ôq´ë«_ÿ·ÜĞ“îõNQq;«°°0Ø¿ß0—Ÿğ}jZV(X³víÖ—~'»iYå{ß»òÿÜ·}l¤ob|¬¤¢$i&ßL  ¤”øëoñûÇd+ïy_¸„¸şAâbIQJaYi9ºIÆ"!8dŒ•UTr[RJ	ŠEuÕ„á8„a2ÿø]_h=xøßşùkÉØ\~~öÇ?ş‰¢üÂ5ëkM«q)¥œ‰›—Œ"%‰ÑLa³éØ®­/UT5\rÉ…ˆÈ…x'ÃåÍnİt]?gåÊÖÖÖd"qZ`øô³ã„C¡P0”Jcãc%%•ë×¯èìÙ¹½ı¥^X±fµ¦ëã¸"…›ç
+Õ"şíB —ÿè÷úŒîJDW‚Oı¹tŸ B	 È…IWI	€„¤Ô4¹H¥$„"!Ğ´mt€(ş‚’ÀU%Å/mzjßÎ]Ÿüä_ÿú?SB„€`Vr>™š3œXÊ²lÎ("A‚ˆŠŠ‘áC‡¶múôçï)É	!_xQ€@ pÎ9çOLÎOeÑ/eÇYTQÊÎŸXG*C!ÿ­7¿od0òâo÷şë®¯­­³M‹)LQUÂ(ç\  ¥®Û† q,Ûr„€ ”IJˆ”À€‚	((AE¹€•D$R
+$(lB¢Upi<O%áBR‰xKËAÇ´	¢”2NÁQ ªëš”ÒævMuuMM­«¬OƒşÚšº–W÷(ªN)åB‰‹<WŸS¸«;20£	SW àÂQ)e¼sçS9¹…W\z¡¦ xw×•7˜ßï_ºlY(êëíu¸XHÎu'!ªUääeÏÎÏ&MÜ*-ò~øCë¾óo¿ûêİ_ò¼FÆ,,*¸ğÒËYá†%ª×Ë""çÃaEÑ["‚/ˆ€R”’8–”’r!BÑ’&£è
+t¢% #À9%T¢ ”rîœ^u@r…É Oå*¡ó½ÛwÏÍEUª¤âÉÁÁ!Ác,Îò{¼BH0GÑu•)œógyö³Ÿùlvv6Û‘N}©7 )-'âm"–L¥
+¹º´L:väğ¾Ÿûûo,.ÎBªìAo›óhvzºõèQWÀÉ}ÆX:m<ñÛÇ_Şò›ïüÓß	Wõ¿t¢wRº»0†“Qteõš•Œi¦Á)%ŒÑéÉHIeuEU• ¥ SİBm}}vNcsîÕãÉÎÏB‚ §¦>p)İQ£ã¤ÓWæSJBJ%A…A‚Ò¶—C]e$9?ÛÒÒbÛÜ«{ÉÔKÏ=k¤RHˆBÉñ®ø\ TMûşşı3w}F—şd0mèİşêÖÕ«ªke{˜üø'¿14}úw¿[\–4å-¸Î&* 09112<<‰¸5 B]Ó´·=ğÀµ‹³oüÀåª’‘`	Á!Ny˜¸”±ù!Ä´MÆBÈ\$>:2K!9© aÂ‘  *ºp$¡Lp‰5K›³sB\Z”¨RH"H	á’ÀšµçªŠ’hš.J”H@B¸#$
+%Š  Røı$
+K@Á…à2•NsGH	ÒIiÙ—ŒÅwoßşüÓÏœwşù/¾øb003eÎE8Ì:;÷µœwÁ*•y·ïØÇ'¾òíïıçÇn¹AH©°w
+É;B ÒétgGÇøÄ„Ïë……­-n=òÄãƒö¸¸¶¶ÄLg(¡BÊ¨Üá6H”š®**ã\  ‚PI¨`
+@,)MË!„!™©ˆ‘6	E™‰ÅWéHI‡Ô¢Ñ¹î®nÓÎ0UYqÎ*êŸ‰ÌMLNƒ ˆ@ %
+Ó`&c54-_±jà’)L¡œó…!L%„	.(eõ¥åÅ(0ûÎ?}ã7?ú…/üíw¿ûmÇ‚¹÷ùˆªÙ=½{ÂÙ¼0¿ĞHŠ[o½sï¾ŞÖ£íå¥ï³€
+ †1<<<:2"¥$”*Œ
+.ú‡†wïÙÚİıÚµ×^ÒıÓRµmK×õüü<U¥ŒÒ¹X4‘JJ‰Âù¹9Ÿ
+èPæ¨:±lä|Áó¨i*ç€PJp,Ûv !' Ä¶y&mP) Á2D6553<<.%
+LQ‰Dkk›aZ\ ªé(™Ê$ãApw”RJ!	¥5Ë–dççÚ†åÕ=F*¹sÛV†ô«÷|íîù²ä(…œšzõÜuË(<õäs¾íKn¸ä¹ÍÏ+ï€ìv8Z…ÃÃÃÇ{{À½Ó5}|râ…W6o~as*w?<‚ÌË	ÖÔT2F)Å™™ÈÀĞI‚’Û²¼¼ø²K×7,­…¦J"9#È…äœK	$HBRU0„@(HR ¤ˆŒsWZ	’r‚J©RJH¥‡cÌ²!åldnpxÔ0„K)B("H$ÈDF$S¶“àÖCt¡(Ê×¿ÿ¿úÕÚÚ†ı-[Ê«ôòâr#c\ı]Û¶üõ¿¾aãgSvÖ˜sÇÇÇ\}DTU5nİ¹ëHk«¢(rüäøÉÑ’Pj™¦eY”]÷,D ªkJŠ
+³•ªÛ.++hnªBBÃ`ÈG©B	§ô”’*€‚ÛûøT˜… İ“:ÜAB)¥€H.ç(RŠ„H¦ÀBÖM'Ó6çã  ¢êS“Óİ=ÇMËánî
+%CCã½ÍÕ>ô„Ïgê>;èËynÓæÜö'täÈ¡ÂÂ7%Bô&íì2²§:;:\…÷“;œ/d‹L$R]==Rpİã9tèĞğà`NvÎê5ktM— Rğİ»wFR188bš–¦1‡Ûét¼¢<§yy…¢éKëk¼Íá%¨ªŠ®«¡P„”œ,œêİbWJÑq×…“ÎdT…
+@¢\©ºL—.¨H)q}ITrH(±)eš@5¢¦bé’’ò¥Ë–¨šÂ-~Ë‡>ûÌÓ»{øÉ[şêƒg«];ËÜß‰D¢³£#™Lº>`W‡H
+áÎİªªDÇáÑØ H)ÃÁ ¦ëœsBI*™rPF#17yeøäÄÈĞ@~~vÛ±cÓ$ˆósñHdVHidæ}>Oum%èñèºNç
+#Ë>¯@GS™œÎ”ŠŠ œ1D†‘¢„:6¸å°îQØ²L.…mYÀQStU¥ÙÙ¹ÁP ûÙA¯_UÃ îy&ÃXîoŸzæ£·ÿC0˜uøĞ‘Â¢·#
+y;ûŒì©Tjnn®«³SJÉB,¸GNßÑ…GX¶ÍùBxÜİ%#SrÊß"¥T2FÒ†‘ÉX¶eŒ$R‰ÙèôôÌä¡ƒ‡«*Ë¼º>™1R)¿ßÇ‘SB +ËßÔXË(¡¨‚ŒY[Wø¹#AJD ½-ğŠºîËÉ-B"UEñx5   ¶à&¢Ã9eŠ/sn»ís›6½ú×}÷ø£³Ûğ.ñäÀñŞ^7aÌ®Ã³§ÿóå®$„¸ˆºl”1JRr!„à hdŒÉ©I]ÑUIé#GÚ,Ç–RhšÚÚÖ>Üw\Ó 9=5‰F)PU^ yUªH)
+É+Ê
+.½ôFi è÷¼–ÃÏ?ÿü²ÒbÇ6‘ \©iè"ä{ê×O~øö¿[¶,oZ~Ö{ïİBÅqœ©©©şş~#~KÉœg°×cé†®İ|ZF©t ¤pãÕ„Ä“ÉT")¥4ŒÌğèèü|Ì4ÌşÎÎv7ÏÛB> R‡óÚš²¼¼ğig"‘\»zù5×¼G°m¼÷¾G6?¿ı’K.yöÙgıgT³{{ön¡âZ:îhoF£”±wäD}ÓæR¸vZ} $H” qbjÒÌ˜ˆ„1:‰öôöZ¶9‰vöôÎwrr²½}dt$•4\'¬ã8€àÑUD)%ºÓòwÿõ{wß}÷»ò)ŞUT  cmmm‘H„1æÖŞÒËİÁ;o"-¥p
+­S¿QšH§‡GG%çyÙÙ¡`h×WÛ»:ëkj2¦ÕÖÕÑÓÙ™13H&c$ÉÂ‚ÂÍ›7¯\¹ò7íµöİF 2†1<226:ê8Îâÿ¿oÓ©.sµÒfª7ag¬¹Qƒ?•8  „Ç -Ë^ @aŠD0czz&›c”ööõíİ³çÊ÷¼ç¯|å-ñ€¼yûs âÚØØXww7w÷˜ùGïëşÿ´ìºªª¯WU”ü‚‚3·ÓÍXp‹§’ &‰X,væ
+¸Óğ¤ÒiÇ¶İl‚ßË½2EÕuÆhn~Av8ôn¬(Íş³¡ ®c†sş‡ÙLîYÁ…Ğ5MQ”œÜÜ¬¬¬`0H	Ñ=gRŒ{“Æ97ãÍ;DŒÍÍ™Ì™r¥D$şP0è÷¿KCä÷øs¢â8N"‘˜Bø/½ƒˆŠ¢BJJKóóò˜¢¼½İÿögEÅµx<Ş××gšæiX¸§¬¬Œ1
+…ÎÖNúÿ_{WX¦Ïl®è½â÷[X!c
+c„Ò7¹°ÿï¶ÿcå/ößÚ;ûÿÅŞû*ÿí/¨üO´¿ ò?Ñş‚ÊÿDû¿.·”£
+endstream
+endobj
+37 0 obj
+<</Type /XObject
+/Subtype /Image
+/Width 80
+/Height 42
+/ColorSpace /DeviceRGB
+/BitsPerComponent 8
+/Filter /FlateDecode
+/DecodeParms <</Predictor 15 /Colors 3 /BitsPerComponent 8 /Columns 80>>
+/Length 3061>>
+stream
+híZyt”Õ¿oùf2[fÉ$²FÙDñÄR,Z«ÖµˆhkÅzªEQ[•ªtÁA‚ZŒBÅ
+Ò.,nAq«ÕUÙ$ìK’IÉì3ßú–ş–$³ÀŒÖ.§¿¿rŞ»ïŞ÷ûî{÷Şw' Å®`kÙwÿjÑ2Ã²
+V’ZÂ‘ê;fŒûíU7
+V‚¡ !îYúj{(<ÿå5_5S’8ç«ÖoÜµûÀ§_mßv°p‹–RšŒ¥€qR×6Ÿ‡E KH eœ¬§@Â€B BŒ‹‚Íç‚0 €”æ¿ğqH&¾%ÂG€°fZ¯şú„Ñ×9`€PÜ‰¼ü„#ÉÔöƒA‘Ë‡’±„·56Ïy}­jùnhoKÛÌå«Úã‰2V¦O¼µ¡iæòUõm¹õç"œÔ‰Ï;óöµk>ÈÂ@º‡5Ã¼êÑgf<·â…Ëy>Şbüš'ÎzáõIsË"…LÖsª±=tóÜ…³^|ıò™µ1UËa"áÃ±øÇ[w™ /½·ÎÌäF  	LÈcªiî¶
+‡}Åºz>÷M3Í½M­à°¯«Û-øK€ôÍhëhEÒÁP"™ÃD.ÂãÎÄ
+”MJrÁ…ìæF„ @	Êº0/$g_™NX¡„%ç"õµƒBœ}»Qda’q.¥  J$§.XºæË­[	\
+èy¨s!”HN_úÊÓohe»&¹PÆ •šaNœ³à'/Lé½®vÑû6?»ê½/~xÌ ªüÍC^aI1ÿ­_ò(x@ïòKFÏÛ"€aåGø­_­şd 8{HŞ¸¯¼ÀxóÆ¼-# 	9“VO)UM§[4g8Í)ó9Q ¡D
+
+v{cGS›„„ìŠR˜y¥scÒyhÎè’˜ÈÏÃ”‰6Js™”]ÿÊA*çTº3ÄÑ!‘ÍQ d7¦â®ªÒ0¹ zJ„€s+-›!€s ¬\¹´GN )$0
+Ãì‘\€°L` ÒK)%˜&0†™Ëba‹qnÀ9˜Ê!$0BŒ¯î BÆ>¤‡\¹×3¼%Db?¾`œ’ì„{šwÙV”A(2mÒeEİo
+!äŠ±cÀ¦””—œ7¬§E§İvù9£AÕî¾æ²b§#³=”Á‡5ƒ«Î;s8èÆÔ]Ø7àë1{é˜‘e¥Ê²À—ÿ B‰ä†]ûš;Âœóôş@}[ûÆ}	Mï1Î8¿è¡§`ÂÍpñäy«ßO_Ûokhb,ƒNÓb‡£ñl]‹p"I$YšB‹±§×ü.Œ'N¹}Ñ²Lj­p"a1–>Å9†"-áçœÜ®š¡³y¯ª¼´ª¼4Ã„”’s@„03¥^O©×“Q§BIY–) ğ»]Ù¦,Æ:FLU3©¥~·;ãBŒqåQ·ÓlÚs!äs9!!«z•å®æ¾`„Ê}Hª’‰ô»pò@9‚an„“©µŸoØ§÷˜Aı)ÉzÃ¿A˜Œ}R·KJtîéƒv[aJ
+'ü_ŠùQüOÃÿ	ÿ¯ãÛ#,„8ùgF¾Â'¿§%n˜Ò4­ö°´ `—ÃVQŠ»ÔO‚±XadïW‰»GlÁ9‹ÄŸo1ÛÃc¥4àTU4 ÎØ¹aòX"U·Û %às:ÍVY‘öçÖáÑÒ¦îÚ/WJ|®aƒiÀ§x‹',„0ıåÕÖçVX‡C %HÉ¥>ì…“'ÓöØ<şZ³½Õ9xÀ˜ïbÏñìÏ5=¸à…†ûŸº†:Ûè€¸L³g½sğ©=Ì™¡HsíâàÜÅüh7K‚î8µÿY[ŞÇÅİ
+–R;^][?c®l£Í'DIÙ¤Kûıæ6×È¡9ê‚¬„…‘w×í¸~„‰ÛC<®NÅ"Êy÷B‡EãØ®ä . n–Z.;pï,Zì'¿0i1D°Ğ‘L;„zSëÖó¯Óö Å^Åé!¤”R·!Ò³¢fÉÔî_ü¶}å*âò(~?H!¥@˜J)ÚW®	­şàôWñ_|n6ÎY	«u{¶_u+`¬R7sP X‚)º7%SÀº¿Œô¦Ö–g_¤n/`Lü~SnñÔœ¡×7GŞ]GİhpİØ>é6½á RZ*5ƒ[zQ¿J¥¢Dİß ¸	]ŞFBˆ†ç·¯\­””JÃ”ŒÙúVPo±q0h…cÔïº±}ÒmgïxßÑ¿O„…eí™ú{„1v:„ª®¸ â†‰Åçœ ê®ıÔçÍö™ºBÛÛÀÂ	 „EãƒæÍ,¿îJL	œ7NDİ?Çkï$>ß¢”•Usª²h¶kD5R¡ëzc;ìÇİ°s_Ë¼%ÔW,TÍ1t@ÿî
+\2QjÛ‚ó—´üéyìvòX²~ÆcÕÏ×ftrfÂ‰MuÉ/ëˆ×#ÉŞ¿¼±êÁiôècÍ6.  R
+„Ná©¿Ùl Äå<¼üMê/ö¯ÁNGÏ¨ÆXsíbêqƒÅˆË5â¥ö^eSØåtŸ>¸«pøí¤iMÁNÇĞ%ôŒ:­s¼è”ÊS¹´<µ”»Co|ÀÂQ[i }W™7_¿ $ç€Q¿{§Ğ´§é	Ù€kÄĞâšQ<‘Âv[ìã{~>½nÂ-õ¿{Ôhië*Æ"1m#²)\ÕË'OPÊK²)´â‰ä–ˆ`¡j7]ëŞí	¥ï´›#)„4Luç¾ŒJ2ïÛlë@I‹Ñ² õŸ Ğg¦tÈÂÙ¾Ç	M—ã)5±~sğÉ%Ç\¡î­?&&t„ @Ò²<5gä°Ò´„ªw6 \Ã§'6ğÑ€¯3}ŠTæafíX¡ €(aQeåÉ@ñ{‡¿¹¨zÙ“}}3ñ¸% ñzx4±óú»ÄÑş²)±)ŠZ·;=€R(²Û`¤nß#ÒºÓ,eá(R( à"{&Y»†‘\ B¤iµ¯X] Õc v[Ù„‹«¹ï¬M«}ãk¤n`§#¹e§ÑÜÚ) üEıûJË"Î¢Ã/½a…¢YUyÜîC$çÄé8´heüÓ/»ÎrÃ<8ûÏ €0F
+uQIfÂ¾ïE6„ ÅîÓg·.}%SR)„ëÁCùÒÆ„ØûôêuÓ5\Õ  Iú‘_R±BûÜu#‹'€R«-Twå”ä¶İŞŒiõMüèo®cÿEßC„ ÆÂ²vß4½é‰çŒ–6®é©{÷ß9ëĞ¢åØíä)Õ;¾F©ÈÔ¨ÉöB´Ì_²ïî™J  ¥ªnïÓË3f¤"´ö£Asï¯¼õ§Ç„ã_lİ>év3ØæY}Æº—©ÛÙ9®7µ4×..®í¬ˆİÎä¦ºÆ‡æ[#a˜ß	®W¦7®é›Æ^­nÛE}^iˆRçÈjÇ€ş‰MuRÓGñÆ±‚Qp¾÷Ö‡¯¤¥~iZRìp·“Gã\×‰Ó!-ÎãÉ37­öŒ–‘pæ´„1®¼ãgÚ†æ‹©ÓKÜ.‰…Şú¤š†lİºRH@@]dÔöÔ·-ûksíbL@@b·!0#íæÜO»T‹ÄQ4bõs›¿{µq0H}>À8µyGrc4Ì¢§t­g0!UÜg[Cï|¤x}¸ÈœóH0"N§H©Â4O[1Ï5²:#/ÈñZÂ”œ÷Àğ×“@1…y"%“Œq™İKKâtÑC[Étùğ³TaF€1‹ÄXRøØıî™Ò£ö(êÛ{ÌÖµıî›*TEãÂ4%ãœé–‡î]h{yIõµÿH°:Â<‘âªÊãI
+ÛOésÚòy¥Wÿ0ãË¤'hñÎyRUwˆ­ûkBJyIùõì]n×ôø[¥aR¯Û}æLœn±¿Ü¸Å“  äUí;,-õgË=\7X$ûlSrSdÌÖ»ÜÑ¹ÎêA˜¤½–Óë›õú¦øg_
+]'Ånßyc]#«±Ë‘»£øOüov†
+endstream
+endobj
+38 0 obj
+<</Type /XObject
+/Subtype /Image
+/Width 189
+/Height 154
+/ColorSpace /DeviceRGB
+/BitsPerComponent 8
+/Filter /DCTDecode
+/Length 15806>>
+stream
+ÿØÿà JFIF  ` `  ÿÛ C ÿÛ CÿÀ  š ½" ÿÄ           	
+ÿÄ µ   } !1AQa"q2‘¡#B±ÁRÑğ$3br‚	
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyzƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚáâãäåæçèéêñòóôõö÷øùúÿÄ        	
+ÿÄ µ  w !1AQaq"2B‘¡±Á	#3RğbrÑ
+$4á%ñ&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz‚ƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚâãäåæçèéêòóôõö÷øùúÿÚ   ? şş(¢Š (¢Š (¢Š (¢Š üÖÿ ‚¢~Ùß?aÿ Şø›ğïÁş¾³ñOÅÍá÷~-|IĞ¾'ø³á/ìíàíKÃ^-×çø¯ñGÂ¿4}kâ^³á‰uoé^³Zm•¯Š<iáù5nÆÕ’ßÍ{¿ø-ÇÅ¿‡ş|KøÇáoÙ_QğOÄßÙOööñÏ€¼mğ?â†©ñÀßh¯ÙPğ–±àA×#ÕSTğ×ş8|?ñdR·ÃÏxwEø±ğ÷ÆÚn£áß^FğªIû?ûX~Ëš‡í+¥ü1¾ğÇßŒß³_Å‚ßâOÃO‰ßu/Ü=¾µsá_ø/VĞ¼wğûÇº‹~|KğN¹áïêvº‡üUá©îmç×º±¢Ü-Óİü7â?ø"ì§ãO…ÿ 
+~øãÅ|c©xöİÔ¿ooüBÕµi~+øÙñ‡Å×—7?|;ãë/xSÂŞÓ~|Fµ:N®x'À¾ğ¥¬:G†<=½É¾ƒQÔ5@öÿ ‚¢|xı®~0~Ï_ üyğ³á§Ã¯‹zoÀßÚ«âíİá-8xÂâóàïÄÿ ´¿ü3¾øîõ[«+Vñ?Št_x£U—Äwş"’ûÃz]¤šH}P}SğoöØø¯ñGş
++ñãöBñÀcá7Âß…_³ş‡ñOÀ¾8ñåÆ”<sñ{P¸øåñàî¯ãEğÿ Šu»oü%Ô.>İÜxş};Kñ—Štæ‡ÆÙiš³£ÚIİ~ÎğO‚Ÿ³íGûeşÕÿ ïüSwãŸÛWÄñGt=r]ãÃ^¾ğ–—¨Ûëü>[=ËY°³ñÿ ˆuKÏxÊßXÕµ„»ñ)ŠæÇì0Æ`g´ı›¼%gûXøƒö½MoÄoã¿şÏı›§ğãK¦	[øKÁß|sñ:Ó[†§l·ˆîõŸ^Ø\Jú¹ÓL²µH´åºynXèz(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€>Ÿş
+ÿ Ò¶š[{Ÿø(ì3oq´SA?íkğ
+)¢‘	WX¤ø€¯©2:†R kÿ ÁPÿ à™ñ1I?à¢?°´n1Gı­ş £‘HØ«|@ÒD8Ã#+.U?ÃçüŸöÇø/ì“ñ#ö:Õ¾K¨üoğÏÂ?ÛkâU·|SáÙ"óÁz†üañ{Çš?†mWYøû5øËÇ7·>ñ5Šê¶Z_¼_­X\Oâ]Z;ÛıcÂZƒ|à?ÄÙ³ÃÔü)âÙµ/hz„ÑxûQµŠ[İ&ÂîXí ğç…–xäŞGH!RDQ)Æ	 ú,¯ ©™T„IaÕHsÂsP¨§gÑ„ù—»(ü\¯Ş]SKäó(¥”REJ8·J\µiÂU)JÖö6r©O•ûÑ©ğ¹/stœ\¿Ôûşÿ Ìÿ ¤Š~ÂŸø—? ?ùàÑÿ Fÿ ‚fÒE?aOüKŸ€üğküÒ¿áğ_ı
+ÿ Á“ÿ È”Âà¿ú</ÿ ‚'ÿ ‘+è?Ô9ÿ ĞÆø!ÿ ò~¿ÓÓå¿â'Sÿ ¡Lÿ ğ¦>_ôë×ğó?Ò×şÿ Ìÿ ¤Š~ÂŸø—? ?ùàÑÿ Fÿ ‚fÒE?aOüKŸ€üğküÒ¿áğ_ı
+ÿ Á“ÿ È”Âà¿ú</ÿ ‚'ÿ ‘(ÿ Pçÿ Cà‡ÿ Éúÿ OCş"u?úÏÿ 
+cåÿ N½3ı-áèßğLÏúH§ì)ÿ ‰sğÿ ğôoø&gı$Söÿ Ä¹øÿ Ï¿Í+şÿ Ğ¡áüi?ü‰Gü şÿ ¡CÂÿ ø Òùõô1‡şüŸ¯ôô?â'Sÿ ¡Lÿ ğ¦>_ôë×ğó?ÓBÏş
+Cÿ ïÔm£¼Óÿ o_Ø¾úÒV‘"º³ı©>][HñGs,«ğxåâv++ÉdUbR;K—`	JLà£?ğOuY¿nïØÕR"®iÿ ‚!c-46ê$cãŒ!3ÜA FfÇÏ"+
+ÿ jÿ şÌ_ÿ døcâ¿Â¯økH¹ğ®à€!øG¹{ñ‡\ø¯«şĞ~.ÖuİOãì?>è?²æucá|-ğN©7<_¯_xÆî]WR´ñ?„5½~İt¯ÚÓãÖ¡/ÁÏ‡ûl~ÊOíA£è5?‰ö?²?Œ~Í3ÿ Ââoˆö>ğ·Á_øië­_ö¹µñ7ˆ<7—áÏ‹ş¸¸Ò¼máİoÆ—çZ‡VÓ/´åìû0úCàsÜã“xà¶?&Âføì.UÌüdã¬¯4Æåt1µ©`ñ™†Y…ğ#6ÂeØüF
+qœ¿›fx|.*¥\%,ËFŒ1µÿ YËëe˜ÜR¾aJx¼&:PÀajF”ëÑ§RtãUæ´İHÓr”Tİ:nI):qmÁS#ş
+-ÿ ùe—öìı™fUxX~ÓßŠÊÕÒ¼dxß+[XŞÜ+.A‚Îê`Lvó20ÁF¿àÆ'˜~İÿ ±¡†5F’QûP|ò‘dKi#g“şª®—–n…ˆ—VÌ¤‰â-ü™ŞÁDj-?áßÄß:gÆÙ/ÄÚÏìıñjÛà/€?g‹o^øwHı¨t‹}gAğ.ñğ~Ó´•Ï…d}wZ¶ñß‹õ-önñ|7ş-ğºø~÷áÍÜ·š¯må®·Ä?¶'Åÿ |C5ÛÛözñg‚|7ñn_ÚŸAı€~5kÚ¶›¬êwZö‹§ü¹ı‘ü%ñãÄş5ñ&Ÿ¨xkÁ1xÏÃ´n¨WÂ6v>Õ|ŸÚšµ›é>Gö×Òjúøià?.›xçâş;IÊ;[J~ô_ÚŸ¸Ôci¾ÎL«ş‚ó.Ÿó,Â/_ùœ=WôúÔ5Ïüóş	«g<–×ŸğPÏØnÖæ"¶÷?µŸÀ8'Œ²‡Q$Røı$BÈÊÀ2Œ«jk/ø)§üwRiSNÿ ‚‚şÄ:ƒÀ‰,ÉeûWüºhc’xmc’UƒÇ²Ñîn ·Gp§š”™$Eoóğı´üM¤|wøÓ¦|Yñ?…>İëş>øû5xÏUÕ|7¤éúf¯uã_Ùóá¯æÚÿ ÌÕ'ŸN±_.‡á»[ıGPÕt?é>ğŞ±©jš¦y©Ş}_ÿ áÖ5‡^ø¥§|0ñgÂ?ÙóRø—ñ«à/Ã][ã‹>¯Åé<¦KğËö§ø»bÚ'ÂxÇáß‰~%øƒVñ_Á?hÚF§kwéáK]O\ø‡6‰<~“RÒÿ wÍò.7ÁøwKˆrÜ¿…q|o<Ÿ%ÅÔáÌwføi–9¦]‡áÇ8©—à–#òüÆ\K˜û7Ö²¼«ëU¾§ùşŒ0¸¾'A,."ãqø_®%JuœpQ¯%7…u¡MN§°jPX·s^5*ò®íÏş5ÿ õ>P·ìi™Ô´şƒàï”Gq)h¿â¸ıâˆ­.ä%2v·°ÈV'ÿ ‚ÿ Á;ã‰§Û×ö/HÌm3şÔŸ–%‘RÚB!ñĞ@â;Ë9
+–êÙÈÛ<Eÿ ”?oßÚJßÂ_>/éÿ ?díoQış/i_³÷~Øü:¿Ñ¬ÿ j­şmáæ…ñ¼~ÑÏûHOáÏØç\ñ-¿<[{áÏÙÏÅĞ_ø›Á·z-÷ÃûõÕ¯¼f–ïèRşĞ_uŸ/ìósûsşË:Ç‡|}áoüU¾ı¢öñÄ·^ºÕì|ki§üÿ †M»ı¦nüGñ>ÏUĞ~iºß…~=†ºĞ´=Áú÷†¤‹W{[+¯şëé-í"§á¯j•×<£ãˆ¨—=¥ËôxŒ[TıèŞ¢æšä|‘|çßòe_ô™=¿æ[„^ºÿ l=½5üêş1ÿ øó?ğİ¿±¯œX¨‹ş{à—˜XHğ•	ÿ 	ÆâÂhäˆŒdI¡•€¬ÿ ğROø'dq¤¯û{şÅ©ñÇ#şÔ¿V7xã‚gDsã ¬éÍ´® ’±Ü@ä–2ßÊOˆà ¿4O†º§íDÿ ´ìŒ58|~'ÂŞÚjQjÿ ô/jàı¨li{Ë+'›Oº‡â•—ìÛ§CqâËÿ ‡0éßm®u^Ùøâo‹ÿ oˆzOÇƒ:OÃO|RøiûJÚ|&øÃ¤júÆ¿~Îß¿céW>=øy«\_øo…>3ñV£ãÿ ¦•¦è¾»ÿ „âÂ÷Mğÿ ÄM2ãÃ–66ÍyğûPo©àªŞ:g<M•e¼YÁ>äÙ*uã˜æ\;â·ñq…Œ0xº´¥‚Éó?øgrÅSÂR©ùæ^¡†­‰¯N®–äç¸ì»(Ê±y:¸úóÃB”•*˜5(ÍÎµ*MJ¤3J²”ÛMS©+Y¶¿¸Aÿ 'ÿ ‚tœcöúıŠäiµ?ÀÏ™~÷ñ]ò‰±÷0áv>HÚq¥§ÿ ÁC`-ZúßLÒ¿nOØ÷SÔ®üÏ²éúí1ğZöúçÊC$¿g´¶ñ´—yq‚òyq¶Ä›
+3_æY¡èÿ t”¶Ğ|ñßãÇ†4ùÒ×IµÑì>&İ\Ø­°Ô¯µ;sâ¸5©ã³ƒWÖumI>Ó~"ûVÔof“Ì¸–J–3ñuÖ+Hÿ i_ÚÇö«Ûˆ`6Ò%½Õ…ÔzÂ¡ğÈ.5!z—ÓàIv·—Báäoş†|U6½½FÓŞ1 â×uÍZµï£Šz3ó…â5“ú½%~’–%I=.Ÿ-	ÆöwÒRèµ½ÏôÒ×?à ÿ °?†o¢Ó<IûoşÈ>Ô¦ŠŞâ?\ı¥~i7ÒÁvæ;I¢´¿ñ¥½Ä‘]H­¼‰Iœ™õõÇ›O‰ñ†4|Rø—âíA<K®ø^Ò<s­h> ŠÊ×@ğÏŒõì«k»=Şx#Ó|A¤¬ğ­†¢l‹›’‹,w23ÿ ¯u|Îq–,®µ:*¤êJQn|ñ§Ÿ-9®GN¥U(¸Ô­§{«Y&ş¿ Îu‡«ˆt©ÒŒ&”9'VM®j’š«JŒ£8Î”Õ’’qqw½Ò(¢Šò|ÿ +/‚³—í‹û6i:¯áø'Oü«Mı£WVñÇ‚¼KâŸ
+şÇ5ß„úÃÉ¾3xßâ6“†.SáD~-{éîõ/Ou{iâÉ<5ª}†Y>Ã¨Bº]Ì7ğoöZı¼¾èZö•­Á4ÿ à¤÷“ê(Ÿ_·—Iı‡hY­ÒÚûBĞ-şÏ3^ø"ÂU»µº²º¶¹T†Ks$^e­ÍÍ»Ç3ÿ ­íásü~Ñ•`
+~ÎÔÜ—/³…?{ß\Òq§ÌõÓK+%ó¸ŞË1ñ¯CÄÉb*{Zœµ”_7µ•d¢ı›å<åî­îï-Oò«ÿ …3ûlÿ Ò2à§_ø‚ÿ ¿ù•£şÏí³ÿ HÉÿ ‚âüzÿ æV¿ÕRŠô¿×Lë¾ÿ ?şYı]ù[Çÿ ˆyÃİ±ßøT¿ùWõwåoò«ÿ …3ûlÿ Ò2à§_ø‚ÿ ¿ù•£şÏí³ÿ HÉÿ ‚âüzÿ æV¿ÕR¿üû/Éñ[ş
+ûküW¹ıÿ a_‰:7‚¿m¶×ÿ ¾;|$oşÒ>O~Ã°×‰%·øQã<?¨Úè6º
+j)¯ø&)µQ¥øÚÿ [ÕY`Bw?×Lë¾ÿ ?şYı]ùXÿ ˆyÃİ±ßøT¿ùWõwåoá¿şÏí³ÿ HÉÿ ‚âüzÿ æVøS?¶Ïı#'ş
+uÿ ˆ/ñëÿ ™Zş§ö÷ø“ûAé“øG_øãñ/àÄï„~6ük²ÔÓà‡µŸ|"Ğ?o¿ØëÂ¿´Ÿ¨øGörÕ¼Uâ‚¿
+¯¿e/´ï‹ß
+¾:ü[ø«ñÂ~Ñ.¢ñµá»Ûm}¼K÷Oì»kğÿ âÇ[¯ƒÿ  ¯¼9ì•à?ÚÇãíğ
+o†èš§Á{O‡¿dÙ“á}Ï…~ZiöÚ§‚í<lÿ Ú7ãoÄß&ƒø>ËâoÁoÛèï‘wc	şºg]ğŸø!ÿ òÏêïÊÇüCÎíÿ Â¥ÿ Ê¿«¿+%¾1×¼uâşÀ~	øáûÁk<ià¯ŠñøKâGÁ/~É_<ğ‹ö‡²ğß€ÿ jOxm4mOGñG>8Şx;ÅW>ñŒş½ğ^±«şÏ¶¬®x<)¤jĞı/jés ëÃömÿ ƒªÇß!Mösø—?ìÛñBãÆ²÷‚§³»Ğ|AàƒsIxúxgÆ~º²ğoŒâ^‡ñ^Ôtoè·Zå»¦Ã¬İ~÷|-ğÄ¾
+ñÇìÏá)üYã_Káßø.ßí¤?‹ş"øŠãÅ^6ñYÁ?ÿ k¸´¼C®\Gİ^Îb=;GÓmÖ/CÒ´ÎÃMµş‡+ğlûÃ|N}šc3Ix“â†U<n3&â<FXüv'èaèTÉq§†Â}gê˜*n¤İ=)N¥Jr«?¼Áºx.KBt°´(áéÊ´J
+p¥9s%)¸Á9ÉEsI·dó×‹Á“F¿ğ&³û
+ÁÍ$ø+ãŸ'ÄÏÚà.½û1|hºø[ûQ|r—]´ñ³ñßã¥µ¿‰m|[¨|Kñ_ôŸ
+ø×ÄóøÅ¾ğ¥Çˆ<¡O§xRÆÎFÃ]ì^ñä£ãÈ~
+ÿ ÁØRüy¸Ó´Ïi´uçìÛãù>.øsá6•&·¨Çğ[MxãáÆ«âmVÓÅŞ ·Ö¼¬ø¢÷Äºm®§Š#:eŒ7ßÅãÄ¯{ÿ Ä\ñ—k[ımËmÚÿ òOoçÜéúÚÿ  \'ş
+—ÿ 'ı}Öÿ 0¿^ ı¥üQãæo„¿ğKOø*¦‘ğËÃ^ğ7<Š¿aO­ã[ÏøÁú/…tıOÇ7òZø¢mgÅúŠiMs­jï®ŞGw;¯ØâÓ´øí4»/lı—¯?iï‡ñ×ƒ|yÿ ûÿ ‚Ø|*›Pñ€~)|6øÅû0~Ãÿ 4~%øÃßü /ôOëš}†ºˆ>|cø•àèzş‡âÍ6ûFñ^¥6Ÿe¤kqÙjÑÿ ¤Eûg<Ë4àµÁSÏsŒ•åÙZÏğ8š48›—-ú¯&7ûJxj´?´1/2ºÁ(Uu«¸R¥ÏO’Ãp¾U„Î^{J5Ş6XœN)Æuœ°î¦)TUbér¦éÚ¬Ôbç¦—nÇùïØxOÁv–7>Ÿöÿ ƒ›uO„>8ñ¬?hŸ‚Z¯ìÃñëá¿í]ñÆÅâİã§Çëtñ,>)Õ~%ø¿ÅZg„<CâÙüâ¯ x[QÔ| ­§†,­-$·Ôºxõ¯&£ã™~ÿ Á×wŸÓDğ×†¿h«ßÙ§ÇÓücğGÃ|Qpÿ |=¨/Á÷^ Öµ?êZ¾¹‰ü!âŞköÚN©‰-›	?ßÍøóğ{ÿ æîxÊ½8·-ÿ èxúß­¤­õ\'ş
+“z[ûÿ {»Üÿ ?½Â×šu¯‚.?bø9Öãà`ŠÃWÖ¿gvıš¾7Çğ§Å?´ŸÛé6?µ£‹"ñú|Oÿ „‡NÓ>(K{£xïFğËüOÓ4Ï¯…â´mOK¸ğÏÚLşÑş;ğ¥‘áØgş¿û@xçÄ(Óµßˆß¿lŸØ³âÏŠ¾,I¡xEÖto…ÿ ü­xWN>Ñ>ø~o|Jñö‡§xOE¼Õ|CâtÕ5­_Zû‘e¡¤ô|#ÀX¾â»ˆix‹âN}S.–&QÊ¸“ˆ0YMŠxœ&#	şÙƒ£“àêVö
+¿Ö0ü¸Š~ÏFGÍ8KÏÍ0ø|ßˆË±4)Â†%SIaÓ¥Y*uaU(Í¹¥Í((Ëİwƒ’Ñ´×ù ~ÍÚOí}ğ²ëâ^©¨Á6¿à¤¶Zõ÷‚ti<aâïø'wíMã†-ñ„ş'|?ñöŸào‹ú/5?‡>2“á¯Š­ü)wc®\è:õäÖWk¥İŞxkÅt7z÷ÒÚOi¸"×'Õ¿àßğRQãoøßÆsÏ¢ÿ Á2lvøàoŠÚ'íáÏ–³g„<5«|J‹ğ~È¾4Ñü=ªx7ÇğÚxëNÕ®WÇZö¥¦øB-'>oô)¢¾Ç;Ëÿ ·³FcŒÅ×§[_Š<=¹R'‡Ãá°õ¢ëà+×n0ÂÑ”¡R½JS”\eMÒ~ÌâËr¬&U‚¡€Â*Š†´«CÚTsŸ<ç)ËšVJÍÊKHÅ¤ôiÙŸå­ñŸÃŸ¶_í¹á?š—†`ÛVïÆÏûG~Ò¾"ø„Ÿ?b?ÚOBı˜¾]Kmìó£ü#øA¯ø¦÷âOˆ4ÿ ø]øWwâ¿ˆÖ^.Ô|9ià‹~>øŸ£j¶:Khz½Óÿ ©M~øBo‹vÿ ğHßÚ‚oßğ“ˆ‘ü~ÿ ‚”5«øû@øú
+ÃÈ¿iqñ.çáÒhñO®KñÛá¡ñuÇÃØ<=¾$ŸÆqhpøv6ÖŞÀ‡¾:üRıœüuñWÃ¿ğL/ƒÿ ³¶«??bÚªÎãâ×ì'ûA^]ü^ğ®•áÿ ‚GÆÒx³ö¬ıœş|³ŠÓÇ2xó@ƒÀ> øçã·ñ¢/kz½®‘—Šµÿ øZ^Œ,)Ntib³<\eQSö®k˜â3<J~Ê©ªqÄbªFŒcN.¹c)NIÍöB„!_ˆN^Óì}¢mrşâŸ²ƒŠ²i¸Ûšíİ«èïê–Šştüqû;ëŸ´Wş
+~Ì^)økáßØ!µïŸ¼S¬ü	ñ…tÿ ‚Ş×¿e¯‡ÿ ¾'ümñ¿ƒ<SáÅÔ|áïxSâÆ¥ÿ åñÄÉ´ç·‚fÕ¤×ui×Å×¾+¼»Áı5Ø‹âİç> şÎ_µ‡Ã/Øïàßü!ÿ 
+|áü)ı¢>è_ş,ÅàÙ¾!Ï7íûWiëz¶¥£x÷ârøŞÛÃZOÄHÆÓ¤øcR×¾0_Xø«ÄğóáÇI±ı%QE QE QE TQC
+‰1B‘Å(‘F‘ªC"QP ±D„q€!@Ô´PÀ¶¯ü–ø&ıŸş£ÿ ¬ûv×ßõğí«ÿ %Ÿş	ƒÿ gÿ ¨ÿ ëşİµ÷ı QE QE QE QE QE |ÿ Ìÿ “\Ö?ìïÿ à£Ÿúñ/Úš¾úbyäŠ£{™D÷/hq2Ã²Í;(YVŞŞ’qÄÈÑWà_ø&güšæ±ÿ gÿ ÿ ×‰~ÔÕ÷ı W[KT•&Kktš5ºXåXcYQo§æõR@¡•o.aŠâè)âx£–Pò"°±E QE QE QE QEøuûqşÙşğGíkû|7øİ ëßaø'û_ê¿¬<yâ¥ûw€¾$|³ıƒ¿lm[ø…áiVóAoá¯x¯Gğ6¹àkÑÿ 	:júç…?²­õgñ$6ÖŸªÿ ³¿ÆKã×Â­âµïÃO|)°ñmÖ¯{á_xõm-¼Y}à¤Ô®`ğŸ‹5"Ùü;/‹´Xí<A‡ïMCJµ¾‚©e|Jÿ ğR_Ù—ã/í%ûLşÉ:?Æ_ˆ¶ø	âÚª÷àïÁOü0’Y¼Way?ìûJüb¸øíãêºm ‡ÇZÄ„¾²ğ—„lRÿ ÃVÓµ8µ9/g×¯eŸöGöz²øï¥|+Ğt_ÚGUğOˆş+èW®‰«øÃÀ^Yh>9Ò´ÍJâÓÃ4ŸD¼´µÿ „k_ñ.‡¥âoØµÖ“¥kÓ_Á£Ü3ì°AòN'‰*g˜Ú9:±É!õïìœCÂaé×Å¸â©),Ë’¬¥†XdåO't¨Ñy–Úb±¼˜ŠtáSú+Ä—Á|…ü1˜ğf7ˆñ;¸[ş"QO?Íñ¹g*Ù2­ÁK£K;sR4q"Ç™f+‚ø™ar.úÖO‹Åbp>ÙEW×ŸÎ¡EPEPEPEPÀğLÏù5ÍcşÎÿ ş
+9ÿ ¯ı©«ïúøş	™ÿ &¹¬Ùßÿ ÁG?õâ_µ5}ÿ @Q@Q@Q@Q@Q@ ~Ú¿òYÿ à˜?öúş°/íÛ_×À¶¯ü–ø&ıŸş£ÿ ¬ûv×ßô QE QE QE QE QEğü3şMsXÿ ³¿ÿ ‚ëÄ¿jjûş¾ ÿ ‚fÉ®köwÿ ğQÏıx—íM_ĞEPEPEPEøCû~Û?ümğKFı¤¾0|_øáñ.+€â÷¾ÿ Ãx«àÃi.î×C³šßÀŸµÅ|5øâ«=Q× ½µÔ->+>©xVÓYñŒÚ‹xSÃºîµ`û½E~@øoş
+âÚóÇŞø)û,ëşøSâ;ßüzÒ>"üNÖÓá·íá[?gÿ ‡¿³ŸgÑ¾^ü'ø­àOÇãûTü.·ÕµÉ|[myádğçÄ¯İhz_‹íôİgL‹áßíßûAüeıšüsûC|,ğ/ÃKSğ?ìOğCâİï…¼M¬xÃ¾‡ã÷ÄøÃâOÄİSñ†âoK¤|-øc¥ü7ñŸ‡ü%¦*ŞxÎÏâ¡k0ğ­ÑOi@B~Ú¿òYÿ à˜?öúş°/íÛ_×ågÆë>ƒş½ã¿I¾ ñ¯íWàïë²ÚÀ¶¶²k#ÿ ‚l~ÚÚÆ§%µ²–ğ=íäíJÃXÔ¢¿Tè ¢Š( ¢Š( ¢Š( ¢Š( ¢Š(àø&güšæ±ÿ gÿ ÿ ×‰~ÔÕ÷ı3ÿ ±ö¥âÿ Œs~Óÿ 	õıöŸÒ¼û;xÃöŸø£ğ×àïì½ñcJø5ñ'ã‰¾+ÿ ÁPÿ à¢úg<}câ{?|8×¼C¦x2/‡¾ğN‰á-wâ‡|	g­·ŠïüI¥xQ×¼ÚV˜ı§~*üVøûB|\ğ¯íûDéú§ìAÿ üÕ¾=|/>(·ğÃoüHı ¼ñÏö÷øYâÄı£|ğŞÿ Å¾(ÚXê?±¯ƒ¼«øsJÖ/<	â_ø›Åšáø£Ã7^ ş“h¯Ä?>2ñ‡Œ­<kã©~<şĞV:—Å?´wÃŸÙ+öVıŸ|Kyá‰?¾ üµğWÀŸ	êğøÎËQ¼¶ğ×Áÿ x×à×ÅŸŒ>2ÔµûMà–‡ñ®ËÅ¿õ[İ3AĞ4kÿ Ø_†v<Òşü>Ó>)ëš?‰ş'éŞğ¥‡ÄøvÁ´¯ø‡Ç–š…¿‹õÍKh m7GÕ¼C£¦X4µ•Äæ(Ì{ğHÿ ‚ÔşÚş(şÔ
+ı™ÿ à–>øÛá?Ù‹ö¯øóû&ê3Õ¿à¤Ÿ³çÁ}kÄŞ.øâİCCºÕbøuñ?áş“â-"xzÏşû8RãYÒí­-õÍ:j·Ìó~sé¿ğwÄkXñ…£ÿ Á-ãÔµ	jé>![_Û—ÂrÚYêvº¦±¤Mok©Gû;¾›«Áö­õ Ôt{»í6îÜÃqmu,S#ÌÏ€ğRŸ²7üKş
+ğ7Bø¬ı~ ÁE¿à©|u ÿ bøBãP‡Ç:7Å¨ô­ÅÕõ]ïÄ+â4³¶¶ÑFc>©a¨i3ßîğ¶©œö¿,m´ÿ ˆ´•›[›M?âF³¥Zı’ê+ëV¶±ñw|‰-¯ ‚ÖËwŠuXn!µ·ŠxÑg’QW’äT±õ¨Ç¤¨Õ²ŒèNQ›—Õ&Iº‘”.”é&¢¹¤¿•¯ˆâ.%¯–aëÏã,E)Nšp5¯,ZTªB¥œ¡_•ÊI¾H»üQ?­_øŠããOı"‰ÿ ñ9ü!ÿ ĞñGüEqñ§ş‘Dÿ øœşÿ èx¯æÚŠúïõ''ş|wş¥ÿ Ê?«¿+|'üD|ÿ ş}e¿øO_ÿ šé'ş"¸øÓÿ H¢üNô<WËW_ğ_Swû+x{ö:ø$¯‰#ø;áO
+xÂ~H¿à ¾(Óbøe«è"ğF²ºäŸ³œ‰w¬h¾#ğÆ‡®¨Xİèú•Õ‘³Õ´‹íæïLŸñnŠ?ÔœŸùñßø>—ÿ (ş®ü¬ÄGÏÿ çÖ[ÿ „õÿ ù¨ıT_ø-]ı½Î±â]?ş	×ûBiŸu¿Š:ÏÅËÏöğSo	?ÅDñGŠ~xàŒl­uKßÙvóÃ¶ŞñOÃ†ŞÑ¯<+†‹¢ÜøsÃÚ¿ƒ­|3«x_Â—š¯|9ÿ ƒ€›áGÂˆ|ÿ ‹Ö´Ÿ‡?ôÙt=gIø(‡/n¬|>Ÿ
+<#ğCHÑ4}Róöyş?ü/ğ„¼/¤\ßO¨ê¯¥«ê:®±s}¨]~&ÑGú““ÿ >;ÿ Òÿ åÕß•øˆùÿ üúËğ¿ÿ 5Ó.‹ÿ Iı ş:x?ş	yâ¯
+~Ä_¾x;áÏí§'¾xoâüÌñ.­'cÚ;áÂMâÛ­'öM½³ğ÷ƒ ğÏ5]hø»N›ÅŞ!¼×ü!oá_øA#›Æz&®Ÿ«¯ÿ (ı²V]~$ı“?a©…¼¡¢ÿ ‚¥ê[uçW‰¡…dı„ã—L’ŞÓL¶ÔfÅ¢Û5¾³a¬÷7ĞjÖšoòâï xr?Ùgá·Ä_x³ö4ĞN•ğKã¯Š~hÿ ¶ÇÆâ][âw…|Qñ«A×¦ıŠ­~|Lğ›ûB^Ûx£ÁË¯èş;Ñîç¸ñO…¿f?ø\_ÜxV[Ÿnê÷¾¶Õ<isã?ø&¼ºÖ¯ªx¦Ú(xŸÁ¿´çü-9¬í¿hß…Z…ÿ üÀAñIcÕ|;&¹0Õõ÷Å–šßN›¨hÿ ñoXåî0à¿ªqgñn–C•ÒÆbá†Ëëø’ghÒúõZ´)Ï_2ÃN³£†t°R›£	V§Nuš†"ª©Oö¼“0¥ŒÊ2ì^/	â18<=z®j´¡ÏRœe'>w»·å+6µ”W+ş¶ãÿ ‚“~Ø¯oá‰ÿ á•?a5ÉfØÿ ÁSuc6’ìÒÜº~ÁÍk«G½Ä÷2Â/s¯Êc°ºE+½¢ÜËkÿ "ı°gŸ\ãö]ıƒ4û}£ïîÿ à©ºÛÚ\Í&·â,Û¯Ø`›Ë­>hôıJñ.µm¦+i~.Ğm"y5û_hŞş>åñ†øñ©Xx»ş	Ÿ"øoLÓì?eÉ|àïÚ}u}C[·ñÿ Ä©naÿ ‚ŞKñBXl|GE¢Ï0ßéÑşÒ+Æ¡æ|?ŸK¶´æ´;ßEâŸØÊÆÿ Åÿ ğK˜¼;¨|:ÖõÚÏNÖ|ûGé?¿á2Óü¤¯†í¿à¹‹uñKRx¿hK/ˆÚ¶³ğd¼z“ÚşÔCÇ©¬Çı›¨éºÌ?-.ñ±ÆQ^<a¢äî¦¼)áÇ8{üö6o(8Úô½øJ^ÆŞ÷·N»õ~±‚Óıikÿ µVÕ_^›µÕh¥­¹}Ãú9ı¦ÿ àáŸÚoöYñw‡¼#âïø&—Ã·‰<'§xªÃÄ¿	¿à¡7Š<">ØóC} ¶¯«şÊşšmwA¸‰`ÕÒÎÂçKV¸¶“OÕu%óVÇìÃÿ şÔµgˆ¼eáßÁ3~x$xÁw5Ö<Eñ[ş
+¢ø_Â¦52ÇCMcIı•¼LÖºÖ·y~°érj–š~„	—RÖôç{U¹şl>?´÷ıo?âŸKo|pÓ¼7©|2‹_‡àş£áöæı®4ßÿ ÂŠOêZ§ŠOìû¥ø"h_ ›]ºûJ|ÒüovP[Y[uŸ³‡$Õ<ûEkw·	tÿ ø{Ã×ÇŸ´·ˆõ?Ù×ş­oö´ø¦ßÁûCh¾ñ†ü]©üæmGÆ?Ù—­¦Ù6™¦Şø•?°¡¼İı>
+ÍW†I®,©ş¸ÿ bSúÖò\Â¼ÑÎ–`øqUX_fİ×ÔV9A^ÊµÒ?/‡cåÆØÏ…şÎşĞd•o¬{ÂS··ö¶æÒüşËáéöëæø)í“*xiÏìûÄ<Dn„ŸğTû£ı–ğÍ¤¬K+CûÊšÉ»³Ôouság×•môV£m}&“i©Ú»ÿ ‚”~Ø¶Éâ'öTı„¯‡ÒÔŸ³ÿ ÁSõD„÷¯g%œMyûÚ®—sie§Xë3ÂBt{yluı*ŞÒâçU‡ZÓ´ŸãÓÄ¾!ğÔvÿ ´ÅÎ›ãø&9³ğ¯R?ÙN_	ø;öœHnüJŞ ø§w{ü¦æ_ŠEgñ)<~4y5q½ŞíBt}FF—À­¦Ç/¯‰d‹-Gâü èïğ»]¾ı«Ç‰|ûFÁğÚçÆ–V¿í¼;?üÉ~-\<Ÿ­ş#øƒS¿øoyä–zoíb¾2¸Õ.¤ğİêL?ŸßøÔÚkÇ\"Iİ¯ø…\>Ô¿zªr¶ó«¨Úô4jWÖWÖ_êßÿ @µúÕnúôİ¯T¥­¹}Ãû¶ÿ ‚—şÙóİx~ÚoØÿ ö#²şÛÑ¬õK‰.?à©—RæçEºÕ®t{‹{/ØjîëW¾Ó'‚òïÂğëº$º•ìiÚµö•ş§gà_´üÛö­ıšşkß¼mÿ ÿ øã/	øoÅz'…õ˜~
+ÿ ÁBµ‹~#Ó!×N£&Ô<5á¯Ø´êöµÔ-´&òF¶}eu?øz4iá›P¸Ó¿—]6ÿ OƒÂ?o-¾"şÁÒ|AozN™û9?…<#ûL'íkgğöÚO]ğ·‡ìÿ àŒÒÜ|RK{Ù—M†-Y>Ym;=Q¾!Ùø1á94D=ï¦ğş»ğâ%Ãÿ `İKÃº‡ÿ eÏˆ?n¿à–ßì>i!¿¼øÑàä—öâÏ‰õf›ö‹k­~ÊÎŞÚÂĞøÎÿ ÅxºêöÖ;9,¾›„¸/ÅÄ¹3Ï|]Âg9;Æáã˜ePğë(Êç ¤ÜèÓÌhg5ka'^MS•XSªãMB4©Æ·5iùæcK“æ8¼6
+ÕğøZ•iKë—,£¯3Œ¡(µêÓ´mé¢ıyĞ?àìÏjĞ3ë_³WÀ‡wHoó¥üMı·¼{àWm½¥Â°³Õ¿a„m÷ÂâærÂí®4ËØnmíš]7ûC¤ƒşºøX»fÔ>şÈ1Z,Â)×Lı¾üe©jaD{kØwK¶¸|­æÔ­8í®\©cgçó]ğóáş¯ñ+ÄIá½xmïe^úWŠµë›ËË«ë-FÑtŸøÃ¾-ñv½¯xÄ¦‘áİGĞ<;ª^ßk­”M6ÆâîßŞüQûüPğ·Š5¯êôkÏ\xÂ?éŞ(ğ7Æ?
+ø«ÂñøWÁø‹z‡<Cğ¿Kñçˆ¯¼Oáoø}ü)kğïÂş4}{Uº¸Ò¬ÿ Ò¬oŞs?	exú™~72­KKWV,³7ÄÑ¥J†¶>¥:˜¬4ká¡‰xL=JÔğR®±µc*
+•
+“ÅacWóñN;õ¬&U[CÛCía<6µ§*Tã„‹k¬¦£ìãÏïJ*ké	Áy¿d9~é^ø“ûşË?µˆü?ñ»öÓø‘á»şÔÖŞñî‡iñ£ö©øÏñşŸ‹Ùƒ\×'ğçŠ4OÙéSÚéÚäZ´‹(n|Má‹;=B"?íáïìëû(|høMû5xúïö`ø1£i~øyà|(ğ•¿<(ºWÂÍ3ÄvZ'lü'áÛm3CÒ4¸ô-_şÍÖaÒ¡Òmt7ñ&¥xš-ÛXÓ´û›Oòéøãğ_øoğ*öm`ÜYÍaûH|Vğ­ÿ ‡µ¿xóÂ¾&Ò'Òş7üWÒ-¯/­<gàïÙê6¡áé‘]ørïXşÌÖü3¯øÄöşñ™s£Çş¬²oüšÇìÑÿ fÿ ğkÿ U×‡+çñ’ÊêPÂUÊêÊ¬e´ñ.¥N­<M/fªR«†ÅÆ©J<ŞÒp„+Ğ«GEN…ZUj}ÆI‹Ìq5s(f4åFx|D)Ò¥%MÚ””å
+ŠtáhÕ‡$’—3‹M9^ñ\‡ÄØWö8ø±§|<Ò¾'şÍ?~!Yü'ğİ÷„>ø'Hñ%Ïƒ¼5ªK¥\jÚF‹«Awok¬]èšMö³ºååÕõ>ÛPÔ¤º½ŒO_KøwÃÚ„¼?¡xSÃM†ƒá¯èúg‡¼=¡éVÑÙéš6‡¢ÙA¦é:Ni
+¬6¶u…µ½´J±Áoq"…PÅçùü|[ÿ ƒt?kÏ|Pı¯5¿†ğPÏ‡øKûWşÔ_¿i}cáÎ³û2[xSÒ5Œ_áø“ıƒ/‹eñÂj·+áù´¯iÂîÊ]:ÛP“D–ùtÛµ{í8ü«áïø4Ãö›ğ¥ÿ ˆuş
+ğ¾ÚãÅ:Œº¾´n?f­Zín5)ï/ïf¸‰dø«l.£8Dj¡Šşãè®ÊY:ƒ§*8ªÔ(òSp“‹„Z³QjÖºÑ½ÚÑ»}|«.ÄÆ¬q:£^j¥eR
+j¤ÓRNJW½¤“KdõI6Ïâkş!eı¯¿é"ÿ 	¿ñµ/şz4Ä,¿µ÷ı$_á7ş"ö¥ÿ ÏF¿¶Z+«û{9ÿ ¡3ÿ OüÎ/õg‡ÿ èO—ÿ á<?ËËóîÏâkş!eı¯¿é"ÿ 	¿ñµ/şz4Ä,¿µ÷ı$_á7ş"ö¥ÿ ÏF¿¶Z(şŞÎègŒÿ ÁÓÿ 0ÿ Vxş„ùşÃü¼¿>ìş&¿â_Úûş’/ğ›ÿ {Rÿ ç£GüBËû_ÒEşâ/j_üôkûe¢íìçş†xÏü?óõg‡ÿ èO—ÿ á<?ËËóîÏå/àüÛş
+Wû=ø>_ü<ÿ ‚şÍ¿Ø2xªãÆˆ¾&ı‡tßÚø†âÃKÓÚúÓPÖ~ Üİ@b‡FÓÚİVCöy"“Ê+ÅÄrûWü:Ïş
+Ú$Ô¦ğRÙCÍÖ!ú´‡ş	ûáW}N·kXâÔZO»_¤VŞ\1­Ù˜,qÁY®…Çîÿ ÅŸÚSösø	yáİ?ã§Çï‚Ÿïü^×	á;‹?<ğæóÅi-¼KáÛokÚ4ÚÛ[MyiÂé©ra–êŞ9¼ñnµûKşÎ>ÑüAâşĞ´Â¿áLx«\Ö¾+xKÑü3ñ‡È²¹ÿ …QâNû^‚ËFø•ömKN¸ÿ „QÛÅEı”¿Ù~]Ô'ãy÷‚¾qNq˜qxcÀ™îy›b%‹Í3|×…²lva˜b§â1˜¼Fu±§ÅJ¥YÊrI]³è0µ+`¨RÂá1œ6„(P¡‰¯J('u
+táQFOT¢’]ÂAÿ µÿ ‚¶(ÓUà£¿²R®ÎÚJ¯üãÂAtÍì„<bÄĞA›_%ŒGçf$‹ÿ ‚XÁZŠj1·ü{öMxõ‡YuxÛş	÷áBš¬Šşg™¨§ü'ao»JwN¯œÁ
+ˆ­„Ğµ—Ä¿‡–³ãÿ éß<â…Ùğ´´+/èWZÏÃ_íÏÅâÍşı2ù/|ı±áiàñ.—ÿ 	wö‡‡æ‹Y´ó´éå³>|fø?ñÏÃ—>0ø'ñ[á·Æ/Ùk7¾¼ñOÂÏx_â‡-<A¦Ãiq¨èW:ß„µM_LƒY°·¿±÷L–é/ma½´–x#K˜Yüuôuğmà×†koù£2›ÌN–ˆİã±ÏWÇ?ûÅwOş~÷Wÿ ‡gòmñ“şÇı¼¾;xêóâ'¿à£_ÄwÚ~‘¥Ê|?û¯†ôÄ²ĞôøtÍ6t½#âMµœ^E•¼0îX÷"8ãD¹ğGşÖı¾¿gßËãÏ‡ğQ¿1ëÓèZ¯†îÄ_±ä~'Ó'Ñõ¥5+it½gâEÕ›5Äp$^xŒOm"Ç"yŒkû¢¿VQ•Tá/õ
+¦Y—Ï‚¿±áÃÿ ê¤°xypÿ ö:ÂÃ(şÊtş§ı4cB8OcìU(¨(r«"ÊrØã¿´ÖŠÌ}»Å}yEıoë.\î¿Ö/í}³Ÿ½í9¹ù®ïvÏæÛşiÿ lÙ§§ü<{öJ¤m$ø'·ƒÔilÈÈÇMUñº®Nö`lÖ„B#Ù¥š[£Á,ÿ à­u"ÿ ğQïÙ1†´âMa?áß^TÕX ê(:U»Ú§byÁö UM¡/ô•E~R¾'uà×†iÚ×\'gm.°¶‹Mmã±ï|~9ÿ Üî'½ÿ çï}OæĞÁ,¿à­¢]>øyì¡çi6ík¥Íÿ ığªÍ¦Û<1[Éo§Ê¾;Y,!–¼—Í O)Ê UŠØAâà…ßğRoÚ+ÂÚƒş#ÿ ÁF¿fÃ£iŞ)ÿ „Ê?øEÿ aÍÂWóø´ËÍ*[ÛÍGBñı¥åĞ¸¶¿¹{¨e”Åup`ádk+/³ÿ WTW³x-á
+g9p×†\çÙMg‰Ë3Œ§…òle—â9Ru°xÌ>|=_g9Ã”ã.Y5{3ŸR®7W	Œ¯ˆÅakÇ’¶ˆ¯VXs)rÔ§:’„ãÌ”­$ÕÒ{ŸÆßÃø6§öÌøk­jšµ¯íëû;ø¶×\ğ¯‰|­øsÇ_²£¯ø{SĞüU¥Í¥ê%¢|Z±»³ÔìÖXõ\Òïì5¯ë–zv¹¢ßÙjš}¥Ô^‘áïø7ÇöÑğ¥·‚ô­öÇı’[Ã‹Òj~ñ_ìão‰ğüO“ãƒ,~øêOŒş"ø±û@xëÇ?äÿ „;LÓ|=á§ñŸ‹5Gğ†‘§iº_‡›¦é¶vßÖåú;K2ÆÔÌ1•qÕqUpÕğ•gË1¡N­,F¾_YÔÃáñT°ó¯,"®8¹Rxªt½œiÖ‡±£ìøpù~	AapØZ0ê´1
+:qŒjU)Ö§Q$¾(U£J¢Ï-îş=ÿ ƒ_i¿|/Ñ¾ÿ ÃişÏ>ğn—ñYø£}>‹û7|O×|oâÏkvÖ¶³ŞøÓâwÄŸÚÇßüMcf–ÎÚ>¨ø¥ôÍMCX“H¶²—W¿’oìáOSáÂï†ß#ÔÛZO‡~ğwSY{A§¾¬ğî .¦Ösx,šüiâé­İĞ¶2˜EÌá<×ï¨«Âá©`ğñÃPu8Î¥NlF'Œ¯:•9TçW‹«_Z\°…8ºÕ¦áJ:På¥NJ§N5*UŒ#•y=¤’³Ÿ³,/m=Øè¶Ü(¢Šè,(¢Š (¢Š (¢Š (¢Š şc?à³?|Sâ¯Ú;Äş7ğ7ÂßÚfoø›öÕ¾é$ğGì]á¿ÛÛösı¢ôÈ¾!øãÅó~Ë¿¾]x»àŸ‹N­}e­ißì¾"xOÕü5âaeÔôÛŸZ^]ü)ñwş	›û[şÑŸ<gû,øƒö}¿øSû;|kı~~ŞúÂøCÃÚ·ÁŸ„·ßÃ_ØZı|ğwÃÿ .ou¨ux3ã$¾ø¢<+ªø£[Õ5o	x'KÖõË­{Nl‡û^¢€?¿àŞø“oÿ Îı®¿iÛŸöjø£â/‹¿¶ÿ i_ÿ e8>ø¢_º÷‡%Ğ­¾øà$>‹DÑ¼Uªëÿ şxgNğööÚu–›â»;¥Õm´o´kÔÁ4[U?µ¯Çßˆ³¯ÅoÙ{ãOÇÿ |.Õ¼cğkÄß³¯gÏ„üğÿ Áú·€~|4øB<q¢øvŠ:×„ü!¤Ü_ü]ø‘¦hÓõ/xšËO²Ğ,ô?J¾Õ?th Š( Š( Š( Š( Š( Š( ÿÙ
+endstream
+endobj
+39 0 obj
+<</Type /XObject
+/Subtype /Image
+/Width 417
+/Height 221
+/ColorSpace /DeviceRGB
+/BitsPerComponent 8
+/Filter /DCTDecode
+/Length 35163>>
+stream
+ÿØÿà JFIF  ` `  ÿÛ C ÿÛ CÿÀ  İ¡" ÿÄ           	
+ÿÄ µ   } !1AQa"q2‘¡#B±ÁRÑğ$3br‚	
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyzƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚáâãäåæçèéêñòóôõö÷øùúÿÄ        	
+ÿÄ µ  w !1AQaq"2B‘¡±Á	#3RğbrÑ
+$4á%ñ&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz‚ƒ„…†‡ˆ‰Š’“”•–—˜™š¢£¤¥¦§¨©ª²³´µ¶·¸¹ºÂÃÄÅÆÇÈÉÊÒÓÔÕÖ×ØÙÚâãäåæçèéêòóôõö÷øùúÿÚ   ? şş(¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š +ñïş
+£ÿ ø»ûêß thßüàï‹¿ğ±WÄß´¯í%¢ükñÀ‡Ş%ğ‚ø>?ü-ñ?4gÄ~ñWÅ™|Q©ŞxsÅ)»Ò<%¥i>ñEÄ‘ëW6òZÚ~ÂWÄ¿´ïìyâ/>|_økûRü{ı—ş&|7ğÏ~Í©|,—áÿ Šüã¯‡?o¼1¨x§Ã~7øWñ‡Á_¾ê­½ç„ô»ï	øÓOÑ4ÏøzøIçŞë`ƒJ„òâWü‡öğ?‡<eáÛO‚³æ³ûC|Lı”¿b±OÃoüO<ñkâÇíñïYıœ>$|9¹øà¿¯†¼s øsÆvz?‹¼¯øRçÂ{à½a`×JêÖ×OÚ¿ğOø)~µûuxßÅ·º^ƒàmà×Ã/Ø×ö>ø¿ñ[±‹Årø£Kı¢iø§âoŒ¾[I*iøWá‡‚4}Öÿ O—N»ñd~ Õ‰Ô/ ·Ö³èøCş¿û øÅ¿ğOøeş"Eÿ àÒ>#itíKÄ–—|J¸ø‡3kí®|a{M'M_jşø‘q¨|Sğ¤ZĞ4jÚµĞ£Ñ‘gï¿°üÏà‡üëÂŸüğnïÄÚÆ‹ñßã÷Ä:ÚxÉô;Ù¼8ş9Ù|4ğìºN¤Å»ğE‹XxGNÕÆ§©ÙÛ__%Ş©v&QÄ³§ü_öÓø³ğ{Â?·ÿ ‹~ü¶ÿ ‚t|@ğwÅ¿Š­gàx²ïö­ø5ğGáÿ †üiâ_üUñöâ«máÇÄ+Ÿ[ø([ëŸ>ı—ÄŸÅº±Õ<a•¯=½…_ğQÿ ÛGLÿ †%øãûP|øá_ÙSş
+#ñáÃOƒz/ÂoxÓ_ı ~kß´ƒu?ü›ãd'±Ó¼ñÇÄ–šl>ñ£ü;µğÍÏ‚5-ZßU[mzÓO¼ÓßÚ¾ÿ Á">ü>Õüá;¯Ú+öñ¯ì›ğ‡Rø™­ü$ı‹üIâ[|ğÅÿ Å½Ç>ñV‘âøoÁ:ÅŠôüDñ^‹àO‡~?ñŞµáÏÙj÷‘j1xZÙmáWüGÁ~ ×ÿ fK/şÔ?´çÇ_ß±Oˆôÿ ~Ê?³ÇÅ]káÍ×şø«AĞu¯x#Yñ?‰|3ğïÃŸ>.Ïğ«CÖ—ÂøXŞ*Ö_áôv±&Ÿ-Õ¹òòÃöÿ ‚ò~Ô_´‡Š?fİ;Ä^ı‰¾+ÚVø­kâŸ…_³/Œ>/ÏûC~Ë~øsáÏˆ÷ÉñGö€ğgˆ-üaàİÀ!ğ&£=åÇü=}¨¯ŒtH´X.µ”ºÒ£÷¯ø$üwö¯ÿ ‚‰ø«áF¡ãïÁ9lü-âÿ †÷ÄÏ|øAí7í/à­:ŞÕtİ.)_ÆßÚ
+$kê¾OÇoâNA¢_Ü6Mìl ûWáOüïàWÁ_şÆŞøuñ3âç†üWûÛüSğ¶ñ?O›À±xÇâ×ÂZ×5ÿ ˆ¿ş0«x.MÄßou\k^¶µÓ4İWÁ^$ÒtßxkR±ÕæÖn5_Hıˆ?àŸ1ı†üğáƒÿ mOß¿gï‚şŸÁø!ãÿ şÌPè2ia¾ƒMşÓñ·ƒşøcâµÕÎ“¨ŞnŞUñÜ_i¾‚+m@]é&]:@ÒZ(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€>rı±<}âŸ…?²?íMñGÀú³h5ømû9|oñ÷ƒõÕÓ´Ía´_ø;áŸ‰üEáıYtjŞïGÕMÕ´ëKÁ§jÖ·:eñ„[_ÛÍk,±·ñíãïø-í]¦x7H×¾şÚ5?ßx×Á>:ÿ gïÙÖÎ[Q´ËOj“işøl¾+Mf—PÔ´-RÂÒşwÒô˜//õĞşµÿ à¡(ò~Àß·q«<’~È´²"(,ÎïğcÆªªª2K3 $.«â{Ãÿ ´¿…zïÂË­ëIø«à]xŞô]ørÿ Ãiq«èºrCªëéÛÃĞßµ¥À‡VÕ5si))ÍÑitÛw{ö÷w}/VÕŞË¾š½~ì/ü[öÿ ™|8‹ûIß£jöó<¯Áÿ ‚~eÓÅ§G {Ÿá ‚Ã÷ìf1ëInÒ9ÙòP£S¸ÿ ‚¬ÿ Á@ãÓõ‹Åı¦®ÔØjÓXG)ø3ğ]­¡E¼³‰b¹€|7×"7•êÅ%Ó÷™¤!Ûğ0ğ`Ú{Ë[Â€øÀİGn³R0|lPÌ–¥Dvå±z§u¨[#ÄSONTƒ_¸<X³}¾Ç6Ã\hÄ:È*|?82¾|•e…i(ıÿ ‡¦Á@F©wcÿ -©ìƒM[õˆüø×
+MäÊd’tøCö¬Ú%UÖòÿ jT~ïí%˜Ğ·ÿ ‚ªÿ Á@å¶ğÜÇöš½c¬JñJÉğoàšGq²ƒ‹'Áá%ŒÁÕC¬$6ìáD."Yø9î ş¡Úôå1èKrÖçÄ²¢Æ¢öW7gCÙçØrA>$É‡ºU$²»;Ûv³ğKFÅş×w4JçÇ	roŠ$ñ´_jD1ø¿c8Saoµí¬!¼©ät ı›ş
+­ÿ ŠÏÄSÚnô6v-¢vø3ğQÒ Él¡oâ‹àñòl»²O¤¬ÖaÙä“ıF‹µmÿ Jı¿›Y[ı¤õô¯·ùğ‹àj\n:ŠGæ¥Úü$K²yDÄ-djiy’Çæ²º~p\ŞÛ.ãGşÑ°Ag©$nãÇ+möÍo„ß2mğgBƒK¸fpÖ¹FŒıµÔ'Ä@.¬‹¿‡EÈµO4»”êHßkdóncøIM“¹AeZ û’ø*ÇüK-ñ¿i«²u-R+şÇÁx­¥Sq|µ¼ŸÎ¡etV8•åÕÙ)0’nyY¤“ş
+¥ÿ |@?á¦µÚ4:>üg¤ÓZVmGÉø<c¾lMÍ+&ÔdnJüóµÔ-[IğÌË©iÌ·ô0Gr<}çı¬‹½Cm·öÙg‰*4HÇÚ#keÙ‚Ùšò1_·iè,í­K/ü%æÛû?:S¨)F[Á;†q%áeüœ#† -ı]ŸtüBÿ ‚ÓşÓŸ4h<sñ»öµÔü/à(ìgk™­>ü²Õõ=Ra`,,4	Wö{ñŠËuµ¯nÿ ²ntS¨Ş[Ct¶ÍçÇ
+ğrîäørSûrø™¤ñmÿ —¢Fø#µ´SŠÍÇŠÓş¡ï<#3M¸$Ş+‡Ã6²é}º)6ÛÉ¨ŸuÍoWğ·‹>üKÑ>xëãaø[ã]â&§àÿ ƒ5§ÅOŒğhVh4‹ß|+øi®íğoüO¢ÿ mCÛüsg©øRÏEÔu‰åÒä×›ÃÓÃå×¿>-Ïqÿ "¿Oø'ü.;Û«ÃO†şÍ'ì‡ğê+Ÿjz?ÃáÍäµ¤êŸ4¨5ÍNŞÛO¿ıâøe¨İø-µO]\ÏâÈÄuñùæyÁ™~7êù÷å¹6;ØÒŸÔñ\_,¯±r“§WêQÍpk–¤¹—¶ö7ª—#œ£ÑN–"q½*©¿z4=¢ºµ×7$¶í{-í©öáÿ ƒ—4„“Å#ş—Å†?—SY|1ğÍ½˜\^Y<~şÅe<__½ºÉ7ÛÅe4«hµ$Qi<úˆÁÊöE¼3ü7OŠ¾0…eÒäÿ „kà	K-kÎß±lVŞ’mHL'ÇSøBH­v]¬1Y »¸øâËãgÅ‹/Á:5ÿ àœ?ğQì-àÂÿ 'ƒö@øk6¡à=OSø1£|'¶‡öP·»Ô'¶øÓ ÉâM2óK¾Ôh‘ñ;Z´ø{—Œ¬®ãñÏŸâdÅºøµñvïáÏüÁÑÁ6ÿ à -©~Ü^-ñ¯ˆ~Ú7ìğù|;ãËOxRi÷ßµ6«o©Gâ_ƒšåÅúÄ5«OÙûPøo¤éz‹ÄÚ6:õÕÎ»qãÿ ­>-â dº%¿ˆójÊWÕ> ³ÕY·º¼]ÕÑ~Ãÿ @µğ“ÿ ¹¡şÿ ƒ¼{ñoin[á¯øWTñx£áÏÂ]WOo[ê°éú¦µcö?ÙÂO}ma$ñ}£ZÑï5ÚÎKyØJÚ…¤‹ÊÅÿ /èoâMF?ÛÆM¦øMì­õ5ŸÂŸãÕ®îîu;›H›BÓá‰á»ñfšò*¥õïƒí5áe¥$Œ¢Ñfk¹>QñGŠ<kñÿ Gø9¤ß~É¿´OÂUøû5ê_µûÿ ÚÓàİ§Àê:ñ¥çÁm;JøkğKÅ?şÇsñÀºĞøw®ZjíñãVø&€|)7ƒüCa}â/\ê‘Oñ÷âÇÅÏØKâHÿ ‚tÿ ÁG†‘ûü+ñ×Ãÿ Š³~Ç?
+-üwàı_Æ_´?izwìËá›{«oü[ğdš¾‹ykâ]gã‡ş"x‹Ã¾[xwQÑuÍGQÖ/:jñ'‡‘Âa*UãŒ¢rÅG	‰|{:QÄÊ›£õ¨¬bÎã<d°îTT”ëVx_j”U%Y©¥GÍ$°Õ½Şeõ[Û~_wÙÚ7×d¹­­ì}gü«gqsám-?n.¡â»K{»åğÿ À(´Û(d·(†½©ÏûÛé~¾–ò)$½Óü_}áK›eû"­á—Ï¸§ÿ 1é§xƒYöçñ‘²ğıÜzl¶³xCà|zåÍË,V—:v—ÿ >šŞ·h+¿¶^øcH×´«@mî®µ;i`ŠëóïSñ×ÆSöı½ş[ÿ Á5nÉüQûhşÑ>:øÉğÃEÕ?e
+Y|/ñ·…üiâ/ßéZ·í7ã+MrÛÇß~%\Åá»ëøSà7ˆ¾øÃú„ZÑ4¨õmfãP÷½Cö™ø‘ûNşÊß ÿ ‚uÁLO„?fÿ ƒ~*ø]ã¯İ~Å_¬ş1x__ñn…¤è:v‹ğCÁ©oğÓÇ¾ ïO0k¾!ø—áoxÇÃúGöuÎ‰¬hÒêº„º—/úÓá–Ÿñ°2]¤—ülz›8¤ÿ æ Õ¨Ù§¼[æ‹NMºöÏú©ÿ „ŸıËş©ôĞÿ ƒµŸkşğg¿o9­¼eã{==¼)qâÿ ‡ÿ |Oáy­]´ze·‰¡ğ§ì¥á	t‹ùáİtMGÆş×ôûé,×RÒ%šUÓî}òËş
+‘ÿ 9Ó~¿Æÿ Š¿¶GìkğáSxêÃá¦ãŸz†4ßøöûBÖ<Q'…ôKmàÆ»«6¡§èZ<×÷­¨èúM›ZM	°º¾¹Šú;OÉï	x§âßˆ>|pıœõø'ÿ í‹àıwöˆı±.ioOã¯ÙŸBğ÷ìğ¿.ş/øâ£øÃãÿ ÄQÔ>-|/ø±‡|ªßë
+øU¬ø_á–‹ã(¼+áİ3Áúg„u}WI¼ú„~ÕúÇÀ/„¿³÷‡n|{ñ«À?¾'|Vı çÕş üø]âŸÚ®y>#ø'Â.<àsÂ^ñ¯Ã…½“ÅÖş+x‚ÃW#¸Ô´›?‡š¼^Ô­$Öuô.4Èè<“ÃşS›as#–W™æ4sŒÕÊ`¸kˆsÊuaŠÌ19¥#­S!§‡Tq	Ò«‰t(G(W§Ë_-#uş¹‡•<ôáF¥|"«zÔi5(QtÕNUW™I.dÒN\Åş…kÿ ğQŸø)—Ãï?Å?ŠŸ¶gì-àŸ÷Şø]â?	|rÖg‹Høsã{?:§â/†÷>Ö!øâ]GRMkNğß‰Yí/¼/¢OÓ¥¸iÖ),–çè/Økş
+ûnüOıµ?fŸ†~?üøËğö„ø{ñ/âG¼Qğ3DĞµ?xËÃŞ¶Ötuœø®óá¿µûi¬¼Seyk5½…ƒ½Ö… Ÿÿ i~PøÓş
+ñoÂŸ³—ÁŸ‹Ÿ/ÿ h‚:/ÄMR×Ã_~![|ñ¯Ä?ˆŸü#àÏ~ÓÚ?ÁWÆ¤ñƒõÛüPƒEğmÖ›g¬xíì4+Mm!Ón<_cgÕï´Á,ÿ i~ÕŸ·Ïìñ+Y¹ñF±¥XxköÚğG€¼aã;RğÎ»ñá×ƒüa¬hşñõßµ=C]›ÁSk¶°Mo} GâE¦êÚn¥¤6·w>“1gø…™ñ©T¯K8Vñ‹xtéC#T#‚áÜ¿ˆqx<êÃR-âñ‹&ÂÂ¼h×tªUÅÖÆa°TrÙĞtf®QKã(âq²tğø\ZU1x©©JµJ)Æ¤Ügª²²’v²NN¢wş½ü{ûL|øiñMøcâıoÄö¾-Ôm¼{"hÿ >)x³Ã~±ø§ã]Oá×ÃËïøëÂ^×<ğúËÅ¾3Ñ5H¼ñ×ˆü;m<ºF©vÒÇ§é÷wpøËÁDÿ eèğ“ß|wµ»“â=¯Â]*óö:ı±,õİKâuç†µoÇàmÃ÷_áÖõ¯AáTñMşŸ¤é÷²é~µşÙÔ¾É§Ïmq5ßÚöJÔ¾9üPğWÄoxSÂøR?¥¾¨¿
+ Ô>3xNOxòëÆZ¥ÏÁß:|â ˆVPø[Çš‹toŠ~Õô½F–ÛÁöKâ˜üS‹ñ/öğ¯ÅmOE›Å>5ÖN‹¦~ØR~Ö—zF“¯áûİBå¾ x‡àl~‹Ä¾ñN®é0FÚğñ_ü$ÚmÌR5˜ĞdÒµÌ÷õú Z|6ø‘àï‹Ò|à-JïTğÎ³6¯im6¥¡xƒÂÚ½§áİoRğÏˆô={ÂŞ,Òô?øcÄ~ñ&«x{Ä~ñ&¤ëÚ¹¦jN¯§Yêwñøÿ ÆOÚûàGÀ_¿ƒ>$k~9·ñ¿ÃİGâ¾£càÏ‚ş+C¡|7Ò5ô­SÆ~&Ôş|:ñ®•ámÂşÚxn¯|E}¥¤)Ü8ÃÎ¬?±×ÃŒ|!ğsF»Ô>xgÀ ºñ7…,|ma‚uï
+ø×Â—–¾*ğÍÔ/§xÇD¾‹Çºßˆ5]Wsˆ|Q–£âgÖ¬eÖ´­kÎi¿ø'çÃÚŸâF¹ñÇºÂ¥İÇìıwğcÂvÿ ğŒéúµÇ‚¼Gÿ 	×ü'šWÄ‹YukÛÄÙ_Çm§jÿ |MáÍSÁş2Ñ–÷BñtÇ‡5mSDº ûãâwÃ[Kİİ|Bğ=µ¯‚ìt}OÆ77,Ğ!·ğ›â1¨h‡‰f“PXô+rÀ‹íïTkX5;2.l¤¹gö†ø/¡øKãOn¾ h×¾ı4;ÿ üd»ğôz‡Šï|£éß4Ï‹³]\è~²Ö5íZKŸ‡Î—â&ËÃúf­}®YŞÁm¢Û_êlÇÅ7_ğN»ùüq¢üCâ¿ƒ£ñ€ü}ñCâÃ¸¥ø$×=ÇŒ¾6üzğÿ íñ_Œ–MñE.~*èÚ'Œ4?±|²Òµ‡Z§Âí5´Ûëİ{Æş'Ñm|A%3ş	»¤[|ø×ğkQø»âK¥ø«à_x_EÖ44ñÇü;á}_âì×àïÙßÅW~'øWàïŠšGÃŸŠŞ	ÓáğV›â?†|e¡¶Ÿğ¯OçÂ>Õá¶[m^ ©´Ú×à¿áßø’?_høó_Ó¼OáŸøâ'ÃO‰:v¡áh_5‹¾üDğŸ…ş(êw‘x#Äşñ5•¶“áéµ}/[ÒçÑÒüŞÀ¯ÙMñïàÅ·Š|YàË¯‰¾´ñ4ÍUñ¤zÍ­­‡…­üOâŸ
+èºö»pÑè:f³ªx†Õ´«o]êqkÆæãOß¦¤z¦›%ßç­ŸüßI¸Œº®½ñáöŸ®|_ø7ûNü,]áwÀh~ü+øw¬~Òøğæóâ'Ã¿‡ÚŸÄßêzˆ´íàlğ–B8–?Ëâ&ŠŸÚirÛkŸÄ_ø'oÄ/	^ÙüKø]¬|;ø©ã?_Acà/øÃá†…co¨ønæ/ÚÆöóâåö³ã_°ümñŒÃö¬ñ]æ­¬ßêŸ,&Ö,ÄY´oë£ZğÄ@Ö}Ç~ñ¨ú'‡üeáMwZ‹DÒüK&‘£ø‹HÔõHü9®F“h¾ }>Êò{´Ñ5x¤It½U¢„ni<ÊÀƒPÔ,4›íWU¾³Ó4½2ÎçPÔµ-Bæ+>ÂÊ¹¼¾¾¼¹xíí,í-ã’{›™ä!å•Ñ˜~dşÄ?ğNDı‘õŸx›Qø”|oªx_àŞ›à	lŞ	-¼M{à€şñ†¡a{}ñ"_?…¥oúl^Ó´ïƒ^ñ.Ÿáæğæƒªx›S±ğ†™nıwˆ¿aŸìÙKöâø%ğÓÅªø³ö¯ğÇK]5<[m‡€|9ãOŠÿ µŸ	ZiöŞÓ#¸²°ğVŸâQ­¬bkmKZÒ¾YxKáÜúµ¡ü?ğÈ„ì¿-m¼5t¿<¨Çã-GCÒü'ƒ®Yx’ëÄ—>"ñ]§‚4ÙtKË©Şêzjøò=7TÖ--åÒ4ƒQ¿×¯´İ3JÔï,Ù­ütø7áıX×µ‰¾“OĞ‡ŒPM'^°ñ¨o~ØOÆº6 è2êZæ³â/Y4Rj¾Ñ´ëÿ [ÉqkltÓswm¿§üºÓUñ'Š~ x¿âF…wñÆ¾.ø)ãg[ğOÂ{?èÚïÂÚ7Â_.¬¾èéãOk>³ñ¾“à_xS]_kÚ´ş(Uø›«jzö£©¯‡ìüêÃş	W¥<~%¹ñÅ}RÖoÿ bŸ‰ß°ÿ „®t/‚úW†4ø#Åşøàï	üIm<kªÿ i|\Ğô	kz¼Oa¨xz×â…¬xgÂúf—ğÿ ÃŞ±ÓõPÓo	üMøyã­9µø×Ã^#ÓWYÕ¼<ot­bÊæÖt?øƒÁ•‚2Ë™%‡Åñ&ƒF+ÍCEÔb²’à[»9ñwíGğ#Á>!ø‡ákÇ°İxÃáM¯ÂŸø;Â¾ñg<a¡Iñë^ñ†şéká_h>"ñ¯â/j~×LğÆ‡§j^#·Ò-`ñ¥¥Øø{RÒõKÏ›<ûëşıª|+ñ:ûTÓ/üàûOŒ~8–k=üCñÇ¿~8x£à¶„¾ó|Gt-~xö“ı¥´oøuŸXxóXø£à-j×Ã&÷Á×pè™²Á;âĞş7|Nøûà6Ó¼gã­wá—t-ÇŞÑ<}àßxçÀß¾3xï\Õo´í:ãÀş"ñ^‹¯øGãoŠ¾xsDºñ^™{ğóÁó4Zˆ.ã±ğ•Ÿ„@=¶Ûöêı–níÖö‰—M¦M¡èúÍ´ÿ ~'Ã jw¾ øycñgCğâ	¼‹­|dÕ¾êv2°ø¤ßŞüg¹Ñ.¢¹‹ÀlIAôO|sáßˆş²ñw…dÕäÑo¯5­>5×ü1âkV÷ş×5/kv:Ÿ…üg£è'Ñï4ıoHÔlf¶Õ´{)™­üø’Ki`š_Ëÿ Á#üãÁŞñWÄéµ?øËá÷Šô,xS]‡Oñ/ÇŸ†Ş Ñ|¡|Gø—áñ2_…>7ğ¥å­¯øSş¶ñ+[ĞÆ›ğê÷ã£ü/Ñí<Bÿ g‚¶Ÿ³ßÂ-á]•ş‰o¤kÿ <D?áğ¤~ğ™/Ä_‰.ø‘qáÏx&-cÄ	áøVçÅ²øgÁ^î°Ú'…´#M“R½’Ù®$ ÷*(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€8¿‰ü+ñgáç~øïN}_Á<âŸ‡ş2Òc¼¼ÓäÕ<+ã=ûÃ!Ó’ÿ OÚşÅïtJòÙo,nmï-Œ¢kiâ™EüºÓ?à…ßğM|½3àçŒ--ÍÕµóÙGñÃãIÓ¦¼²š+‹;«:O½…ÅÅ­Ä÷óOo$Ü[[M,¶ğº~¼ÑNílÚIî“õW?0?áÏ°~‡^6T¢cã/Å…1)€[‘	/Â“B[÷™ó	zSÿ zı„9øsãB³2ŸŒ_¶;;Å#<‘ÿ Â]²G/d;«8Á€wú}E}ßßıvAeÙ}ß×d~aø#ßì$pøyã}ûƒoÿ …ÍñgyÛ+ÌŸşıí’G>KSå”òÀPÑÿ yı„ U¼j XÔ|dø®-°É 0âüBŞT®¬ñv$;1tF_Óú(»îÿ ¯øe÷—e÷#ó ÿ Á`ò‡^5!Ã	øËñ`‰·Å,ÓƒâüNş\1€óoue2+	˜È?à¿°š±qğóÆÁØä¿ü._Šş`u¹(¯ÿ 	võˆÊ ˜•„E3O%™éİ]÷õÙ}ÁeÙ˜Gşõûİÿ 
+çÆœ2º¨øÅñXF­+‰#ˆx»ËŠMÓHKÆªçpˆU
+Ñÿ xıƒÂ•ÿ …uãl2„|üeø°ÆUX°±ñyiñ	+™Œ‡v$Ï˜Óú(»îşğ²ì¾ïë²?7ôOø%ìoá›çÕ<5áÏŠ>ÔŞí§áÿ _´MEmnÖK‹Xï´ÏZİEi,–6²5¬R¥¿™
+È#X·nàÿ ³ñbç]ı¢	`ASûR~Ğf2)Ì_ğ±|²KI $¦LNĞ“ä±ŒıÓE|ÖkÁ¼!â¾½ğ§çßg
+_\Ír<¯0Å{*wötş±‹ÂÖ«ìáwÉ~Xİò¥vm
+õéÇ–j´ãvùaRpŞîÑ’W}_Sá1ÿ ëıÀAı¹ûD,îRßµ7í
+ÌOïr]›â1i7yÒJ³d¢?áİ³æÖQ®şÑ*û¿µ7í
+¥• ÄËñ4,#Š0"„2ù€‰	c÷eçÄ5ğçşˆ
+ÿ ÄW"óÿ ¨7÷²ş·‹ÿ  ¬Gş©ÿ ÉŸúÇü?ö`ñ6ÖÚó|qÖílïm5+K]_ö’øï©Z[j6C-†£­ç¦‚+û‚#ex‘‹›@måK©ÿ ìıŸ>Sı¹ûD²	C7íMûB³ò|Îß‹:–‘Ã#–FB#e1¢*ıÉw,ğÚÜÍml×·1[Í-½šËw<q³Ål³ÌVZyÄ%•–(Ëï…×óáğóâÉğ·ìõûşÛ~:øûnøçâGÆÿ ü›ã¿ÄO†¿<#®~ÏŞø›ñ—â'ƒ¾x×öañïì‰ñSöƒğ—€ü?á½ÆŞ?Õ¾Äßşx‡ã/ÂGğş2ñ?Š-ü[á¿]x“iø}ÀU(QÂÔà©†ÃJ´ğøyğÖM*yâ}ŸÖ%FŒ°N)WöT½´©Æ.¯²§ÎåÉ%ŠÄ¦ä±Ô¥dÚ«Rí+Ù7Íwk»_k»n~•ÿ Ãºÿ g¿Ÿş'Ÿ´Gï«ÆS~Ğ½3•ÿ ‹û¶Úr]6»H©31™ÕßğîßÙ÷*ßÛ¿´FQJ©ÿ †¥ı¡:2Â§?ñq~b¼%Y²Êñ‰‡%åÏÃßŒßt„_³×Šü;ñ¿âŸ‰¾+şßŸğMï|Iñçü&|CãøöÕø£ñ[ö(ø3ğ_Äü-­j×GìûáOüOı¯~"xsVøuğÖø<èŸ´¸nôñ/€/µyF¼ÿ <-ÿ ñÃÍã'‰üağšOØãHñ7Ãÿ †·Ëm£ø.m/ân‹àë[ZÕ.õMg^øñ\:uíö³ãïj-xmoãÒ´/Iu{½{ø†¾½ø‚ŸıÚ¹d¿è²KÑ$?­âÿ è'ÿ ƒªòGCyÿ éı›ÍÚê×Çó`ĞÜ5ğ¼ı©>?›CjÃÌº[¯?â/•ö3)Ñ°h$O³îŒüû#ÿ Á3¿e¯Œ~(ñ'í]¥è?<-ğ‹\_~Èú.ñ¯âö‹w¨|*†kˆõÏÚ"êòÏÆ÷éqûEŞ‹mOÀ¶¢àÛÛ|Ğ¾ëMo¥ø‡Ç~4Ñí~üı¦®îÿ hÏˆºgì9ák›„ğ–µáÛşÙ>"Ó¦’Ğ~ jW÷ÚvğFØ$³ñWíK«húÿ …/Ä/4ŞøÁ©Gwáïêÿ õKÏ»í--,-m¬,-­ì¬l­á´³³´†;k[KKhÖ{kkxU!‚ŞQ"†‘#Š4TEUP©‚áËp¸Ì]Ã=€Áf‹ƒÁd¹nTÔãMc0ô0Ôèâ}š©QCÛB|ªsQ²“¼J½iÊ3j²”/É)Tœ¥Úü²m¸ŞÊökd~Úÿ Á1e{KPÖl£øÛi¬jÑÚÃ«êÖß´‡Çh5M^+cgdš®¡–ïR[;bc´ûtÓı›%áÙ!-_&xöı¿`oÚsÂŸ··…ü3âGáç—ªx{ö€Ö|UñÇ^2Õ~ŞxÆËö™²½ñ½©Ï/‚m¬’ÇÂ?´>©µÖ›£x6ÛÂí§ğõ‡Â¿/Œ?nê­õ–§ey¦êVvº†¨ZÜXßØ_[Åwe}ewÛİYŞZÜ$\ÚÜÁ$Ü[ÍÅ4NñÈŒŒÊzğyE—âŞ?’å8t°´p2Æ`òìğXzt¨ĞÁ¼E0¬ğ´(Ğ¡JÏÙS§F”!ÆœfU*N<“©9EIÍFR”¢¦Ûn\­µÌÛmÊ×m·rÂ:H‹$l®ªèèÁ‘Ñ€eee$2° «ApiÕğWÀ«ëßÙkâF—ûøÂòê…¾&‡[Ôÿ b¿ê—Üá]
+Êã[ñ'ì§®êw.şŒ¾
+èp]ë?ZâHõ?~Ï:kÚ¤:Ş½ğ3âw‹µn{ö¬Ôµ/~Ôÿ ²×ìãâOˆ>|ø™ğ¿ö›øƒ«[ü-ø™®üñ§Æ_‹_
+/>Yü;ø1¤üSğ_‰|ãÿ †ğÄŠÿ îtxÏÂšÇ‹GÃ¸.o5i|á_i×±èµüöü#øÆÿ ÑşÅ¾#ø§ût|øqğ²?Úÿ Å.Ğ¾*şĞŞğÿ Ç?|@ğG…ÿ ao|+øxÿ µ?ìûñÛâ§‰~.xÀ~ı§¾,|D¶Ó>!ü_ñ>½ui§xgâí¿‹´„/hû>øß¯ü~øğóãßíñçã‡€<)ağ3ö	ğ_Ä‡¿µxâgÇ¯Úgâ§ìşÿ ´Ä†Ÿ4O„:Ç‡¼w¥x“âV¡ñïömm"†1è¾2Ól¾xßÂVšç‡¼«øÊşÀ÷æŠù»öFğßÆ	şÏÑ¾;]ê³|G^6Õ®´ßø¹~ ø£ÁşñÄx‹á‡Ão|BI.cøã_…¿5_|8ñ§"¿Ö"ñŸŠ|-«øš-{_T]jÿ é (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š +çû_Ù7öY²ø¥qñÆÏöløkñ¢ïYÜü[·øCğş‰SxX%µŸÄOãˆü>¾%:ıÍ¬ÒZİë_Ú_Úwv»-®n¥‚(£O ( ğÇìÓû:ø'Ä&ñ_ƒ~|ğŸ‰üiâ;Ç0ñ†¾x7CÖüSã-"ú÷UÒ¼SâOLÑ­¯5Ÿiš¾§©ëZ~­¨Mq}g­jz±o4zıİÔÜ÷íñÀ³÷…5Ÿ×^Ó¼_ñZm;FøMğßIÑ´í"‰_|Yã?[Ú|<ø+áïÜ[5ü*ñİıŒ÷BêçşŸZ.¯ãÏ-‡áıgU´ú:¾ ø;ÿ añâÚÿ ı3àOÁ+Ïü<ı‘¬¤ùôÿ xÂe¿ğÆŸÚšÛ0İÙê®­ğSàFµ+‡|VñÖƒ©kø÷£Ijî²ÿ ÁSà·€5ñÎµcãÿ üMñWö€øağZxÃâ¯ˆ¬´ëØ´8®É½³ğ€¼9¤xsáoÂ½ñä¼ĞşxÂ^£q}ªÛj•ïÑôQ@Q@?ñ×à¿†~>|7Õşø÷VĞ§–ëKñƒüoá©­í<eğÓâ†/¡Ö¼ñ+Á…Õ½åµ‹<â+KoJ7¶wÚF mæÑ|C¥ëÔõ}ÿ ç¯‡ı¬üâïÙïöÆøKğ§Ç_ş
+kú&—ñŸá§Œ|£ø«áş½©¬wÓ|7øÿ ğïÃ^2·×£áÿ Å}Ö÷Å>ÔVãTÔ|â|gğ·QñÏ~x¸Á÷-|‘ûK|(ñ¥Î¥áOÚ3àE…½×íğbÇT‚ÃÃRß[iwÇ…:¬Ö×ş:ıŸ|S©]¼VmâGÓ¬üAğ·ÅZ”±EğóâÎ‘áİfêìx#Wø‹ x¤¬ÔcïÙ/Vøy£|"Ôÿ eÿ ÙêûáO‡|C/‹<?ğÊçàÇÃ™~è~(¸uâ-#ÁÍáÃáí7Z½òöíNÏN†òúÚööÚîi­ï.b—oâìÇû6üYğßü!ßgß‚?¼#ÿ 	QñĞğ·Ä?…^ñ·‡G¿²¤Ğ‡Œ‹âmTÓG‰×Bš]=x[R=ÛJélÙë¨øEñ_Á~øWâ§Ãëû‹ÿ 
+øºÆk›EÔ,ntoHÔtëû½Ä^ñF…|‘j^ñ—ƒ¼I¦êŞñ§…uh-µŸx¯EÖ<=¬ÚÚêšeİ´^‘@OÃŸ†>x7Føsğ“áÿ ‚>ü=ğïö‡ü#şøsáMÁĞ¿µõ[íwUşÆğ¿†l4ÍLşÓÖõ=KYÔ>ÅcÛu]BûP¹ónîî&“¶¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢¼ŸãÆ?	üøYâï‹3MJïIğ½ªÙh:¨Ô|Sã?kšŸ‡¼ğ÷ÁzI’'×<uñÆ®‡à¯è1H“ë~)×´.Y.Õ€ÎŸµ_‰¼CñGÄŞıŠ~ëz¦…â¯‹şŸÅ¼uáËÛ‹kàÏì·¦ú‹5}+W±’;¿|LøÛ¥ğ‹à¶¡Å©¥]Ÿˆÿ |>ú”¿u]&ïìxgÃŞ
+ğß‡¼áKğ×„ü%¡é>ğÇ‡4;+}7Eğÿ ‡´}+EÑ4:Ò8­tı/JÓmm¬4û+h£·µ´·†cHãU:~Ê¿<YğóÃ>(ø‰ñôİCöøõ¯Cñã~£¥İKIğö£öôï|ğn¥$qI/Ã‚^ËÀŞh¡±ƒÄz¥¿Š~&êu¿‹¾"ø®æ÷êz (¢Š (¢Š (¢Š øâ'üa§Å½cãå‡ú/ì»ñ³Ä'ö›Ò“äÓ>	|R¾ŠÇCĞjK(Æ#Ò>ø®;]3Á¿´¢Ä¿ÙZ%Òø?ãÕêhnñßÅ> ûş³õm'J×ô­OB×tÍ?ZÑ5­>÷IÖtmZÊÛQÒµm+Q¶’ÏPÓ5=>ò9­/ôûûI¦µ½²º†[k«id‚xäŠFSñÀ[Uı›~!Ù~Æ~?ÔõGÁ·º~³­şÆßuÛÛ›û¯|5Ğ!ûv·û<x“\¾’kKâÀ--—şk­RâM{âOÀk}ÄÒİx«Åßş4xØîú(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+øÂ¿ñ—?´ŒŸgÿ Kıœ?dxÂß	á?¼Ò¾.şÔº\z¯ƒ~&üTdæGÂ³¼ïÁÿ ‡²3ÉoyñSøË­İiÉyğÛáŸ‰%í?kˆ~3¾›Á²ßÁ=~óÃŸhhu¸Æú@†]OàGÀïI¦Zü^ø÷+›[hzî“à¯„	¨Z_Y_ükñ¯n5M'Tğ†‡ã?±}/ğçáçƒ>xÁß>h~ğ'€<7¤xKÂ^°3=®‘ èVPéúmšMs,÷wRGm‹Ûë‹›ûë†–òúææîy§´¢Š( ¢Š( ¢Š( ¢Š( ¯øùğOAø÷ğê÷Á:®«ªxW\²Ô´Ïü:ø‹áÁl¾/øWñ3Ã›ÿ üGğ„×‘Oh5¯ê`<Ún¡Ö…âãYğwŠôícÂ^"×´mCÚ( š?fš÷ÅÄşø¡¥i~ı¡şkŞ	øãàí$Ü¦ŠÚÄÖmğ×ÄÏ¦¡,÷÷¿	>/èH¾2øw©Mq}>ºßÃÿ ^¯Ä xßJÒ~—¯?iO…ş6³×<3ûOüÒ?µ¾;ü"Òo´­SÀğ]ÚipşÑ_.î†«âïZ½åüöºT>&K¨ÛÆ¼Q¬İY[ø'â¥¬Zuîµ£ü:ø‡ñ^Ó_÷ÿ …<ñ§áç„¾)|:Õÿ ¶üãM&-[G½’ÒïM¿„y’ÚêF·£jPZêŞñ7‡õKkİÅ>ÖììuïxMÕ<?®éöÆ›{g  QE QE QE QE QE QE QE QE QE QE QE QE QE QE QE QE QE QE QE WŸüUøŸà¿‚¿ükñcâ.­ı‰àŸ xwRñ7ˆoÒÚæşóìZt(²Òt«§ÔµÍ{U¸òt¯x{I¶»Ö|C®^éú&e{ª_ÚZÍèğ¡ÿ wûJ¦ˆ¿éŸ³Oìuã‹KÄDüúOÆ?Û@6š¿†ô!ÿ .ú¯‚ÿ eHç²ñ^¬
+ŞX_~Ñš§„#¶¸Ò¼Uû;ë¶W`û(|0ñ¥„>7ı¢>7i?Ù_´'í6…¬ø¯Ã“\Ûjğká†ãÔÿ áNşÎZf¡i-Å¥Å¯Âı+_×uŸ^é÷W:Wˆş6øïâ×Œ4i Ğ<C£iz_×ôQ@Q@Q@Q@Q@Q@|ãøÃ/ŒZ—Å‹_ôoÙWö‚ñ…¡øåb¿.™ğã¯‰'³Ò4v±q“ğ¿âş tÿ üvò6i¾ø‰7…¾4^YØé¾)øíãX>ÿ ¬ø{Añn®xSÅ:6—â?x›GÔü=â?k–6Ú¦‹¯h:Õ”ún¯£júeìSYê:^©§ÜÜXê7pËmwi<ÖóÅ$R:Š+áÙëÄ:÷À_ÿ Ã|NÖuMkO¶Ñõ_şÉ_¼E}s©j~è-fº§ÂëÚ„³^jŸ?gØïôıúçVº»×~&ü$—Â[Sñ'Šì>2·„şç Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š( Š+—ñ¿|'ğÛÁ,ø‡ãÍMğ¯‚<á½oÆ0ñ>±8µÒ|=áé·:Æ»­jW,‚ÇLÓ,îo.¤Ã†!Xàjß‹3ğàïƒŸ.l“öı¡µ=OÁ¿	îolbÕôÿ ‡º.•oisñ?ãÿ ‰ôyH†ÿ Â|3¨ÛëŸÙ·Ïk¦øÇâ&¯ğ×á\Ú–—{ñN½‹Ù~|#ğgÀ…şøGğşÖößÂ¾ÒL²ŸV¾—Vñµ{=Äú–½â¯ë— ^x‹Æ~1ñî©â¿øŸP/©ø›ÅZÎ±¯êrÍ¨j72¿Î¿²Ÿ‚¼YãkÆ_µÿ ÆRğïÄïz~¤ü<ğˆ 0jÿ ¿f­îçPømğÖòÂB±ü}ã9¯n>-|qQu¼}â[‡¡®øàï®í¾× Š( Š( Š( Š( Š( Š( Š( ı ¾i_¾·…¥×5øÇÃÚÖã¯„ß4+kkŸ|%ø«áÈîÿ áøƒáÈ®ÊÛ^M§Ûí'Ä>¿c¡xïÁ×Š¾ø²ßPğ‡‹uı2÷öjøßªü^ğÏˆ4ˆZŸàŸµáàÿ ´ë‹›3Cñ”6ú…‡Š<s~PÖ>üMĞn¬|uğ·ÄWq¥åï…õhôC¥øßÃŞ.ğö‰ô}|qûI|7ñ§‡¼M ~Õß4+{ãÃ_øçáÎ›-µ¤ß´wÀ¶Ï¬k¿	İîæµÓŸâ'…/®/¼sû?kz½Å¬7$Ö¼u­xwÁ~"ê }Epÿ ~$x/âÿ €|%ñ?áÖ»oâOxãC²ñ‡5›x®m¾Õ§ßFGwa}¶£¤ê–S	l5U´²Ö4=ZÖ÷HÕìlµ;+«X{Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š (¢Š +à‰ñ–¿´4 ìÿ Òÿ gßÙŸÄñ÷í%vŸ>›ñ#ã}¤:O>~ÎR‘ò]è~†ëÂÿ ´Æ;Pñ¥Ä§ào‚n“[ğ×Œş$h–¾ËûRüjñÂ_èºÃ-;Lñ'íñ›Äqü-øá-XO.•{ãİSN¿Ôï<aâÈlä†ñ>|'ğ®™®üPø•so=µÔ¾ğµî…¢Ü?Šõïi÷ı¯À‚¾ıŸ¾xkáƒ¨ê~"ŸM:¦µâïø€Á'Š¾%|Fñf«yâˆßücqk6×-ø‡ã][[ñoˆÒm:CV–ËI³°Ò-l,-€=–Š( Š( Š( Š( Š( Š( Š( Š( Š( €5ÏøÃŒ÷5‡ıöOı¤¼y|F„|ºoìñûHøÖş×LÓ~&DœE¥ü#ı¡õéìt/‰^A†ËÁŸ¯ô/ˆ÷63X|_ø·âï}ÿ \ÿ ‹<)áŸx[Äñ¦ƒ¤ø«Áş1Ğuø¯Ãõ¾©¡ø‹Ãšı…Æ•­èzÆ›w¶º†—ªé·W67öW1ÉÍ¬òÃ*2;òìëâ¿|ñİßìmñs^Õ¼A¨h:ÿ Š?f/‰Ş&¾¸ÔµŒ¿ôI´Û¯øŸ^¾’K½oãWÀKWHğ—ÄËù®µoø3Qø{ñnëPÔüCâŸØøTíú(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¯çŸş
+uûzşÛ²·í®Zø_SÑ>şÍ^øgğ×Æ¾øÙãŸÙâïí/û=üAñn¯â?Eñ+Ã´÷Åÿ ¾'½ñÏìŸàÿ éa ø†…šÚß_TñUÖ¾Ú~”tËpèbŠşMÿ k¿ø,Oí¡ğ'Äş|/—á§Å_?lütÔ¬4ßÛk¸ÿ ‚Px7öTğ?íO­]é:§‡>Ós¯ø¦K§‚4?½®…­jVÜC|ò'ì'ìgû]|mı¥~~Úÿ ´†ü5áïŒ^ğ·íEñûá¯ìaà¯êğe‡Å†¿ì4?‡ºeÜ¿µ}GPÑdoˆŸ4ˆ²?‹µ0¶Z”ÖĞ¦’ÇNk ıD¢¿<?à˜´Æ¯Ú›ö`Õ>&şĞV>Òş)é_´íoğ£\Ò¾­ëxCI²ø/ûK|Qø[ é5î¥®¡¬Ûi…4ı1<Ac§_ø€Zbÿ N²½½¸?Cè ¢Š( ¢Š( ¢Š( ¬ı[VÒô+S×uÍFÇGÑt]>÷VÖ5}Rê7KÒôëi/5GQ¾ºx­¬ìlm!šæîêâHà··ŠI¥t†…|ñôŸÚŸã—ìq¤“sğÁxwâ7í¥©ÂKÙk^»‘uo…Ÿ²»L¿¹–çã-õœ~4øÍ¥HnÖ/€øÄšBi¿´?†u»0ÿ ²Ş“ª|sñÆ»ûqøçN¾°ƒÇŸÀŸ²§„µ«Yìõ‡¿³Æ©c¬·ŒïôË´çIñ×í?®hºÅ?Z]Cg©èß´_‚×´½+ÅñXÔ>ï¤ (
+ *¨T   `  À€)h ¢Š( ¢Š( ¢Š( ¢Š( ¢Š( ¢Š( ¢¾1ÿ ‚‚|Rı¢şşÉÿ ¾!~Ê‡â'Æ­&óÀ–:‚|9sã}JÓAñÄø{Ç^%ğÇÃËMÂ—?¼iáOj ñ‚¾Câm¼câ­;HÑêxîŸO½üPğWü³ãWÃ½áoÄŸ_¾øûàÿ €ÿ mëÙ×öšK¯ÙÇâìÕûBøáçÅï€:ñ'ÃmSã×À‰ÚDğ§Ä^øÉá{m3Ä|gâ|Nğ.·kug©Çªèº­ğôûE,Ÿ°/üsöâı£¾'şÉ?³7Æ(¾øOö€ø“ûAëßş2Øè¾²’öÖ¿b?~Õ
+-ÊNùt_øƒÅß<ğ»Tñ4»f¶Ö|/â#$¢Y¾ÿ ı£?jÛ?àÿ ü'öjø+á¯~Î4ğ/íñCğÖ…û*øOÀ>=ñ7Ç;öTÓ<sñ·ö¾ø©ñ^OèºÂø>üI³ÃŞĞÇµŸøÏOÖ´o
+[x‚ÿ Çw’é@³”QE á´?ÀûO¾¶ÑìµûüGğf½eñà·Å=6Ê;ıgágÅmÖşÛÃŞ.²²’kUÕô›‹=OUğ¯ü'5å¦Ÿãï‡$ñ€u™ÓFñ5ù¯w¢€>xı›¾8]ügğµkãßÀ¿şøŠ_‡?>C{&¡‚¾#iúvŸª¼Ú¡q­Ö¹ğ÷ÇÕt_ˆ?|S=•Ç‰>xŸ@¿Ô´í^Öƒ¤ı_~Ñş ñ—‚<]£ş×_|=¨x—âg€¼>ø½ğ»AHÎ£ûF| ´½½Ö¯|¦Û<ÚŞ|`øc©j¯ş ^ßÈ±Ï¬ê7øQ.¡áíã6¿â}éÿ ‡Ş?ğoÅ_øKâWÃ¿éş,ğ/¼?¥ø§Â~$ÒŞG°Öt-fÒ+í:ú4pÜCç[Ì†[[¸-ï-&ZŞ[ÛİC4(ØQE QE QE QE Q_6Ÿğ_ø%>¡¤Ükúgíãí[ÃÖ¯ªG?ˆ´ÙöÒÕü<­¢^\iúÉ]{Mı.´‰J¾´º³Ô%ñã´¹¶	İ$ŠE^!àäOø#"Cûb]Ü|)µıšÿ k‹¤Csio´–ÿ ¥Œ4–wv×7nO7
+ÕP®ÒjV¬Õ9´î›V²ê“kÉ6`ñ8h¶¥ˆ šİ:´ÓVi;§-,Ú^­-ÏÜZ+ğ÷ş"?ÿ ‚3ÿ ÑŞjŸøŒ_µÿ ÿ 8*?â#ÿ ø#?ıæ©ÿ ˆÅû_ÿ ó‚§õ|Güø­ÿ ‚§ÿ È‹ëxOú	Ãÿ àêü‘û…E~ÿ ÄGÿ ğFú;ÍSÿ ‹ö¿ÿ çGüDÿ gÿ £¼Õ?ñ¿kÿ şpT}_ÿ >+à©ÿ ò!õ¼'ıáÿ ğu?şHıÂ¢¿â#ÿ ø#?ıæ©ÿ ˆÅû_ÿ ó‚£ş"?ÿ ‚3ÿ ÑŞjŸøŒ_µÿ ÿ 8*>¯ˆÿ Ÿ¿ğTÿ ùúŞş‚pÿ ø:Ÿÿ $~áWæïíÿ ±ıš¿ioŠ¾6ø·â¿şĞÕ¾/øOÂı¡<+ğ[ãïÄ?…?¿i/ø*Ç_Ò|9áOşğ®©kaâËÄú×‡Mõ“hºüş¼}}aô¢Ö­_ÀğWØkâ§„ü1ãÏ†Ş/øñãŸøÚó[Óüâ~Ä·±¡ø÷Ã‹¬v×BÔlÿ g9mµI´¶ğö»ÚYÉ)çGÔ­y¹³$éŸş
+}û#Gm¨^=çí"¶šNªº£raOÛ§É´Öd×!ğÔZd²ÙÀ¨¾›^-.u-$×lÑÄ®B¿Ÿã<QğÏ/ÆârÜˆ¼ÌpXº¸fÅÜ?†Æá1Ô150U°xœ-lÂèbèã(ÖÂUÃÕ§
+Ôñ4ªPœXJ¾\UHF¥<5z”çÎ…’„á$¥ÆQ‹Œ£(µ(É6ši§fCş	§ûj_´7¿i©şÛÅñâoì‘7ìIã+K[¶µğ†¥ğâêÙæğü>†%·ÓµI4›7ÂÍ¬ió[Kÿ ¶™§èŞW“l^×û'~ËŸb¿Ùçá—ì¿ğHÔ´?„¿	4GGğ~›¬j×æ«¾¯â_Å¤ú¯t«q¨^ßëºî©¨\ÜHª^[¦U@Ã×ş
+]û*9ÓÚa›ZKy4”°íÖdÔïIÕuËSkü3™7Ú4­W¼„*“"X\"ƒ2ˆÎ%×ü?ö@´´¿¾ijK›]+Q}'T“Lÿ ‚}Á@us¦j)œ­i©G¥~ÌW²ØJşÌ¥¤*d¸ Æ\ ÂŸ‹~Uš§KÄßªÍòÚøÏ‡'7Í7Ú1Ì›|ÓŒ¡-gvš)à±‰]á1)-Û¡U%÷Àú£àìığÛökğN³ğÿ áe†¥§xo^øŸñâö¡««]k7/ã?ÿ |SñkÇw]Ş,Vø»ÆÃévû­;N6¶HÒ²{]~3ø×şÿ ‚O|6ñïƒ¾#~Ñ_>ø¿M‡O¸Ô¼)ãØÿ ö×ğŸ‰tè5m:ÓXÒ¥¿Ğuÿ Ù×OÕl£Ô´›ûRÁîm"z}å­í¹’Úâ)¬øSÿ Ëÿ ‚f|uÔµ=à×ÆÏ‰¿õ=.çX²ğGì}ûixŠ}2o[Óü7¤K~ºoìó8µ]K]Õ,4Ë/8¡¸ºœ,a–9Z?¯Åg9>%\IÍrÜ'¼6³ìV;‡É^é,&-f•jÃğØ§^‚ÃWöşÊ»­IRœ½¤/ÉÂu¾­	ÆxiCêñ’•nx_šÉ7>hò¾hòİYİ+3õ²Šüı‹ş
+wû%M&—3şÒÒÏ­ZZßi0'ìûw4úö—¬ëVWÙ´Ë4wzg‡µ««fD>zéÓÇé‚FñêğTÙI³ÔµRïö“Ó¬tim¡Õ¯/¿aÛ²ÖÛM–÷û+ì‰}4ÿ ³rGlnF·¥<s –;èeBcŞËñëÅÏ
+eR4câw‡®¬ùy).4á·R|õ(òÁf\ÒæªÕ8Ù>jA^NÇgÔ±–¿Õ1V[¿«Õ²ùò Õù»ûhêã[ı¡c?<yâï†Ÿ³ÇÆY~?Çã½gÂ¼[ğjïâÅ
+øKÁÃàÇÀË¿‰¾ñ„¼_¥ÛøÛFñÅÏÁáÅ:-çŒï~Ûi7©é1êz.¥²à¨Ÿ²¹´±[¿ÚVmCP²MGOÓ-¿`ßÛ¾ëTÔ,¥µÕï`¸°Ó-¿fÉoïRæÏAÕî­E­¼¯u”’Û¬¨ñ>pøËÿ ƒÿ ‚LjŞ·ğçíâ¿ÃoˆéV~øûûşÙ~
+ñÕı–•âˆ4ë-#âoìÉo¡ø¦îÏO¿Ñ<@––Ö×óZÚŞiš§—sÚÎŞ¶QÇ¼Ÿãhå¹pw˜â$£‡ÀeG“æXÚò”*ÔQ£…Áã+W«'
+æ”)É¸Q«%¥9µjUpôåWN¥
+PWZĞ•*pWJòœÔcv•ÛJíwGÌ_	¾%i?¾:xSöº¹ı²¾|9ğgíKñLø³áˆÿ µv«âOhšèı[âOÃ?€¾ı§~	üpñWÄGáõ”¶.ø»uà?üZ½ñf‘âm!¼5=ı¿‚| |	¥û_ì™ãŸ´ÏìíãÛü|øáMoá_ìÅà?„zÅÍ6]7Ä^'“ÆšŞ­«ü]ñ¿.tÿ [ë^ñw<gû3¯ì³«xCâŸˆ4=nM6÷â‰¼[§éÚ”ÕÕ¦§üƒş‡¯ü)·ø7§h~Ö>5ä:Í¯Â»Oø'_íğ¡µ·ê—6Ú¥¿‚"ı—¥ğ{_6©¢k3[^E¦—Ô´I¡‘®ìn|¿eğ7ü“ş	s¸ğ÷<m¬è6~+Ôä·Ôá°ıj?	x{VÖtÛé’[ëÚÇìÿ ¤èUÓ¼àÛ A¬İ¥å¿†¼5§i*‹§é–VĞı³ÀãUïƒÅ+o|=eo[ÃCÍY[+ræÍn[bè;ßkZ¦·ºµ»çÂ_Ú7Äàš_±§Ä+˜µ/‹?¾+şÎ³„>xW]×on|Eñ£ö€ø‰ğsÃ—ú=†¹âÃ¨êíg5ÌçÄŠ4=RëÂ¿|7ãïˆº´Wv~ÔIúÓöløÀ_†VşÔµçñ¿ÄOëzÇÄo?.lÖÇPø£ñÆrÅã\Zy·¦iR]Goáÿ x\]İXøá¶àÏ‡Z©áß	höğ~ø7ş
+ïÿ ÍÒ¾4İ|}ø½ñŠëá§Âß…~¸økûxLıœh«ß	höC¥øÓö†´ƒÁ?uoh×nü3ƒşX[Ü}§Á¿ ¼¡Ïe†¯>/|AğÄ_ÒucRZJ.­*”ÔãÍR‚œš<ÉsGÍ]±+¹ª5èÖt¥ÉQR©
+œí~Y¨IòJÚòÊÎİŠ(¬Í‚Š( Š( Šüûı¦à©?°ïìñ‹Nøñ÷âß‰<1ñ‹Uøi¢üa±ğ/…~~Ğ¿õ9>øƒÅŞ#ğ“âÉn~|*ñî—icsã
+kZÁw¡i{/líâÖô9u”5¯ø8«şñá½R}Ä_µv» k¶²ÅÎƒ­~ËŸ¶—®[I<İB'Ñ¯¾ Á©B²ÛÛ\K’Z¬nJUÆÆ‘£Vi8R©$öq„¤šMhôõ2zÛŒëRƒ[©Ô„Zºººm5u¯¦§íø{ÿ ÿ Áÿ èï5OüF/Úÿ ÿ œñÿ üŸşóTÿ Äbı¯ÿ ùÁU}_ÿ >+à©ÿ ò$}o	ÿ A8üOÿ ’?p¨¯Ãßøˆÿ şÏÿ Gyªâ1~×ÿ üà¨ÿ ˆÿ àŒÿ ôwš§ş#íÿ Î
+«â?çÅoü?şD>·„ÿ  œ?ş§ÿ É¸TWáïüDÿ gÿ £¼Õ?ñ¿kÿ şpTÄGÿ ğFú;ÍSÿ ‹ö¿ÿ çGÕñóâ·ş
+Ÿÿ "[ÂĞNÿ Sÿ äÔ_Ú[öiøUûY|*Ô>|_Óõ»Ük~ñf‹­xOÄºÏ‚üqàŸx/Yµñƒ|uà_xvêË[ğ¿‹|/­Ù[jV«§Ü®vÏaî•{auñ§ÿ lı¼Sû<şĞß³·ÄµøÅñ–Ãö¬ñ'Ã?|}ø¹ñ—âÆ½ñ/ã¿Ä=sàä¾o†S_üFñLWóiÖ>´ğ­“ èº&—¦èšn“}®XÚiĞÅ­_ù¹ß?à¹ğLïÚÄşø!ñ¯âoÅoiz_öŞ§¢øö>ı´¼K¨iÚ?ö†“ı©}o¦~ÏWi`5-SO²7Sùp‹‹¸P¸-Ç´Cÿ ;ı’n#Ò%·ºı¤§_Ó­µmáı„ÿ n©F­¦ŞÚÁyk{§ìıœİÛÏosÇ$;Ã4‚/õ¡|^uâğŞaW)â.6á‡5¡N•jÙfuÄ™6W˜Q£^œªĞ«WÆĞÄÓ§Z”'R”çMF¥8ÊprŒ[]´hÖÄÓUpôª×¤ÛJ¥r«M¸»I)ÁJ-§£Iİ=èı„f¯ş×÷?·…¼ı‡ñæëöqÑ¿e‡Ôtû¿#ÃPü&ğÿ ‰ì<Q¤ÙÚxlAö[-nÖ]#HÑWYµ–[ÃzN£<&ŞÙxéÿ ‚]|	‡öÑñwíé¤üNı¨¼5ñÛÇú·ÃëÏCá_ş/ğçÃŸh ±µğÃÏ|>Ò®‡¬ü5²µ±]ø2ù&Òµ9ou;ûô¸Ôõ+Ëéº‹Oø)ŸìŸ}=õ½¤ß´¤òé·ñéwŞ_ì%ûuíµuÉ¼5œ“ÙÀCç¾»mq¦*,ŒMÍ¼ãîC#­eÿ ‚Ÿ~É“,sşÓ®¿eo¨hkìûxM.±iu¢êş"¶“K‚/Ù±æ¿{AÕïá‚Ö9n$ŠÆUHŒ¦8ßÊÿ ˆ»áEæ¿â'øyzÿ ]xnğ÷=¯¾¿´ïİşó[{ÿ Ã©¯Ô±Ÿô	Šÿ Âz¿üúE~NüBÿ ‚ÜÁ9şéI®üXøñçáv‰&µ†ãÖ>#şÂ?·¿´¹<Eq¥r;ÿ ~ÌºU¬šÌÚ(m^--%7ÒiŠ×ËµS(ó-ş%ÿ ‚?x“YÒ|;áïÚ£Äšæ¿¯êv.‡¢é?²¿í¨jºÆ±ªİEc¦ize…¯ìı-Õî¡¨^Ï¥¥´ROss4pÃÈê§ìòÜÛ*Îrçœe_šå	U“Í2Ün—(Ğ\ÕÛÇajÕÃ%F>õVêÚšÖvGZ£SØÖœ)VÓ÷Ud©Ô÷¾rmKŞé¦½Úú+óõà§Ÿ²C½Ú-ßí"ZÃQ³ÒnÏü0§íÒOPñ,¾°±w?³€Csyâ›{
+Ö%fiõ{ˆ#`”£àÿ ‚›şÉ·)¢¼~ÒÒ¯ˆà³¹ĞvşÂ·fuxuXñ“éêfğ×&çEĞ5B$ˆ4Ÿp6ùQ¾1ø»á:RoÄÿ ƒjmñ¯¥©ª­I¼ÎÑj“Uvµ6¦ı×s·êXÏúÅá=_ş@ûş¿%?iï|Fÿ ‚{xoö…øğw@—Ä?
+>3øSâ¯‹¼áh,[P²ø3ûrëşÖu[C¥¢´Qü&ı­>('IÕ,áHağßí)â5!Õ!øû®ê
+õ×ÿ ‚¥şÇqÚê—Òj¿´\VzüÚ^³q/ì/ûsÇ—©[Ú[_Ïc~ïû8¨µ¹†ÆòÉa›cÇjÏ;34~oñ[ş
+}ÿ õ×¼!ã‡¿¡ı ïüâ/ë©ñIñüÛöü>¾øoªøoYºñçˆu+¯Ù…tH¼*şÓõë½WU¹¾‹O³Ó´íJæâîİlgxz°ş(xi‹«8O8Z?äªËøkİ§O0”å­jKDÿ ‹Oùãy–å<6")nåF¤R¶÷n)#óÏã?Ç/	~ÉgßÚàÿ ko>=øíğ?ÆpxãÍíV>9|øûñîóöjø±«èøû9|MøÕ­\¤~ñ_†4?‰¨üøCá}3Àz²è¿ìµ]+BÕüAàOÜ¼¯ë¾øÓàÏÙ[áÆ‹>0ğWÇ†ğNïˆøËÆÿ ~(|Z×âñ¿ãÚ“ãwí«iş?ñOµ¿xfßãßìİû5k:,Ú?ƒõ=ÃPkzÖ“âOé!ÕõVÕşgı‡ÿ à©ßğH_†¾4ñŞ‹ˆ|1âo‰zÜƒá§ícàÿ Ø£ã•ïÅÿ Ú+àï‰/4[K;¿‰~*ğ¿ìò~"k_üâ=cJøuñW_ÖşÑ§üQÔåğWÄËmR}â½á/ıİà?ø(—üá¬òŞ|2ğüŸ¯mµ­sÄIàoø'íCá-F?kÖ1[xŸ[	 şÌZ}áÖµ}>(,¼C©¢›ëØ#†ËS@±Ã_¡}Kÿ @˜ŸüW²ÉÚQ~=š<¿íŸíØ=U×ûMUÜn½ı¹£(úÅ­Ó>“ı–nş&[~Öÿ ·ï…> |[ñgÄı?Cñ/ÀmgÁ–äZv—áÏ‡ºŒ¼	â-u|àéCe¤èºdMgms¨^Ëªx—Ä·öÒë~$ÖõÛ”[_Ğzü°¸ÿ ‚±Á3¼¦ø“âÃüO½ĞÓ^¶ğ¥ïŒ<Seû1~ÑøXµ’´ÏOâxì>
+ßGmkÚµ´£Mµ»H"û4o­ÿ eoÛövıµşk¿f\üDğ7‡<mªü9Öõ{¿|BğÎŸã=Gğş¿©èÒè_ü)àï¹·Ò<S Şøt©4»…¿X­¯fŞî(&¦J<õpõéAË•N¥*‹•¹¹y¥¹¹uµïmmcJX¼%yû:8¬=jŠ<î«S©5òóòÂN\¼Şï5­}/séŠ(¢°:Š( ó“ÿ ‚CÁEõ­;öwø‰ÿ şÓ¼ã;MSÃÿ ?lŸŠ>ø›¢ü{ı¦ìmïâ—Çx:Û|1øãİ7CĞu;W]÷Â7>Ó­Úzÿ Ä:î‘¥é7ñw‹|EâÏÅŸÙqHğ·Ü–_‰WÌ‡#æ	àïÀÇF%ŠEÁ »†T©?­~
+ÿ ‚;ÿ Á_>x6ûÃ>ÿ ‚\KwãûoxŸO¾øû¡şŞ³Ÿ‡fñ—„õ/Š^1ñ·†|97€µÚ|1b–Ú·‹¬_K¼ºĞ-¼P.m-²,n¯®íšü0ÿ ‚&Án~éZ¾Œ?à›Ú¦´uzo	íkûéÜèúİ˜·ÿ …é¨¢´¼±•b¼Fn`–ŞYmlå‘­Óî2Ã'ËêáêNº¥/cşÓ/gZQU
+qQ\ªnRö¯3„í4~oÄ¹^šáñTiáh*©a!íhFNšÅJr“ætãû%AET¨ç+KİMHùâŠûOşÿ ¼ÿ ¤bj¿ø˜¿±‡ÿ >j£uÿ ¡ÿ ‚ÔØÜYZ^ÿ Á5g³ºÔåx4Ûk¯ÛCö)·¸Ô&U¤†Ê~4¤—rÆ¬¬ñÀ²:«)`¾ÃıiÈèaü'Åòƒà?Ô'ÿ ¡Tÿ ğ«ÿ Í>Ÿf|uE}Tÿ ğLø,4r^Å'ü×K];ö„oûrşÃK%‡—s“ıµãˆk]—“ChşxmÌ±Àq,Š‡£¶ÿ ‚KÁlï-íï,ÿ à™—÷V—PÅskumûe~Å³ÛÜÛÎ‹,óÅñâš¢e’)cfDetb¤­9ı#ÿ „ø¯şPêOÿ ĞªøUÿ æŸ?Ï³>2¢¾Óÿ ‡GÁo?éš¯ş&/ìaÿ ÏššßğIø-ÒŒ·üTPYTı±¿c ;EÉøÌçvUQÕ˜…$
+?Öœ‡ş†ÿ Â|Wÿ (õ'‰ÿ èU?ü*Àÿ óOŸçÙŸe|4øñá×ìõá/xCÄß¶^áÿ Ÿ¼ãoÜ|øgğŸÆ±–‡sñâÄé<Y{ûrk7ğ‡ˆ>)>ˆ'Ó§¿×´ÿ „w»ş|,MÆ¶ú»«K«^X±øåûHÜø—öKøewãŸø+D6ÿ ¶oƒ.¾ øïG¼øû,i¿´‹µ-áV£ã©ïÿ àœÓ†ÖÒ>ézÊÙjß´‹Oaâß|3»ğTº…•Ş¿®,ú>ıŒà¡Z‡‡¾ X~Ñ?ğBÏ¾i×ğ_ˆnà¥¿²/ƒ4øSÂŸõÿ ˆš‚üeğÃAø›ÿ Å]ÀÚî¿¯)Ñ~'i¾;³‰µ=^ÖòÚ=*úïI}»ø'oí#m¦x³L‹ş Öc>-½Ñï†«üsös_x´=CPÔìtÿ ‚¾'oŠâ?€¾iuKİ;Pğ×ÁWÀÚ³á© ğ–µ§ê>±±Ñíÿ ‡x¿2ÀÏŠx’¤>Šœ_Å1}›N<I‚À}å…ÏÔñµšÎ°òâòœòTs4Ö.œ³Œ·/Í*§Áa±ÒŒ?¢2Z¡”eXzÙ¥-Zv
+\<ÿ ´œ°õ)aéFt[ÃàªÑn”ÓèÔ©M¸Ş’´ŸGû`şÖcáíñÖ×âWí²<Cû6~Ò“şÍ~ÕüQğ3à]¿ìƒá?i¿¼ğöOÿ ÁH"¶øgÄ?ö¾³ÿ „£R°ø©7Â¥OxsÆš¯ÃODºÓü?u{z=ş×Æß´$ßmÿ gñü¹|)â?†¾øÓ©è7¿¿d‹ÛºwS¼ø£¥Üê&bøS¡~ÊEá?Mñ…¾µ,4O‰Ğô±¦Ùx²úß]çfıŒ~7x#Åÿ /õø6ÓÃ>Ö|<Úfğÿ Â:çü;ö?·ğ¯Ä_h&ÿ R³Õ|kğÇXø‰ÿ gÇï‰kq6±©øßâg†|}ñW¾¶Òõmo\¿ºĞôk‹M'ö5øá§øÇ>Ğàß=WOKhmâßé?ğZÙîˆ¾×t[nËLğT?-~8Gñáç†£Ò|i«gáf—âmÂZ‡ö²ÜßøræâKÛOœY†ş×WıÓ¾ŒzŞË§¦÷²²ôG¦â¿èw‡û³-ªÿ ™wGª·]OÏOÚÛâ_ˆ~.|JğÇ<S«Ë­kzçÁ‚—šåŞ“&ƒªNóá·‡µnèrÚXÿ aø²/^êßğ˜hVÖ–šNâ–Ö4OYişÓô:Óè_ØcÄ<±ğ_<à][ö…Ó[â¿í	ğáÏŠ-ÿ dáïˆÿ iı[Â­ğ/öÓø6ŸğNÇâ“¬xz|2ğ–·ã=W\·‰t¿„Z/Ä‹›»{ï$½ÿ °üãâW<3}áø%–Ÿğ»áıÏ‡¼5ğïà_ÂëÛ§ö¿³Ñ¼'àÏ
+yÖŞğ…í¿Å}	¼RñÛØkş,¾»‡O¹Öo¾×«ëÚåŞ¥zÚ–­qÚ~Í¿°¿ü6ÃÂ>üGÿ ‚FMûEü"ñ¾¯á˜µïxCş
++ûø/RğÅŸ…—º³h!Ó|{à¿‹×^2ğŒ¼-¦ø¿Å%ı¯‡uÿ ê7ºŠµ¿ø‡íz½wk_Õ¹ö{“ÏÂ
+x(pV;7¯Èbü2¡…áYfjT–]9ğï&e`øëYW$©UK‰J§ƒŸö~e‹¦°µ+~7–ğösC§šÕ£*X™æU–`ëEÇÙW†*4«û:s7’n¤Õı²Œ—=(IJî´ÚŸö³>øÍñïÇÿ ·bkŸ³Ÿí%qû>xQñÀÏ€ö¿²Ÿ†¼kñƒÃ?-ü?ÿ 0Tøkíÿ jTÓu«Ø~(Şü	à­ÿ Tømâ¯ßØÙêWš»zÅÄÚ‰~øŞ(ÿ ‚ĞüTğoƒş*ëZ.§ğ'öH±ıµ®ïõ]âõÕî¡ğò?‡ü5ğÏìÚ—~Ğcø…mâÉ¬<wáÍu<#£è°éöŞ3ÕàÖlØ~Á_µ™¯|9ñŸÿ Î[…öÚD:”à§_²½ß„¼Aw¡k:Ïˆ´Ÿ|XğEÏÄ6ğÇ?ZëúäšÅç¾2h~6ñv¹¦YM¬kW8°&d?ğO?ÚbßÃ~"ğÅ¿ü]âÛkokºˆ$Öâÿ ‚¸|oønAâMHğÄSñe|yğ÷ÂZuŸ‹¼Adş
+ğ/ˆ¼7áRÒê[}OE+‹eÒ¿”Şc„V·Ğ×e¿Ã—ıÕ¯dş/#ºí}¿KşÇdÿ æwC¦ñÎzj¿æ]Ñş:£É|GûbşÔşø#ñ/öœ?n[ü+ñ†şiÆ»û;üOØzÏN¾ğ?ÃeºĞ~?èÖÿ ãø®ŸµıÎ¿âM[MÔ†âo†ö?´^§àï‡ĞÜYø!îô;~öññŒî¼âßÙËâÇím¯x3Ã*øñ*ËÂğQ‡¿	4OÚ)u‰zOí)¦jZß„ŞÒşëîßáÅ­§Ã+¨E×‹l¼e§|aÒ¼K7öM§… ‡êƒû~Ò/âø‚ø6.Öé|;á/Ápx[Pÿ ‚™şÉúŸÃcLÑü#7tí_Æ¿o¼w/ÃŸˆ~9µğÔğÛ?Äø_^ø¨èÚ?ˆo<Jş"±Òu]Å~0ÿ Á<ÿ àªï€ãø}ğş­ãƒV»âû|NÔ<]ÿ )ı—¾;x«â&©áóBøwmªxëâWÅíCÇPèŸm<IãÁá§‰[Âúe×üQ«Øè–š·ˆµ{™şçÃLÏ.dSÄ}¸§ÃêP­‹”ø¿6Àx°BYv3ß¬ø3ÄŞ$âDñm,¾—önMŒ“­‹¤±>ÃõœMâ¬.+f8le^.­:Q£‡ ó
+U*IbhÉ¨ÔÅáp¸x¨ÁJru+ÃÜŒ¹Tæã	~'èŸ³·†|B÷ñxGÀzûG¤ØWU´ğ×ŒôÛ#Iû}†”5+ı7Á×ö¶–\z©§iés-¬vÑßjv–‘0¹¿Š9¹~Ì·º÷Œ-~ø{ÁŸ.n²¥ñ¯-u¯Š÷ñXü7²Ôî´–ºHgÕeÃÅš¶Ÿ}¢N{Akg£iş'¹ûE«i§,Ÿ´ÿ àœ_ğZ„Ú¯Œõ{Ïø%ïŒ"Öµ_	èÑxÄºímÿ ÷×fğ7Ä|TøkñsÀŞ/Ô¼!ñ#ÇŞ,ğotü6³±ñ„5m>Æ][HÔîÿ ²|Aáİf?Y³ö~Ä¿ğX]!ü_u­Á->*xŸÅÿ 5±ñŸâ¿Å7ı­?à™º&­­şÕ>ø—ğ÷âoÂo‰ºÂûo_|0Ò>xRøKà="óà¥õ†­ ø»BOXêº´-­íÿ }âN7Æáqõğ¹.G‚ÌpJ®0¯ı›V/ê“¡F®3ë¼UÕxz¾Ú‚ÀS¥GˆåQ¡(©Ã¿>Éø70–#2Ìs<.5Õœ^8ˆV§NÜ´ê»U”$Òj®µ%Ê+šEQŸó…ûOü¼ø!¡hæ'Åš=¥â/ˆ^´Öeñ/üâİ?Ãÿ ¾ >¥‡¦ñ¡&®iv×¶Ú%ôsZ[3[Ç.—;-¿ÚaWÿ `Zÿ 4ˆ?ğOø,‡íùğÓL˜şÃ~'ñ_t¿ÚÃöÀÔ¾9ürÔ~>~ÁşÑ5ÿ ‰úVŸìƒsá}àç|oà3Áš'Â­?ào‡<5¯ßhÏã¼Y¬i>%ñ_†uM{IÕt8çÿ Kzóêæ¸Œß…Åc0Ô0xµ[1¥S‡£,=(Ñ¡«‡À×U¯*k‚£‡Å¸J¬¥V”gSR¥°Èò¹å2ÆálF&5	PÄâeÏVª•9N¤e+ß÷5g*Jé7FIZI²Š(®Sß
+(¢€
+(¢€?‰/ø-oí¹7ìÿ Ôğ_Æğf½ã½'ÅğJ¯„_|A¢øwâïÄÿ ƒZ¥–‡ñOöÚøÏá½KÄÖ$øWâëwš·†í&›QĞ´ëëøìàÖ–Ç\Óothşñ6‹ø—ÿ Lñİÿ Äïø+©ãÛÓ«$~"øài4û=S]øâÓí4¯xÓ@–ßK½øªjúÌZ\ú–“¨j1Úi÷ŸØqİß^IcsMwŸècş•ÿ Üı¶?iø)_ÃßÚWàgìí­ğcNıŠ>|¼´´÷ÃÙÚëÂ<ûJ|Uø¹kªGw¯üWøqãK©´½'[ğä–WJO£Í&±rMìz–’©á7ˆÿ à‹Ÿğ\Ï|WĞş)j?ğN¯ÜM¡èë¡A¢ŞşØ±Î¢~ÅÈÍ³uñáç…ëÅ~bYµŒÊæ;™ŞèM9ér\N[„©„¯^§³¯
+´”ß%I(B©Õ©9¸İkOØ¨Fœ›Œî¢ş/âq¥Ãa©{\<è×tâêR‹©R¦
+4à¥f­Yâ%Ru'¥(k%ğ|ÓE}§ÿ ÿ ‚ŞÒ15_üL_ØÃÿ Ÿ5ğèïø-çı#Uÿ ÄÅıŒ?ùóWèëNCÿ Cÿ á>+ÿ ””©<Oÿ B©ÿ áVÿ š|ÿ >Ìø²ŠûOşÿ ¼ÿ ¤bj¿ø˜¿±‡ÿ >j?áÑßğ[ÏúF&«ÿ ‰‹ûóæ£ıiÈèaü'Åò€ÿ RxŸş…Sÿ Â¬ÿ 4ùş}™ñeöŸü:;şyÿ HÄÕñ1cş|ÔÃ£¿à·ŸôŒMWÿ ö0ÿ çÍGúÓÿ ĞÂ?øOŠÿ åş¤ñ?ı
+§ÿ …Xşióüû3±ı„u?YÍñ'Hğ÷Ç»9üi¨|2ğg‰SöVğÿ ƒ¼UûK]xWTÖ5ëÛØ~è_t½kÀâäÔt½&msWñV›-‡¾GãınÖæÃR³³¾ƒëû/ÚöK_Š>-¹ñ§üŒŸÙsÄö^ĞnuÏ€ÿ ³¼
+<=¥Züdñï„µ¿à¨§Kør ¹ñ”Ñ,¿á-Ôş†°Ò>Çá¿ˆö—QëŞ ŸÄZ‡’şÏ_ğO¿ø,7Ã3âß€ş.Á|Gñ‹àçÆ_	è:'‹şé¿·×ì}ğÛP›^ğw4ø/Åw4Šw>0ğö¥áËÍ3R†ÊãÂº¦ƒ{æk&âæòîÚÑ´ËÏ~±ı‚¿j+Ÿ†Wiÿ Ò_Í/ÂŸ²6‰ÿ ğT¯ÙŠkOaâ«ÿ ÛİücÒî~$]i¿ïWÅú¦³­%çÆ»_ˆ7nİi­%Æ“d–7¿É^/fùu~4ÅW¡ôyâo!,_ËÅYFÁyákòÑQx%.=ñ…xTÀÊ<“Ur¸áUâğµëE·Û8#/Åe¼?‡Âcñ”òÜD+â¥,-G¨ÔjU”£5<‡jpkş^©«8Î
+É¾Óãgíuâÿ ÙWá“øßş
+êÚOí‡àÛßˆş:ÒïşşÊºíâ©´…š©ÿ ößá”Ğ>iÚÉÑ¯ş0éäÓ|Qáß ßxYZj>"Õíîü·Rı³?kÍ/àÇíûCil{ŸşÌß´Lÿ ³uO|ø/ìcái>ğ'gğ§üvßGøwoñ?Oı±4ûë¶¦øTaøáÿ ˆZ¯ÂË‹+ÛŞ_\yş	ÙûGC§ø·N‹şŸÖÀñn¡¤êSğUïÙÑ|Gàs¢^j–ZoÁŸŸŠ2xà7‡çMFûIÔ¼5ğkTğO‡õ_ŞÁá-gMÕ|/¢iúDº¶¿°í)c­x\¶ÿ ƒclÙşin“¦h7_ğRÿ Ù6óÀ¾'—G]Eì|KñKáÕçî|	ñ‹Çï{.©¨|Hø³áïøûSÕ²õM[Äz–¥áñ?/Yµ¡§¯7—ı¬µ¿O[ß]®´uÿ …º~Îs­ÒOşeİRIù+ûgøËâ.ŸğsÇ?<Y©~Ü	¥Ùø»ö[ñö¦Á@¾ü'ğ7ÆÉ&ø¡¤~×ñøÒO	/Á_h¼øEÏÂ‡qøMÔãøGÅŞ.²¼[-_·‚óá¯Øåï‡íkû1Ã¦Ëiåÿ Çß„ZLo¨<Ñií³ãİJ¹Šşkb. ²Úòh.ç´hï ·’Im$Šá"‘~ùø­ÿ øÿ ‚ ê?µ/‡?³ßü'ÇŸ`ñWŠ¼+¯x÷\ñoüÓöeøé®ø³Iğ&—â;xPkß>0êŞ)Ğ<5á;ßøƒVÑ¼9¢ø’ÛÃPßkz•Ìº$×ò%úøOÂø&ŸükáÄï‡ÿ ü/ÿ Î×lüCğóÆ>ñqkûcşÄép—ŞÕmu8V6¾ø³¨Ù)¶0‘y§ßÚ•‘–âÎêğ?õo†9îOGÃ¿«Vàœw‡•*¼ãş0ŒÏ	Â°ÆÓö²«êÃƒ3®"áeı§üX{<î«p«¯,5_iNñgg8î*¥˜`éK„¦òûã)ÖŒ"ı„¢êrC<6%û=½ê0¼“äæŠSAY|xı¦ïüYûü<ÿ „ëş
+²úoí±àüHø§Üüı—¬¾8xÂo|0Ñ¼i¯ÿ Ä–†–ŞÒ¾é~#Öì5ŒZÆy,5ıàî©àûÏÙZë·ºÁ¬ı/öªı¬lş|døÕã¿Ûûgörı¥GìûàıKÅ?şCû&øcáÕ¯Æ/
+|9“Cÿ ‚•E§ü9‹â%¿íagáıwXï~…ğ'‡µKáoŠ4ËË=*ûPÔÛÑ—ş	×ûJGkã[XàÚNãW²ÅôğUOÙÅu ZiÚ½ö³i¤|Ö×â’êÿ  ¼:ÓİÅ§j>ø%{àë^±²ğ~¯¦ŞøNËNÑl7ôïØ7ö Òõÿ ‡~!´ÿ ƒf!Y¾Xi:?üÏöR¾ğwˆ¦Ñu­S^°ñÅ^üB›Á<i¯«O¬İøçãƒãŸëµ½Ş«®ÜÍ§é3iÊŸÚ5ªúñÇM²ï£-÷_õyºoò¾çìN+[çT:ßLİßKl²÷{­=4zZøûö“â_„~ Üø›şLº'Ä¯øGâ¯¢jÿ dm3öØ¹Õõ=â½Ö¡{ğ.æ†Ö¿ôÙ©$ğ–•Ä=§ü/âˆ< éPikãN×ZÌğí-ûBk§Æ_øÇöíI­>#h¿³¼ú¯Œ>üğŸì<º^¯à¿é×ZwÅ¹´ éŸô¿ÚİüSªË¤ëZ¦-¿Â›Ú6[?‡Éà8ï<=Mµÿ ‚w~Óv~ñ„íÿ àÛOGkâMs@×ç×üËà=Ç´ü5m®YiO‚>%Oñu¾ øÂ–Ö^,ñ=Çƒ|â_xSV¶Ô¦‡VÑî’h¹7ìYûvxròËÆ¿àİıkáGÄßøVÚÇá^»¤ÁN¿e]GÀñÿ ‡ü'‚<	ñrïàİïÄ?øUş/ø¡àûeÒµˆŞ%ğÅ÷Ä+ıcÃÚgˆgñd^([-wGíËsö\ŸÑŒòø¼v<Â¾_ônT2ø¼D/¬ğ^/â±ªî½W‚Ââ±j“ÃaëÖä§,1æÃâsŠSœ¨ÕQ„#›)ÎN›J1u04éóMÚ1u*BKpŠæ_Í¯‹şxÅ\Üi¾Ò<9âÆ”^i~'Ğl?²5H5xÑÒŞ{ËM2÷Q·d{;ûw»{‹‰á¶º´¸0]AÑh¿³¼÷ö^$MkáÏÅ]Ä¿î'Ò>,ønïÄ?’óá–¿§êV:5Î™â³wªZ6“×Z®ƒ>‘w¨Eh—Ú‰|6Ì–×úšéÑ~YÁ%¿à·–w–—ğìVO²İ[ÜùğØÿ ±‚yD©.Íÿ ğ¹ní»wmm¹ÎÓŒ°µÿ Ø?ş
+ö|{ñâ'†?à–ŸÒîOàÏÙÏÃZ‡íCÿ »ğü_´ıoâe‡ÄÏËñÆŞ×4|~ºÓõ7ñ%¯õÛhúÎ•iâ+³âİSÆúºC®CıÄ\]GË¿±0XLÆ&25Ï-ÄT´XÌ)©Wö˜xàŸÕªbç,MJ8ˆ4•Y)<$pØ¯ÅòÎëà±ĞÍq®BythâéU•VéVu)Z‡NxaÔaR¥I¸N
+U¦¿¼Gû"^ø{E¼Ôµ|HµÂÏ^¹×4Ù<Iñz-_Â0èSCkuuâË+Z# Û´÷y^²ÆÀ0”ÄÛQ¿°Ïø4Æêêûş	™ãkÛÛ›‹ËÛÏÚ\º»¼»š[›«»«Ù×öi–âææâfy®.'•ŞY¦•ŞYdv’FgbOãÅßÙûş
+óâß‹ğ>ëş	Ïñ	t/ü1ı´¿h_Ùßöu¿ı£?à›šv£ğóâÆøÀß~&ëß´ƒ¯4¯üOğ‡îÿ kiøkã-wÃş#ûG||/¼_Ã}kVÑ·ü¯ûşÒß°×ì­|!ı«>·Â_‰ú¯Ç-oÆ0ø:_|?ñÍÌ_„ß¼	i¨Ük¼WãO
+©k×.,í!×¦¿M6Sj6¶7gËÓâ<Ç>Ë©¼Ï,Ãe•é¬%gK‡–÷õ¨ÔúÖ¥âqN«ÀTŒaT*{ê»Ty£NU*}–OÃóÉs®8Ì^>…\"Š­ŠŸ;§V5R”`Û¼UXÆqåVi&ß*Qıä¢Š+˜ú ¢Š(óoã/ìÛñ¯Pø¹ñCÄ£ğ×ü+ísA¼ı£ü+¦êçØ5Cöáğ§Â?üğFŸ­ÛËa=ŸÃ+ß§Âˆö×şV£qáß‹?
+-üSºÜêó´¿[~ÊßğQçÕ!ñ-ï‹.?±ôox£FF‹âGÅmgöñÀÿ Â¤øºûöŸÖ~#xw^ŒúŒ<qw×í{,>Ñ¯¾iÿ ¢ğ~·¢xe|è ÆÍwàOü#^Ñ¼?ğêïÇ8·[ü&ñ>*hŸdğü²øNËödıŸ~üEğÇ‡n4	4OA¨^|`ğ—ÆŸˆ·²XøkÂº)¾ñ.•âÍwÄÚÕ†½;ö¹ı•~ |@øƒàü-ğ=¯ˆoô‡şğVƒâx›Á8ğü×^ø—Š Òş=é_¼9â_‰v¾Ò­ŞÛÆgÄïÙ£Çşı¡üCâëBÛÅZÄ­¤ø^ÒQh Æÿ _ğN/øN|CñûÀß>x2~ß?¾6işøiyªEğOÂ¿³ßÁOxÙ/4Ã–‘¬½ÇÄÿ xW—ÁZåşŸ­İˆ|Aqm%ÕÚN=Wâ¿ìÿ âo‚_	ÿ e‚´Ÿ>8ğm‡í5ñ^øŸ¤ü%ñÔ?|K¬øWÇ
+jÿ ŠÄz¯‹~…^ø}àH>7ø—Á÷F‹awàZ][x7Áú[Ë}.¥ê§tPâ.‹û:ÁHüGâ3Kø«ñ'[M
+ûÂß
+|3ñ{Ä¿>7|Ağl^/¾ğ_í-û&êšßˆ~j~ø™£¿†Å¿³¯ƒ¿hûß|=ø#û/xßYñ´Ş¿¼ø¹uw£|DÓıÏöÖıŸj¯‹^8Òî¾øŠ÷H}/ƒz×ÂOê?nl¾|6ñÏüGñ+Vñˆş+|*½»½ƒâµåíö£ğwYğ½ÓhšıĞ·ğn»`—{KÈ>.ş£Ñ@zOìCûZèóè?l¢ñhñîƒá?ŒŞÑ4ëÏ?ïu?	é?>#şÅ%ñ´ú^í+¦®«âj^ıª¼m®kö‡ğ×Š<Usâ?Ş\|Cøos€ü	ğ»«Õg_ø(‹>
+ŞüñÎ©®ø†ãÅz/Ä´×<CÇİWGÒí|%{û~Ğÿ üğ»SÖá×ï>"jÚõçÆ[à·Äg]š]jÎòCsñÄ~7Ö¾"èú•½ÿ îMğíeğ‹ÆŸ<ğƒÃŸ>k¾)Ò¼iğ«ÄËâOë¿îlü1§ü:ñïü`ŞøÑâÍâÏŠ§„u	4¿íıbšµïÄø«ÁZv—qã}D×µ-fÿ Ì<#ğ»ã¼ú÷íYñşÃÀ¿ş+øûCÒ>üŠşÿ án¥ğ‚ËÁ~ñÏ®üâïÚøbûPño‹¼Yo­|FñÆˆi¬húm«X}—á—€´ø5í;ZñÏÄÓÚ(òcQı¾2ü)øõğëÄß³–³m xcáÿ ìÕğÃBñ/‹¯şkZ“à‡¿>"ø·ö™¶ø¯e®xfïâF·ãoñ¥ìşñ¿ÂËİ7Rñ'ÅÍv=_â}Æ‰áïèw÷İwüwöaø‘û8h~%´ñç†æğÕ¬Ÿ
+g_†Z]»¬øXñ:j¿ôé"³Ñî¾YÙøsSø/¦'ˆ´[/ƒ~#ñûj?´V»§§ˆÿ átjO‡‚tí7ôæŠ (¢Š (¢Š (¢Š şneë¯|^ø‹û_üÖüuñûBøğGâGí¹ñ÷Áÿ ¿fŸ‰–¿~-~Ğ7ñÿ üÿ ş
+áo^é~=Ò|kàêoÃ-7á_€¼9¦øV/x'Á¿ğ“ü]Š÷â;^­çÃ»Ël¸¿i¯‹?ş~Öş8ğïíûOh~!ÿ ‚xşÆ4ø³ğîÃâ
+|7ğ|iûA|?øõûyø\Ğ¿i|,Ô<Yğóã=Ÿ…­¿dÏ‡
+õ‹;-ZãÂ~5‡Ä*ñÍ‰áø»A¼ğßİ¿²?ì×ğö‰ø%ñ/?|ñAüÿ ÿ ‚ßx>ûÅş°Õ5o
+\ë·—íi­·†õ©"]_C‹_²µ¶°ñ¶™{km¯éğEa¬C{f‹ ûZïö3ı’ïl~iS~ÍßSIø/vÿ 
+´›O‡>ÓôŸÙE¬[ø’=3Ãúe†›mai£¯‰¬ì|SıŒmßJ>*Óôï5™×tû-B Ï¿Œ7Ö|Q}ñâ?ˆş:~Ñ_„üIûCüZø;û7~Ì¿³–¹wá¿‹¿|uğ[Ã¾øUi¤èŞ“qw¬øS@ğoÆÿ ‡Ÿµ‹¼uy,ø}¨ø7Xğ~7x†Ëá—ÃW´×T>X|NÒ¾|&Ó>6ëšG‰ş3i¿ü	añsÄš¥¾Ÿ¡x‡âuŸ…´«kš-…¥ie¤jŞ*V¿Óm-tû{k;ˆa†ÎÖ4XÊ~"~Å²OÅİÁ^ø§û;ü'ø‰£|9Íà{/xCLñ"øfãâ«c®øêïL›V†êâ+ßkze†³â‹Ö™îõİVÖ-GSšæñLÇè_xgÃşğ×‡¼á=ÃÃŞğ‡¤øgÃ:•o¦—¡øA°·ÒômM´ˆ­l4Í:ÖÚÊÎŞ0#‚Şâ@@ Ê(¢€
+(¢€>wı¦¼ãxFñOÃ=*Mwâ§Á¿øOãÃÍßUÓô;ÏŞøRê{|<Óõ}nîÇÃºV¥ñoá.¹ñáŸ¬x–êÛÃÚçáÖõk«;]9ïmÿ *ÿ iß?ğP¿øSw_şøoY×O¾øîëã7öŒ¾
+†ş5øßûGŸÇÇı*Å~ ë>ø‹ák-+ÅŞ6Óoü«h°èàÃ°x)<;ñ
+o~îQ@”m·üÃõïk~7ñ÷Â;Œ?.n¾è^ı˜ô3Ä?o<oâ+_„vß|c¯|fÓ|M&µáï‡—>Ÿâ—¼/ğºæÿ [‡SŸKñˆîôË1â>Ëà÷ÃïÚû_ı˜h7ö˜¸øâ?Š^?ø)ào	xWáÎ›ãÿ „¸¶×ö)øG¤|NµğGÄOèz…ƒ|WâÚ{TøÕa?|Iuâ'HÔì´¿xkHOÛè_Ú_¥´Pâ7„?añgÃØ<3ñö@øQ‹áßÚÓàï|¢ø×áÏìı¢øŠßáqá*ügÕ5‡Ÿş!üRøáFÕ¬üŸâÈşİxÛâÕÏ‡¦¿ÖşÚê–ö~#ñÇ§~Ç_°?‰~|bñ·Æ¯é¿ş]éŸ´·íuã‡šWÃo†Ú?‡>&x·á‡Å/‰?!øw¡|`øÅ¢ü@ñ¯Ä…~×ôox/áü ~ŸÀ~!Ğü o®M×>Á¨~µÑ@‹šN½ÿ ñ¯„¼Ysá»óÚëßüM¡ÿ oßß~ÊÕ¼=aáÿ ‰?µúïÃ¿	jÕu?ZxsÃŸ|1uáÏøŸá·ŒuNûÂş5Ò5mFÊ×ã-ŸıÓàæ‡ÿ  ‡öDÖ5¿Œ~"ñ-çí[â-_Ázß„tÙ> Áÿ Ÿ„4ßxi~%hÿ æÒ,Sá¼:ñÃããgğÿ ¼]â?[|DŸÃâ-wFğ…µÏÙ¿Kè Á~Î?ğPâFÖuˆŞğ-¶»ûPëŞÔnô/ÙSÅ¾0ÑeøåûI~Ù-Öõ¯xßOø§¥_x;âŠ¾xÃàRhz·Âoxÿ DğÎ³qoe45œŸt»ı~ÿ ‚”üÓ~xDøuãMá/Ã_†ßü/¨x~Ê²j·ÿ hoÙBÏ_“Ášîâ/	Mÿ ÄÙÚÓö£Õ¼A¥kú‡-ìu­El®ş"øãÅW
+Õ´ÿ İŠ(à_ÙûÃ§Ğş?ë´×‚¾$xÎoˆ>KË„¾&×şx‡ÃWz Ô>+éğ©¼#¡è,‡Âv¿ªø5|!iãOøJõ» k·~#Ñ%0¹/É¢ü	«~Ë_¡økâŸ…şÀZÏˆ¼#ãßÚ[â?ˆ|â­Mı†<=ñ7ö^ø-ğ·à•ö¿ğ·Áq|oğ¯Â‡ÿ <sã-Å>ømâO„:İğ¬ƒö†ø§£ê¿¥¸ğoÄ¿ßZ(ò¯ãÇì‹âŸë¿µÄ†ÿ ´O† Ö¼1á_„ş†Éğ¿Â_~9xÆ¾ü^ı®üWyâo"oü_ĞtX~|:°øÍtxwÅñ‹uOGğ¯ÅJú/•.c¯ÚKPñìÿ !ø#c¡h¿<yá{O…¦ÃÂ¿²—sá¿Ø~Ùq|Cñ&·ñÏáÇˆ<¡|ñÅ×ÁíÛXşÆšeó|G·ñˆ4ˆŞè~ğŒŸ¿ôPEPEPEPÀ5ÿ ”¦şÍ?ö`·ş´WüÚ¿(io|ûWíçâßÚ“MøKâ¿ÚÇáOÇ7Âÿ üWı­uÙŸâÁÏÙZ?‡~›à‡ÄØ÷Å÷>ñ…ÿ †<Iâ;ˆlu«{ß†OüÖ¼Y xÆÚÿ „í¼=ê÷å)¿³Oı˜íÃÿ ­ÿ ö¯¹uOøw[¼Ñµk@Ñu}CÃ—­©øzûTÒ¬uÍRxZİõêî	§Òï^xîÅà¡fˆÈQŠæ˜~Ğ:Ş§}ûS|KÔ5¯‡µNƒû]~Æz§†üâÿ ]Ëñ‹À?±7‰?eoÙwâßÇïÉàß;@‹Uøe¤|9ñ?í1ão‰‚´Ï7Ä_øÏÅú†—¤øûÀÖÉá­ˆüğç¿g¯ƒ?>1xgÀ_ğPˆWÁ?Ÿ|iñSãï…>x[ö->6øÙ®~Ğ¿mşè¦³á;Íoâ×Ço‰>.ø“à?ü:ğ†“â-G^ğÛøfOŒ—^ø7£ø'Ã/şõO
+x_\¸’ï[ğŞ¬]K£j^–çTÑôíBâ_ë*‹«èRMwm4£j«.¥¦3+åDPJa.ü'á[ıEu‹ïx~÷WG‚TÕ.ôm:çQI-v}šE¾šÙîUí¼¸ü‡†‡byev® :
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€
+(¢€??aÿ ÛöHøOà/~ø§ûRşÎ<q£şßŸğQù5ü@øİğÏÁ¾+ÒãÔÿ n¿ÚTÓdÔ|=â/éº½Šjeå¦£b×6q-İÕµÜKyâ‘¾Ìÿ ‡„şÀ¿ô|?²ş$·Áşmkè«ÿ †¿µKËGSğ‚µBòVîúÿ ÂºååÔïËÍsuqa$óÊç–’WgnäÕOøTß
+ÿ èš|?ÿ Â7ÃŸü­  ÿ ‡„şÀ¿ô|?²ş$·Áşmhÿ ‡„şÀ¿ô|?²ş$·Áşmkßÿ áS|+ÿ ¢iğÿ ÿ ßò¶øTß
+ÿ èš|?ÿ Â7ÃŸü­  ÿ ‡„şÀ¿ô|?²ş$·Áşmhÿ ‡„şÀ¿ô|?²ş$·Áşmkßÿ áS|+ÿ ¢iğÿ ÿ ßò¶øTß
+ÿ èš|?ÿ Â7ÃŸü­  ÿ ‡„şÀ¿ô|?²ş$·Áşmhÿ ‡„şÀ¿ô|?²ş$·Áşmkßÿ áS|+ÿ ¢iğÿ ÿ ßò¶øTß
+ÿ èš|?ÿ Â7ÃŸü­  ÿ ‡„şÀ¿ô|?²ş$·Áşmhÿ ‡„şÀ¿ô|?²ş$·Áşmkßÿ áS|+ÿ ¢iğÿ ÿ ßò¶øTß
+ÿ èš|?ÿ Â7ÃŸü­  ÿ ‡„şÀ¿ô|?²ş$·Áşmhÿ ‡„şÀ¿ô|?²ş$·Áşmkßÿ áS|+ÿ ¢iğÿ ÿ ßò¶øTß
+ÿ èš|?ÿ Â7ÃŸü­ Ï_ÚGş
+Ùû$üğïƒügà¿ß³ŸÇo¿´â†ğÓö”øE­|Iğ—õx/-ÆŞø}§xƒPÕ¾$\hÚäš8Õ¼3¢Ë°º$÷ú•œW)epmò´ø,ì‡â¿Ú->x_ãÀ»_…ÚÇŠ<ñëâ7ÇO|.ğÔî·oşğ?ÃmÆ7z~©ñ3Zš6¸ŸÆ·ºséÚ?–$Óµ+éü@í£'Kûw|5³ñ·À?ÙïáâxSàü?´¿Å‹Ï‡;øá_‡ş¹ñö‡à#À^,ñÇˆôÿ  êEkmáŸxÛÃcÃ¶ş-’ßS¸ğå¶¡q©iú|×ñ[´~Qğ»öKøkûşØ?ş|#Ó´«ïÙÛöğ/Ä]f÷à÷t8|qÿ 
+ãâÂ-ÂòIã‡Ş7ñåÿ ˆllüweªB¾+ğ¾¦º•„šÄÕ•Õ¹¹¶±Ó¾0Ì³Ê|IxjÓ\9G“à³Yû,Åáój‚ÂápşüòÜTñYtsjµéÔÆaŞ!,²n2ÄÔÀYp‡øYŒğ_‹Î²Ü=Oó>ñ‰x
+±üOÍ8G†*â%g¼V°±t0Üi‘á²3Ÿ‡ø³…áìÖ9<çÆøXÖ¡‘á8»í/øxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚûÓù4ğøxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚ ğøxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚ ğøxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚ ğøxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚ ğøxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚ ğøxOìÿ GÃû âK|ÿ æÖøxOìÿ GÃû âK|ÿ æÖ½ÿ ş7Â¿ú&Ÿÿ ğğçÿ +hÿ …Mğ¯ş‰§Ãÿ ü#|9ÿ ÊÚ üáğÿ íğã·ü3à|øßğƒã"øköı´‡ˆÂ¯‰^ø†4ª~Ñ_°Ó´|#­kJ:ˆ±½6"ûÈ7bÎëìşgÙæÙú½\^ğßáß‡µ¨üI xÁzˆ¡Òïô8uıÂÚ™­E¢ê·z]ş©£ÇªÙXÁ|š^¥}¡è··úzÎ-/.ô.æâ&ÓíÒ€
+(¢€
+(¢€?ÿÙ
+endstream
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 29 0 R
+/F2 30 0 R
+/F3 31 0 R
+/F4 32 0 R
+/F5 33 0 R
+/F6 34 0 R
+/F7 35 0 R
+>>
+/XObject <<
+/I1 36 0 R
+/I2 37 0 R
+/I3 38 0 R
+/I4 39 0 R
+>>
+>>
+endobj
+40 0 obj
+<<
+/Producer (FPDF 1.53)
+/Title (Commandes Cisco)
+/Subject (Réseaux)
+/Creator (Technicien reseau - e-cv)
+/CreationDate (D:20101130102918)
+>>
+endobj
+41 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /Fit]
+/PageLayout /SinglePage
+>>
+endobj
+xref
+0 42
+0000000000 65535 f 
+0000103974 00000 n 
+0000185595 00000 n 
+0000000009 00000 n 
+0000000659 00000 n 
+0000001829 00000 n 
+0000002196 00000 n 
+0000009426 00000 n 
+0000009793 00000 n 
+0000018373 00000 n 
+0000018741 00000 n 
+0000027669 00000 n 
+0000028038 00000 n 
+0000040675 00000 n 
+0000041044 00000 n 
+0000050978 00000 n 
+0000051347 00000 n 
+0000061261 00000 n 
+0000061630 00000 n 
+0000071856 00000 n 
+0000072225 00000 n 
+0000079363 00000 n 
+0000079732 00000 n 
+0000085709 00000 n 
+0000086078 00000 n 
+0000093484 00000 n 
+0000093853 00000 n 
+0000103023 00000 n 
+0000103253 00000 n 
+0000104143 00000 n 
+0000104245 00000 n 
+0000104344 00000 n 
+0000104444 00000 n 
+0000104541 00000 n 
+0000104639 00000 n 
+0000104744 00000 n 
+0000104853 00000 n 
+0000130989 00000 n 
+0000134290 00000 n 
+0000150264 00000 n 
+0000185810 00000 n 
+0000185967 00000 n 
+trailer
+<<
+/Size 42
+/Root 41 0 R
+/Info 40 0 R
+>>
+startxref
+186066
+%%EOF
